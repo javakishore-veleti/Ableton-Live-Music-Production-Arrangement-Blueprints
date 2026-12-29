@@ -20,6 +20,20 @@ A drone-led soundscape invites slow contemplative listening without a drum cycle
 | Approximate duration | 2:08.0, excluding effect tails |
 | Track count | 7 |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Revati**
+
+![Revati ascending and descending pitch reference](../../Common/Images/Ragas/revati.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Free rhythm**
+
+![Free rhythm rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/free-rhythm.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 **Tala to Ableton:** The quarter-note tempo and 4/4 grid only provide editing markers. Let melodic gestures evolve freely without a prescribed tala.
 
 **Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.

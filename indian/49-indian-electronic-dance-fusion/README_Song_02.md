@@ -28,6 +28,20 @@ The words are newly written for this practice exercise; they are not quoted from
 | Length | 40 bars (1:16.2 before effect tails) |
 | Voice or phrasing | Build the scene without a required vocal; the veena hook is the runner and dhol supplies footfall accents. The Telugu lines map to the four visual moments. |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Natabhairavi**
+
+![Natabhairavi ascending and descending pitch reference](../../Common/Images/Ragas/natabhairavi.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Keharwa-inspired**
+
+![Keharwa-inspired rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/keharwa-inspired.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 - Open a new Live Set and save it with this song title; press Tab if you need to switch to Arrangement View. Set tempo and meter in the top control bar.
 - Create MIDI tracks for software instruments, and audio tracks for recorded instruments or voices. Rename them to match the blueprint. Use available sounds that approximate the listed instruments; a specific third-party plugin is not required.
 - Choose Sa in a comfortable register for the singer or lead instrument; tune the tanpura/drone and any tuned instruments to it. Do not assume Sa must be C.
@@ -36,6 +50,19 @@ The words are newly written for this practice exercise; they are not quoted from
 **How to count the tala in Live:** Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.
 
 ## 3. Develop an original melody or a narrated instrumental phrase
+
+<!-- song-melody-reference:start -->
+![Song 02 — original beginner melody notation](melody_song_02.svg)
+
+This is an original draft melody, not a fixed tune, recording or claim of exact classical form. Lyric clusters are approximate: adapt note lengths, syllable stress, breaths and gamakas to suit the text, raga and performer. You may revise or transpose the draft to your chosen Sa; scientific C4 denotes middle C / MIDI note 60. Each staff is a separate phrase exercise; its practice bars are not fixed placement in the parent Arrangement View.
+
+**Note-entry guide:** Each pair below is scientific pitch and length measured in quarter-note beats. For example, `D4(1)` is a quarter note, `D4(0.5)` is an eighth note, and `Rest(1)` is a quarter rest. The slash separates bars. Set a suitable MIDI clip length and recreate one phrase at a time; use the sheet as a creative starting point.
+
+- **Lyric line 01:** `E♭4(2) F4(1) G4(0.5) G4(0.5) / A♭4(0.5) A♭4(1) B♭4(1) B♭4(1) A♭4(0.5) / G4(1) G4(2) Rest(1)`
+- **Lyric line 02:** `E♭4(0.5) F4(0.5) G4(1) G4(1) F4(1) / E♭4(1) D4(0.5) C4(1) C4(0.5) D4(1) / D4(0.5) E♭4(1) F4(1) E♭4(0.5) Rest(1)`
+- **Lyric line 03:** `F4(1) G4(1) G4(0.5) A♭4(0.5) B♭4(1) / C5(1) C5(0.5) B♭4(0.5) A♭4(2) / G4(1) F4(2) Rest(1)`
+- **Lyric line 04:** `D4(0.5) E♭4(1) D4(0.5) E♭4(1) F4(0.5) G4(0.5) / A♭4(0.5) A♭4(1) G4(2) F4(0.5) / E♭4(1) D4(1) C4(1) Rest(1)`
+<!-- song-melody-reference:end -->
 
 **Song-specific motif:** Program a compact two-bar veena figure articulated like footsteps; use a different final note on every second repetition. Keep the break free of the repeated step pattern so the drop feels earned.
 
