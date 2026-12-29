@@ -64,6 +64,19 @@ Bageshri is a suggested melodic palette; learn the 2+3+2+3 vibhag grouping befor
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A ten-step shadow — పది అడుగుల నీడ](README_Song_01.md) | original Telugu instrumental tala poem |
+| 02 | [The necklace of counts — లెక్కల హారం](README_Song_02.md) | original Telugu instrumental tala poem |
+| 03 | [Steps across a courtyard — ముంగిట అడుగులు](README_Song_03.md) | original Telugu instrumental tala poem |
+| 04 | [A bridge between rhythms — లయలకు వంతెన](README_Song_04.md) | original Telugu instrumental tala poem |
+| 05 | [The star count — తారల లెక్క](README_Song_05.md) | original Telugu instrumental tala poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
