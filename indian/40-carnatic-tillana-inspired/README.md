@@ -67,6 +67,19 @@ Use original syllables and melody, not a known tillana; let mridangam and ghatam
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Dancing Anklet — నర్తించే అందె](README_Song_01.md) | original Telugu rhythm-study refrain |
+| 02 | [The Peacock's Step — నెమలి అడుగు](README_Song_02.md) | original Telugu dance-inspired lyric |
+| 03 | [Fingers of Rhythm — లయ పలికే వేళ్ళు](README_Song_03.md) | original Telugu rhythm exercise verse |
+| 04 | [Circles of Joy — హాయి వలయాలు](README_Song_04.md) | original Telugu dance-study refrain |
+| 05 | [A Stage of Light — వేదిక వెలుగుల లయ](README_Song_05.md) | original eight-line Telugu dance-study verse |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

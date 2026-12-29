@@ -66,6 +66,19 @@ Use Mohanam as an original celebratory melodic framework; allow ceremony space r
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Garland at the Threshold — గుమ్మపు పూలమాల](README_Song_01.md) | original Telugu wedding celebration poem |
+| 02 | [The Couple's First Step — జంట తొలి అడుగు](README_Song_02.md) | original Telugu wedding poem |
+| 03 | [The Elders' Blessing — పెద్దల దీవెన](README_Song_03.md) | original Telugu wedding celebration verse |
+| 04 | [Seven Shared Dreams — జంట కలల బాట](README_Song_04.md) | original Telugu wedding scene poem |
+| 05 | [From Two Doorways to One Home — రెండు గుమ్మాలు ఒక ఇల్లు](README_Song_05.md) | original eight-line Telugu wedding poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

@@ -68,6 +68,19 @@ Use the raga as a creative pitch reference rather than imposing classical gramma
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Well at Sunrise — పొద్దుటి బావి](README_Song_01.md) | original Telugu village folk lyric |
+| 02 | [A Garland for the Market — సంతకు పూలమాల](README_Song_02.md) | original Telugu village folk song |
+| 03 | [The Harvest Cart — పంటల బండి](README_Song_03.md) | original Telugu rural celebration lyric |
+| 04 | [The Children on the Path — దారిపై పిల్లల నవ్వు](README_Song_04.md) | original Telugu joyful village verse |
+| 05 | [Evening at the Village Square — రచ్చబండ సాయంత్రం](README_Song_05.md) | original eight-line Telugu folk lyric |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
