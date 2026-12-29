@@ -20,6 +20,20 @@ A veena-centric study develops a short theme through ornamentation.
 | Approximate duration | 1:04.0, excluding effect tails |
 | Track count | 7 |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Shankarabharanam**
+
+![Shankarabharanam ascending and descending pitch reference](../../Common/Images/Ragas/shankarabharanam.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Rupaka-inspired**
+
+![Rupaka-inspired rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/rupaka-inspired.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 **Tala to Ableton:** Use one 3/4 bar as a simplified three-count practice cycle. Rupaka tala has multiple counting conventions; this is a DAW sketch, not a full classical tala lesson.
 
 **Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
