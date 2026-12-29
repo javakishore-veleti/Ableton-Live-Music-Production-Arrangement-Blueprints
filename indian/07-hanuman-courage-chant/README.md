@@ -1,0 +1,74 @@
+# 07 — Hanuman Courage Chant
+
+[Indian collection index](../../README.md) • [International supplemental collection](../../international/README.md)
+
+## Musical intent
+
+An assertive devotional call becomes an energetic group chant.
+
+## Musical design
+
+| Parameter | Choice |
+|---|---|
+| Category | Indian devotional music |
+| Intended emotion / rasa | Veera • devotion |
+| Suggested raga | Arabhi |
+| Tala / rhythmic framework | Adi — 8 counts (4+2+2) |
+| Ableton tempo | 112 quarter-note BPM |
+| Ableton meter | 4/4 |
+| Length | 32 bars |
+| Approximate duration | 1:08.6, excluding effect tails |
+| Track count | 8 |
+
+**Tala to Ableton:** Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.
+
+**Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
+
+## Arrangement blueprint
+
+![Hanuman Courage Chant track-by-track arrangement](arrangement.png)
+
+## Section sequence
+
+| Section | Inclusive bars | Locator |
+|---|---|---|
+| Call | 1–4 | 1.1.1 |
+| Chant | 5–12 | 5.1.1 |
+| March | 13–20 | 13.1.1 |
+| Peak | 21–28 | 21.1.1 |
+| Close | 29–32 | 29.1.1 |
+
+End boundary: **33.1.1**.
+
+## Instruments and entrances
+
+| Instrument / track | Role | Active ranges |
+|---|---|---|
+| Tambura | Drone / ambience | bars 1–32 |
+| Nadaswaram | Melody / fills | bars 1–4, bars 13–16, bars 29–32 |
+| Lead chant | Vocals | bars 5–28 |
+| Group chant | Vocals | bars 13–28 |
+| Mridangam | Rhythm | bars 5–30 |
+| Dhol | Rhythm | bars 13–28 |
+| Cymbals | Accents / FX | bar 5 (accent), bar 21 (accent), bar 29 (accent) |
+| Low strings | Harmony / texture | bars 13–28 |
+
+A block is an active region, not continuous notes. An accent is a brief hit or gesture; allow natural tails.
+
+## Why these musical choices work
+
+Keep short original vocal phrases over a steady cycle; add large drums at the peak without masking the mridangam.
+
+## Practice in Ableton Live
+
+1. Set 112 BPM and 4/4, create tracks, and add the locators above.
+2. Set a tonic (Sa) suitable for your melody or singer and tune the drone. Sketch an original two- or four-phrase motif using the selected raga.
+3. Rehearse the suggested tala/framework separately. In formal classical practice, study the traditional counting, theka or percussion syllables with a teacher.
+4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
+5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
+
+## Mentor exercise
+
+Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
+
+[← Previous: Krishna Flute Devotion](../06-krishna-flute-devotion/README.md) • [Next: Lakshmi Evening Prayer →](../08-lakshmi-evening-prayer/README.md)

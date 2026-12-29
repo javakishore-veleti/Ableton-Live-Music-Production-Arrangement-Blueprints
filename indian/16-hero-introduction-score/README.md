@@ -1,0 +1,75 @@
+# 16 — Hero Introduction Score
+
+[Indian collection index](../../README.md) • [International supplemental collection](../../international/README.md)
+
+## Musical intent
+
+A bold original motif emerges from low rhythm to a heroic statement.
+
+## Musical design
+
+| Parameter | Choice |
+|---|---|
+| Category | Indian cinematic background scoring |
+| Intended emotion / rasa | Veera • confidence |
+| Suggested raga | Shanmukhapriya |
+| Tala / rhythmic framework | Adi — 8 counts (4+2+2) |
+| Ableton tempo | 116 quarter-note BPM |
+| Ableton meter | 4/4 |
+| Length | 40 bars |
+| Approximate duration | 1:22.8, excluding effect tails |
+| Track count | 9 |
+
+**Tala to Ableton:** Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.
+
+**Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
+
+## Arrangement blueprint
+
+![Hero Introduction Score track-by-track arrangement](arrangement.png)
+
+## Section sequence
+
+| Section | Inclusive bars | Locator |
+|---|---|---|
+| Shadow | 1–8 | 1.1.1 |
+| Reveal | 9–16 | 9.1.1 |
+| Stride | 17–24 | 17.1.1 |
+| Hero peak | 25–32 | 25.1.1 |
+| Tag | 33–40 | 33.1.1 |
+
+End boundary: **41.1.1**.
+
+## Instruments and entrances
+
+| Instrument / track | Role | Active ranges |
+|---|---|---|
+| Tanpura | Drone / ambience | bars 1–40 |
+| Low strings | Harmony / texture | bars 1–32 |
+| Veena motif | Melody / fills | bars 5–16, bars 25–40 |
+| Mridangam | Rhythm | bars 9–36 |
+| Dhol | Rhythm | bars 17–36 |
+| Nadaswaram | Melody / fills | bars 17–32 |
+| Brass | Harmony / texture | bars 25–32 |
+| Choir | Vocals | bars 25–32 |
+| Impact | Accents / FX | bar 9 (accent), bar 25 (accent), bar 39 (accent) |
+
+A block is an active region, not continuous notes. An accent is a brief hit or gesture; allow natural tails.
+
+## Why these musical choices work
+
+Use Shanmukhapriya as a dramatic palette; a stable tala-inspired pulse grounds the orchestral accents.
+
+## Practice in Ableton Live
+
+1. Set 116 BPM and 4/4, create tracks, and add the locators above.
+2. Set a tonic (Sa) suitable for your melody or singer and tune the drone. Sketch an original two- or four-phrase motif using the selected raga.
+3. Rehearse the suggested tala/framework separately. In formal classical practice, study the traditional counting, theka or percussion syllables with a teacher.
+4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
+5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
+
+## Mentor exercise
+
+Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
+
+[← Previous: Separation and Longing](../15-separation-and-longing/README.md) • [Next: Suspense in a Temple Corridor →](../17-suspense-in-a-temple-corridor/README.md)

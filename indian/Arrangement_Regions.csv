@@ -1,0 +1,627 @@
+﻿Blueprint,Category,Arrangement,Raga suggestion,Tala,Tala cycle,Emotion,Quarter BPM,Meter,Section at region start,Track,Role,Start bar (inclusive),End boundary (exclusive),Region type
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Invocation,Tanpura,Drone / ambience,1,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Invocation,Bansuri,Melody / fills,3,9,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Bansuri,Melody / fills,16,16.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Resolve,Bansuri,Melody / fills,24,24.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Invocation,Temple bells,Accents / FX,1,1.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Temple bells,Accents / FX,9,9.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Resolve,Temple bells,Accents / FX,23,23.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Invocation,Ambient pad,Harmony / texture,2,9,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Elevation,Ambient pad,Harmony / texture,17,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Lead chant,Vocals,9,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Veena replies,Melody / fills,12,13,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Veena replies,Melody / fills,16,17,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Elevation,Veena replies,Melody / fills,20,21,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Resolve,Veena replies,Melody / fills,24,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Orchestral strings,Harmony / texture,9,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Cello bass,Bass,13,25,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Mridangam,Rhythm,9,24,region
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Shloka,Timpani,Accents / FX,9,9.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Elevation,Timpani,Accents / FX,17,17.25,accent
+1,Indian devotional music,Cinematic Rama Devotional,Mohanam,Adi,8 counts (4+2+2),Bhakti • reverence,72,4/4,Elevation,Timpani,Accents / FX,19,19.25,accent
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Sacred Morning Invocation,Bansuri,Melody / fills,1,9,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Rhythmic Shiva Chant,Bansuri,Melody / fills,15,17,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Meditative Resolution,Bansuri,Melody / fills,25,33,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Sacred Morning Invocation,Tanpura,Drone / ambience,1,33,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Sacred Morning Invocation,Temple bells,Accents / FX,1,1.25,accent
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Rhythmic Shiva Chant,Temple bells,Accents / FX,9,9.25,accent
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Devotional Climax,Temple bells,Accents / FX,17,17.25,accent
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Meditative Resolution,Temple bells,Accents / FX,31,31.25,accent
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Sacred Morning Invocation,Veena,Melody / fills,5,9,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Rhythmic Shiva Chant,Veena,Melody / fills,12,17,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Devotional Climax,Veena,Melody / fills,21,29,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Sacred Morning Invocation,Soft synth pad,Harmony / texture,5,33,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Rhythmic Shiva Chant,Lead chant,Vocals,9,29,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Rhythmic Shiva Chant,Mridangam,Rhythm,9,29,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Devotional Climax,Damaru accents,Rhythm,17,19,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Devotional Climax,Damaru accents,Rhythm,21,23,region
+2,Indian devotional music,Shiva Morning Devotion,Revati,Adi,8 counts (4+2+2),Bhakti • energy • peace,100,4/4,Devotional Climax,Choir,Vocals,17,25,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Dawn,Tambura,Drone / ambience,1,33,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Dawn,Temple bells,Accents / FX,1,1.25,accent
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Prayer,Temple bells,Accents / FX,9,9.25,accent
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Close,Temple bells,Accents / FX,25,25.25,accent
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Dawn,Bansuri,Melody / fills,1,9,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Blessing,Bansuri,Melody / fills,21,25,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Close,Bansuri,Melody / fills,29,33,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Dawn,Veena,Melody / fills,5,9,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Prayer,Veena,Melody / fills,15,17,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Blessing,Veena,Melody / fills,23,25,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Prayer,Lead vocal,Vocals,9,29,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Prayer,Mridangam,Rhythm,9,25,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Blessing,Violin harmony,Harmony / texture,17,29,region
+3,Indian devotional music,Venkateswara Morning Prayer,Bowli,Adi,8 counts (4+2+2),Shanta • devotion,68,4/4,Blessing,Soft choir,Vocals,21,25,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Invocation,Tambura,Drone / ambience,1,33,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Invocation,Veena,Melody / fills,1,5,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Pallavi,Veena,Melody / fills,11,13,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Response,Veena,Melody / fills,19,21,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Close,Veena,Melody / fills,29,33,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Invocation,Flute,Melody / fills,3,5,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Response,Flute,Melody / fills,13,21,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Pallavi,Lead chant,Vocals,5,29,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Response,Group response,Vocals,13,29,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Pallavi,Mridangam,Rhythm,5,31,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Response,Ghatam,Rhythm,13,29,region
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Invocation,Temple bells,Accents / FX,1,1.25,accent
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Pallavi,Temple bells,Accents / FX,5,5.25,accent
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Peak,Temple bells,Accents / FX,21,21.25,accent
+4,Indian devotional music,Ganesha Auspicious Invocation,Hamsadhwani,Adi,8 counts (4+2+2),Bhakti • mangalam,104,4/4,Close,Temple bells,Accents / FX,31,31.25,accent
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Invocation,Tanpura,Drone / ambience,1,33,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Invocation,Veena,Melody / fills,1,9,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Chant,Veena,Melody / fills,15,17,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Victory,Veena,Melody / fills,25,33,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Chant,Lead chant,Vocals,9,29,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Chant,Mridangam,Rhythm,9,31,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Shakti rise,Ghatam,Rhythm,17,29,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Invocation,Low strings,Harmony / texture,5,29,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Shakti rise,Choir,Vocals,17,29,region
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Invocation,Temple bell,Accents / FX,1,1.142857,accent
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Shakti rise,Temple bell,Accents / FX,17,17.142857,accent
+5,Indian devotional music,Durga Shakti Devotional,Simhendramadhyamam,Misra Chapu,7 units (3+4),Veera • bhakti,100,7/8,Victory,Temple bell,Accents / FX,31,31.142857,accent
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Flute call,Tanpura,Drone / ambience,1,33,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Flute call,Bansuri,Melody / fills,1,9,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Bhajan,Bansuri,Melody / fills,15,17,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Response,Bansuri,Melody / fills,23,25,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Peace,Bansuri,Melody / fills,29,33,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Flute call,Harmonium,Harmony / texture,5,29,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Bhajan,Lead vocal,Vocals,9,27,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Response,Group response,Vocals,17,25,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Bhajan,Dholak,Rhythm,9,27,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Response,Manjira,Rhythm,17,25,region
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Flute call,Temple bell,Accents / FX,1,1.25,accent
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Bhajan,Temple bell,Accents / FX,9,9.25,accent
+6,Indian devotional music,Krishna Flute Devotion,Brindavana Saranga,Keharwa-inspired,8 matras (4+4),Madhurya • devotion,84,4/4,Peace,Temple bell,Accents / FX,31,31.25,accent
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Call,Tambura,Drone / ambience,1,33,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Call,Nadaswaram,Melody / fills,1,5,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,March,Nadaswaram,Melody / fills,13,17,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Close,Nadaswaram,Melody / fills,29,33,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Chant,Lead chant,Vocals,5,29,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,March,Group chant,Vocals,13,29,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Chant,Mridangam,Rhythm,5,31,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,March,Dhol,Rhythm,13,29,region
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Chant,Cymbals,Accents / FX,5,5.25,accent
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Peak,Cymbals,Accents / FX,21,21.25,accent
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,Close,Cymbals,Accents / FX,29,29.25,accent
+7,Indian devotional music,Hanuman Courage Chant,Arabhi,Adi,8 counts (4+2+2),Veera • devotion,112,4/4,March,Low strings,Harmony / texture,13,29,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Lamp,Tambura,Drone / ambience,1,33,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Lamp,Veena,Melody / fills,1,9,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Prayer,Veena,Melody / fills,15,17,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Benediction,Veena,Melody / fills,25,33,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Lamp,Flute,Melody / fills,5,9,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Elevation,Flute,Melody / fills,17,25,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Prayer,Lead vocal,Vocals,9,29,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Prayer,Violin,Harmony / texture,9,29,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Prayer,Mridangam,Rhythm,13,25,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Elevation,Soft choir,Vocals,17,25,region
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Lamp,Bells,Accents / FX,1,1.25,accent
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Prayer,Bells,Accents / FX,9,9.25,accent
+8,Indian devotional music,Lakshmi Evening Prayer,Kalyani,Adi,8 counts (4+2+2),Bhakti • gratitude,76,4/4,Benediction,Bells,Accents / FX,31,31.25,accent
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Intro,Tanpura,Drone / ambience,1,33,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Intro,Harmonium,Harmony / texture,1,29,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Lead call,Lead vocal,Vocals,5,29,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Group reply,Group response,Vocals,13,29,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Lead call,Dholak,Rhythm,5,31,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Group reply,Manjira,Rhythm,13,29,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Intro,Bansuri,Melody / fills,1,5,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Lead call,Bansuri,Melody / fills,11,13,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Group reply,Bansuri,Melody / fills,19,21,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Close,Bansuri,Melody / fills,29,33,region
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Intro,Temple bell,Accents / FX,1,1.25,accent
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Full refrain,Temple bell,Accents / FX,21,21.25,accent
+9,Indian devotional music,Bhajan Call and Response,Yaman,Keharwa-inspired,8 matras (4+4),Bhakti • community,88,4/4,Close,Temple bell,Accents / FX,31,31.25,accent
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Prelude,Harmonium,Harmony / texture,1,41,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Lead,Lead vocal,Vocals,9,37,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Answers,Response singers,Vocals,17,37,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Lead,Tabla,Rhythm,9,37,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Answers,Dholak,Rhythm,17,37,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Answers,Handclaps,Rhythm,17,37,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Prelude,Plucked drone,Drone / ambience,1,41,region
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Lead,Accent cymbal,Accents / FX,9,9.25,accent
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Climax,Accent cymbal,Accents / FX,25,25.25,accent
+10,Indian devotional music,Sufi Qawwali Inspired Build,Kafi,Keharwa-inspired,8 matras (4+4),Spiritual yearning • ecstasy,102,4/4,Release,Accent cymbal,Accents / FX,37,37.25,accent
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,First light,Tambura,Drone / ambience,1,33,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,First light,Bansuri,Melody / fills,1,9,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Reveal,Bansuri,Melody / fills,13,17,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Rest,Bansuri,Melody / fills,25,33,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,First light,Veena,Melody / fills,5,13,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Elevation,Veena,Melody / fills,21,25,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Reveal,Low strings,Harmony / texture,9,25,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Elevation,High strings,Harmony / texture,17,25,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Reveal,Soft mridangam,Rhythm,13,25,region
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,First light,Bell,Accents / FX,1,1.25,accent
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Reveal,Bell,Accents / FX,9,9.25,accent
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Rest,Bell,Accents / FX,25,25.25,accent
+11,Indian cinematic background scoring,Temple Sunrise Background Score,Malahari,Adi,8 counts (4+2+2),Shanta • wonder,66,4/4,Elevation,Ambient pad,Harmony / texture,17,33,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Lullaby,Tambura,Drone / ambience,1,33,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Lullaby,Veena,Melody / fills,1,9,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Connection,Veena,Melody / fills,13,17,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Rest,Veena,Melody / fills,25,33,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Lullaby,Bansuri,Melody / fills,5,9,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Warm lift,Bansuri,Melody / fills,17,25,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Connection,Felt piano,Harmony / texture,9,25,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Connection,Solo violin,Melody / fills,9,17,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Warm lift,Solo violin,Melody / fills,21,25,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Connection,Soft kanjira,Rhythm,9,25,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Warm lift,Warm strings,Harmony / texture,17,29,region
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Lullaby,Chimes,Accents / FX,1,1.333333,accent
+12,Indian cinematic background scoring,Mother and Child Bond,Neelambari,Dadra-inspired,6 matras (3+3),Vatsalya • tenderness,66,3/4,Rest,Chimes,Accents / FX,25,25.333333,accent
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Dawn,Folk flute,Melody / fills,1,13,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Play,Folk flute,Melody / fills,17,25,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Home,Folk flute,Melody / fills,29,33,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Dawn,Tambura,Drone / ambience,1,33,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Dawn,Veena,Melody / fills,5,9,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Activity,Veena,Melody / fills,13,17,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Home,Veena,Melody / fills,25,29,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Activity,Dappu,Rhythm,9,25,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Activity,Dholak,Rhythm,9,29,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Play,Handclaps,Rhythm,17,25,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Activity,Acoustic guitar,Harmony / texture,13,29,region
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Dawn,Temple bell,Accents / FX,1,1.25,accent
+13,Indian cinematic background scoring,Village Morning Life,Suddha Saveri,Keharwa-inspired,8 matras (4+4),Haasya • simplicity,102,4/4,Home,Temple bell,Accents / FX,31,31.25,accent
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Waiting,Veena,Melody / fills,1,9,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Meeting,Veena,Melody / fills,13,17,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Resolve,Veena,Melody / fills,25,33,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Waiting,Tanpura,Drone / ambience,1,33,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Meeting,Solo violin,Melody / fills,9,17,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Resolve,Solo violin,Melody / fills,25,29,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Waiting,Bansuri,Melody / fills,5,9,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Embrace,Bansuri,Melody / fills,17,25,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Waiting,Piano,Harmony / texture,5,29,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Meeting,Strings,Harmony / texture,9,29,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Meeting,Mridangam,Rhythm,9,25,region
+14,Indian cinematic background scoring,Family Reunion Score,Kalyani,Adi,8 counts (4+2+2),Ananda • affection,90,4/4,Embrace,Soft choir,Vocals,17,25,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Solitude,Tambura,Drone / ambience,1,33,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Solitude,Solo violin,Melody / fills,1,13,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Lament,Solo violin,Melody / fills,17,25,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Solitude,Veena,Melody / fills,5,9,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Memory,Veena,Melody / fills,13,17,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Silence,Veena,Melody / fills,25,29,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Memory,Cello,Harmony / texture,9,29,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Lament,Soft strings,Harmony / texture,17,25,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Silence,Bansuri,Melody / fills,25,31,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Memory,Mridangam,Rhythm,13,21,region
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Solitude,Low bell,Accents / FX,1,1.142857,accent
+15,Indian cinematic background scoring,Separation and Longing,Subhapantuvarali,Misra Chapu,7 units (3+4),Karuna • longing,64,7/8,Silence,Low bell,Accents / FX,25,25.142857,accent
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Shadow,Tanpura,Drone / ambience,1,41,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Shadow,Low strings,Harmony / texture,1,33,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Shadow,Veena motif,Melody / fills,5,17,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Hero peak,Veena motif,Melody / fills,25,41,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Reveal,Mridangam,Rhythm,9,37,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Stride,Dhol,Rhythm,17,37,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Stride,Nadaswaram,Melody / fills,17,33,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Hero peak,Brass,Harmony / texture,25,33,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Hero peak,Choir,Vocals,25,33,region
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Reveal,Impact,Accents / FX,9,9.25,accent
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Hero peak,Impact,Accents / FX,25,25.25,accent
+16,Indian cinematic background scoring,Hero Introduction Score,Shanmukhapriya,Adi,8 counts (4+2+2),Veera • confidence,116,4/4,Tag,Impact,Accents / FX,39,39.25,accent
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Stillness,Tanpura,Drone / ambience,1,33,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Stillness,Veena fragments,Melody / fills,1,7,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Clues,Veena fragments,Melody / fills,11,17,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Release,Veena fragments,Melody / fills,25,29,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Stillness,Low strings,Harmony / texture,5,25,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Clues,Kanjira,Rhythm,9,25,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Tension,Mridangam,Rhythm,17,25,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Clues,Breathy flute,Melody / fills,9,17,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Release,Breathy flute,Melody / fills,29,33,region
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Stillness,Metallic accent,Accents / FX,8,8.2,accent
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Tension,Metallic accent,Accents / FX,17,17.2,accent
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Tension,Metallic accent,Accents / FX,24,24.2,accent
+17,Indian cinematic background scoring,Suspense in a Temple Corridor,Pantuvarali,Khanda Chapu,5 units (2+3),Bhayanaka • uncertainty,84,5/8,Tension,Dark pad,Harmony / texture,17,29,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Prepare,Low tanpura,Drone / ambience,1,41,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Prepare,Veena motif,Melody / fills,1,9,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Clash,Veena motif,Melody / fills,17,25,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Resolve,Veena motif,Melody / fills,33,41,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Prepare,Mridangam,Rhythm,5,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Advance,Damaru,Rhythm,9,17,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Victory,Damaru,Rhythm,25,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Clash,Hybrid drums,Rhythm,17,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Advance,Low strings,Harmony / texture,9,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Clash,Brass,Harmony / texture,17,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Victory,Choir,Vocals,25,33,region
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Advance,Impact,Accents / FX,9,9.25,accent
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Clash,Impact,Accents / FX,17,17.25,accent
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Victory,Impact,Accents / FX,25,25.25,accent
+18,Indian cinematic background scoring,Mythological Battle Underscore,Kiravani,Adi,8 counts (4+2+2),Veera • urgency,126,4/4,Resolve,Impact,Accents / FX,33,33.25,accent
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Mist,Tanpura,Drone / ambience,1,33,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Mist,Veena,Melody / fills,1,13,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Flow,Veena,Melody / fills,17,25,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Mist,Bansuri,Melody / fills,5,9,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Raindrops,Bansuri,Melody / fills,13,17,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Horizon,Bansuri,Melody / fills,25,33,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Raindrops,Ghatam,Rhythm,9,25,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Raindrops,Soft mridangam,Rhythm,13,25,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Flow,Strings,Harmony / texture,17,29,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Mist,Granular water texture,Drone / ambience,1,9,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Horizon,Granular water texture,Drone / ambience,25,33,region
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Mist,Chimes,Accents / FX,1,1.333333,accent
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Flow,Chimes,Accents / FX,17,17.333333,accent
+19,Indian cinematic background scoring,Rain and River Landscape,Amritavarshini,Rupaka-inspired,3-count practice model,Adbhuta • freshness,90,3/4,Horizon,Chimes,Accents / FX,31,31.333333,accent
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Anticipation,Tambura,Drone / ambience,1,33,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Anticipation,Bansuri,Melody / fills,1,9,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Celebration,Bansuri,Melody / fills,21,25,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Arrival,Nadaswaram,Melody / fills,9,29,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Arrival,Thavil,Rhythm,9,29,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Anticipation,Mridangam,Rhythm,5,29,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Anticipation,Veena,Melody / fills,5,9,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Arrival,Veena,Melody / fills,15,17,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Finale,Veena,Melody / fills,29,33,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Celebration,Strings,Harmony / texture,17,29,region
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Arrival,Cymbals,Accents / FX,9,9.25,accent
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Celebration,Cymbals,Accents / FX,17,17.25,accent
+20,Indian cinematic background scoring,Triumphant Homecoming,Bilahari,Adi,8 counts (4+2+2),Ananda • victory,110,4/4,Finale,Cymbals,Accents / FX,29,29.25,accent
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Morning,Bansuri,Melody / fills,1,9,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Bansuri,Melody / fills,13,17,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Smile,Bansuri,Melody / fills,25,33,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Morning,Soft drone,Drone / ambience,1,33,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Morning,Veena replies,Melody / fills,5,9,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Veena replies,Melody / fills,13,21,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Smile,Veena replies,Melody / fills,25,29,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Piano,Harmony / texture,9,25,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Warm strings,Harmony / texture,13,29,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Light mridangam,Rhythm,9,29,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Play,Shaker,Rhythm,17,25,region
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Meet,Harp accents,Accents / FX,9,9.25,accent
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Play,Harp accents,Accents / FX,17,17.25,accent
+21,Telugu film songs and romance,Early Morning Cute Romance,Hamsadhwani,Adi,8 counts (4+2+2),Shringara • playfulness,100,4/4,Smile,Harp accents,Accents / FX,31,31.25,accent
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Prelude,Tambura,Drone / ambience,1,33,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Prelude,Bansuri,Melody / fills,1,9,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Pallavi,Bansuri,Melody / fills,15,17,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Duet return,Bansuri,Melody / fills,25,29,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Pallavi,Male vocal,Vocals,9,17,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Duet return,Male vocal,Vocals,25,33,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Charanam,Female vocal,Vocals,17,33,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Prelude,Veena,Melody / fills,5,9,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Pallavi,Veena,Melody / fills,13,17,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Charanam,Veena,Melody / fills,21,25,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Pallavi,Dholak,Rhythm,9,31,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Charanam,Strings,Harmony / texture,17,33,region
+22,Telugu film songs and romance,Telugu Romantic Duet,Kapi,Dadra-inspired,6 matras (3+3),Shringara • intimacy,84,3/4,Pallavi,Soft keys,Harmony / texture,9,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Intro,Bansuri,Melody / fills,1,5,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Interlude,Bansuri,Melody / fills,13,17,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Refrain,Bansuri,Melody / fills,25,27,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Pallavi,Lead vocal,Vocals,5,13,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Verse,Lead vocal,Vocals,17,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Intro,Veena,Melody / fills,1,5,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Interlude,Veena,Melody / fills,13,17,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Refrain,Veena,Melody / fills,29,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Pallavi,Guitar,Harmony / texture,5,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Pallavi,Dholak,Rhythm,5,31,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Pallavi,Shaker,Rhythm,9,13,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Refrain,Shaker,Rhythm,25,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Pallavi,Bass,Bass,9,33,region
+23,Telugu film songs and romance,First Love Film Song,Mohanam,Keharwa-inspired,8 matras (4+4),Shringara • innocence,106,4/4,Refrain,Backing vocals,Vocals,25,33,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Rain,Tanpura,Drone / ambience,1,33,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Rain,Bansuri,Melody / fills,1,9,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Pallavi,Bansuri,Melody / fills,15,17,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Refrain,Bansuri,Melody / fills,29,33,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Pallavi,Lead vocal,Vocals,9,29,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Rain,Veena,Melody / fills,5,9,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Pallavi,Veena,Melody / fills,13,17,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Verse,Veena,Melody / fills,21,25,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Pallavi,Dholak,Rhythm,9,29,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Pallavi,Acoustic guitar,Harmony / texture,9,33,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Verse,Strings,Harmony / texture,17,29,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Rain,Rain ambience,Drone / ambience,1,9,region
+24,Telugu film songs and romance,Rainy-Day Love Song,Kedaragowla,Dadra-inspired,6 matras (3+3),Shringara • longing,78,3/4,Refrain,Rain ambience,Drone / ambience,25,33,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Tease,Bansuri,Melody / fills,1,9,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Answer,Bansuri,Melody / fills,17,25,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Tease,Veena,Melody / fills,5,9,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Question,Veena,Melody / fills,9,17,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Playful end,Veena,Melody / fills,25,33,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Tease,Kanjira,Rhythm,5,29,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Question,Mridangam,Rhythm,9,29,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Question,Plucked strings,Harmony / texture,9,33,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Answer,Ghatam,Rhythm,17,25,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Question,Bass,Bass,13,29,region
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Tease,Bell,Accents / FX,1,1.25,accent
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Answer,Bell,Accents / FX,17,17.25,accent
+25,Telugu film songs and romance,Playful Telugu Couple Montage,Kadanakuthuhalam,Adi,8 counts (4+2+2),Haasya • affection,118,4/4,Playful end,Bell,Accents / FX,31,31.25,accent
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Solitude,Tanpura,Drone / ambience,1,33,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Solitude,Felt piano,Harmony / texture,1,33,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Solitude,Solo violin,Melody / fills,5,9,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Memory,Solo violin,Melody / fills,17,25,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Pallavi,Lead vocal,Vocals,9,29,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Pallavi,Veena,Melody / fills,13,17,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Quiet close,Veena,Melody / fills,25,31,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Pallavi,Cello,Harmony / texture,9,33,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Pallavi,Soft mridangam,Rhythm,13,25,region
+26,Telugu film songs and romance,Heartbreak Telugu Ballad,Charukesi,Adi,8 counts (4+2+2),Karuna • grief,70,4/4,Quiet close,Bansuri,Melody / fills,29,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Welcome,Tambura,Drone / ambience,1,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Welcome,Nadaswaram,Melody / fills,1,9,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Duet,Nadaswaram,Melody / fills,25,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Male,Male vocal,Vocals,9,17,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Duet,Male vocal,Vocals,25,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Female,Female vocal,Vocals,17,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Welcome,Veena,Melody / fills,5,9,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Male,Veena,Melody / fills,13,17,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Female,Veena,Melody / fills,21,25,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Male,Mridangam,Rhythm,9,29,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Welcome,Thavil,Rhythm,1,9,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Duet,Thavil,Rhythm,25,33,region
+27,Telugu film songs and romance,Telugu Wedding Love Duet,Kalyani,Adi,8 counts (4+2+2),Shringara • auspicious joy,96,4/4,Female,Strings,Harmony / texture,17,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Intro,Veena hook,Melody / fills,1,5,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Interlude,Veena hook,Melody / fills,13,17,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Group hook,Veena hook,Melody / fills,29,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Pallavi,Lead vocal,Vocals,5,13,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Verse,Lead vocal,Vocals,17,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Group hook,Group vocal,Vocals,25,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Pallavi,Dholak,Rhythm,5,31,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Pallavi,Handclaps,Rhythm,9,13,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Group hook,Handclaps,Rhythm,25,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Intro,Acoustic guitar,Harmony / texture,1,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Pallavi,Bass,Bass,5,33,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Interlude,Bansuri,Melody / fills,13,17,region
+28,Telugu film songs and romance,Friendship and Campus Song,Harikambhoji,Keharwa-inspired,8 matras (4+4),Ananda • camaraderie,116,4/4,Group hook,Bansuri,Melody / fills,25,27,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Theme,Tanpura,Drone / ambience,1,33,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Theme,Bansuri,Melody / fills,1,9,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Expansion,Bansuri,Melody / fills,17,25,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Answer,Solo violin,Melody / fills,9,17,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Return,Solo violin,Melody / fills,25,33,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Theme,Veena,Melody / fills,5,9,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Answer,Veena,Melody / fills,13,17,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Expansion,Veena,Melody / fills,21,25,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Answer,Soft mridangam,Rhythm,9,29,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Answer,Guitar,Harmony / texture,9,33,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Expansion,Strings,Harmony / texture,17,25,region
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Theme,Chimes,Accents / FX,1,1.25,accent
+29,Telugu film songs and romance,Romantic Instrumental Interlude,Behag,Adi,8 counts (4+2+2),Shringara • elegance,88,4/4,Return,Chimes,Accents / FX,25,25.25,accent
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Memory,Tanpura,Drone / ambience,1,33,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Memory,Bansuri,Melody / fills,1,9,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Pallavi,Bansuri,Melody / fills,15,17,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Full refrain,Bansuri,Melody / fills,29,33,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Pallavi,Lead vocal,Vocals,9,33,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Memory,Veena,Melody / fills,5,9,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Pallavi,Veena,Melody / fills,13,17,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Reunion,Veena,Melody / fills,21,25,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Pallavi,Dholak,Rhythm,9,31,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Pallavi,Soft strings,Harmony / texture,9,33,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Reunion,Bass,Bass,17,33,region
+30,Telugu film songs and romance,Reunion Telugu Film Song,Abheri,Dadra-inspired,6 matras (3+3),Karuna into ananda,86,3/4,Full refrain,Group vocals,Vocals,25,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Intro,Tambura,Drone / ambience,1,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Intro,Veena,Melody / fills,1,5,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Pallavi,Veena,Melody / fills,12,12.25,accent
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Anupallavi,Veena,Melody / fills,20,20.25,accent
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Return,Veena,Melody / fills,29,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Pallavi,Lead vocal,Vocals,5,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Pallavi,Violin,Harmony / texture,5,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Pallavi,Mridangam,Rhythm,5,33,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Anupallavi,Ghatam,Rhythm,13,29,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Charanam,Kanjira,Rhythm,21,29,region
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Intro,Flute fills,Melody / fills,4,4.25,accent
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Pallavi,Flute fills,Melody / fills,12,12.25,accent
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Anupallavi,Flute fills,Melody / fills,20,20.25,accent
+31,Indian classical and semi-classical,Carnatic Kriti Inspired,Kharaharapriya,Adi,8 counts (4+2+2),Bhakti • introspection,96,4/4,Charanam,Flute fills,Melody / fills,28,28.25,accent
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Alap sketch,Tanpura,Drone / ambience,1,33,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Alap sketch,Sitar lead,Melody / fills,1,33,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Alap sketch,Sarangi,Harmony / texture,1,9,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Vistaar,Sarangi,Harmony / texture,17,25,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Finale,Sarangi,Harmony / texture,29,33,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Gat,Tabla,Rhythm,9,33,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Gat,Santoor answers,Melody / fills,15,17,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Vistaar,Santoor answers,Melody / fills,23,25,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Gat,Harmonium,Harmony / texture,9,25,region
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Gat,Manjira,Accents / FX,9,9.25,accent
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Finale,Manjira,Accents / FX,25,25.25,accent
+32,Indian classical and semi-classical,Hindustani Alap to Gat Inspired,Yaman,Teentaal,16 matras (4+4+4+4),Shanta • contemplation,84,4/4,Finale,Manjira,Accents / FX,32,32.25,accent
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Prelude,Tambura,Drone / ambience,1,33,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Prelude,Veena lead,Melody / fills,1,33,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Theme,Violin reply,Melody / fills,9,17,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Return,Violin reply,Melody / fills,25,33,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Theme,Mridangam,Rhythm,9,33,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Variation,Ghatam,Rhythm,17,29,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Variation,Kanjira,Rhythm,17,25,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Theme,Flute answer,Melody / fills,15,17,region
+33,Indian classical and semi-classical,Carnatic Veena Solo,Shankarabharanam,Rupaka-inspired,3-count practice model,Shanta • melody,90,3/4,Variation,Flute answer,Melody / fills,23,25,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Warmup,Tambura,Drone / ambience,1,33,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Warmup,Lead vocal,Vocals,1,33,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Pallavi,Violin reply,Melody / fills,9,33,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Warmup,Mridangam,Rhythm,5,33,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Anupallavi,Ghatam,Rhythm,17,29,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Warmup,Veena fills,Melody / fills,7,9,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Pallavi,Veena fills,Melody / fills,15,17,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Anupallavi,Veena fills,Melody / fills,23,25,region
+34,Indian classical and semi-classical,Carnatic Vocal Varnam Study,Begada,Adi,8 counts (4+2+2),Veera • discipline,108,4/4,Practice return,Veena fills,Melody / fills,31,33,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Intro,Tambura,Drone / ambience,1,33,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Intro,Veena,Melody / fills,1,13,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Develop,Veena,Melody / fills,17,33,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Theme,Lead vocal,Vocals,9,25,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Theme,Violin reply,Melody / fills,13,21,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Close,Violin reply,Melody / fills,25,29,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Theme,Mridangam,Rhythm,9,31,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Develop,Ghatam,Rhythm,17,29,region
+35,Indian classical and semi-classical,Mishra Chapu Classical Sketch,Anandabhairavi,Misra Chapu,7 units (3+4),Shringara • grace,92,7/8,Develop,Kanjira,Rhythm,21,25,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Motif,Tambura,Drone / ambience,1,33,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Motif,Veena,Melody / fills,1,9,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Exchange,Veena,Melody / fills,13,17,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Return,Veena,Melody / fills,25,33,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Exchange,Bansuri,Melody / fills,9,13,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Variation,Bansuri,Melody / fills,17,25,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Motif,Mridangam,Rhythm,5,33,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Exchange,Kanjira,Rhythm,9,25,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Variation,Ghatam,Rhythm,17,25,region
+36,Indian classical and semi-classical,Khanḍa Chapu Rhythm Dialogue,Abhogi,Khanda Chapu,5 units (2+3),Adbhuta • rhythmic curiosity,108,5/8,Exchange,Violin,Harmony / texture,13,29,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Prelude,Tanpura,Drone / ambience,1,33,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Prelude,Sarangi,Melody / fills,1,9,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Vocal,Sarangi,Melody / fills,13,17,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Variation,Sarangi,Melody / fills,21,25,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Return,Sarangi,Melody / fills,29,33,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Vocal,Lead vocal,Vocals,9,29,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Prelude,Harmonium,Harmony / texture,5,29,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Vocal,Tabla,Rhythm,9,31,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Prelude,Bansuri,Melody / fills,5,9,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Return,Bansuri,Melody / fills,25,33,region
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Vocal,Soft manjira,Accents / FX,9,9.333333,accent
+37,Indian classical and semi-classical,Hindustani Thumri Inspired,Desh,Dadra-inspired,6 matras (3+3),Shringara • longing,76,3/4,Return,Soft manjira,Accents / FX,25,25.333333,accent
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Theme,Tanpura,Drone / ambience,1,33,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Theme,Sitar lead,Melody / fills,1,33,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Theme,Tabla,Rhythm,5,33,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Gat,Sarangi,Harmony / texture,9,25,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Gat,Santoor reply,Melody / fills,13,17,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Variation,Santoor reply,Melody / fills,21,25,region
+38,Indian classical and semi-classical,Hindustani Jhaptaal Sitar Study,Bageshri,Jhaptal,10 matras (2+3+2+3),Karuna • introspection,82,5/4,Variation,Soft harmonium,Harmony / texture,17,29,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Opening,Tanpura,Drone / ambience,1,33,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Opening,Bansuri,Melody / fills,1,33,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Theme,Tabla,Rhythm,9,33,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Theme,Sarangi answer,Melody / fills,13,17,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Answer,Sarangi answer,Melody / fills,21,25,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Theme,Harmonium,Harmony / texture,9,29,region
+39,Indian classical and semi-classical,Hindustani Rupak Bansuri Study,Bhimpalasi,Rupak,7 matras (3+2+2),Karuna • reflection,72,7/4,Return,Santoor,Melody / fills,25,29,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Intro,Tambura,Drone / ambience,1,33,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Refrain,Lead vocal,Vocals,5,29,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Intro,Veena,Melody / fills,1,5,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Rhythm,Veena,Melody / fills,13,21,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Finish,Veena,Melody / fills,29,33,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Refrain,Violin,Melody / fills,9,13,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Melodic lift,Violin,Melody / fills,21,29,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Refrain,Mridangam,Rhythm,5,33,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Rhythm,Ghatam,Rhythm,13,29,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Rhythm,Kanjira,Rhythm,13,21,region
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Refrain,Cymbals,Accents / FX,5,5.25,accent
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Melodic lift,Cymbals,Accents / FX,21,21.25,accent
+40,Indian classical and semi-classical,Carnatic Tillana Inspired,Dhanashri,Adi,8 counts (4+2+2),Ananda • rhythmic joy,116,4/4,Finish,Cymbals,Accents / FX,31,31.25,accent
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Intro,Folk flute,Melody / fills,1,5,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Refrain,Folk flute,Melody / fills,13,21,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Outro,Folk flute,Melody / fills,37,41,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Verse,Dappu,Rhythm,5,37,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Verse,Dholak,Rhythm,5,37,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Intro,Drone strings,Drone / ambience,1,41,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Verse,Lead vocal,Vocals,5,37,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Refrain,Group refrain,Vocals,13,21,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Refrain,Group refrain,Vocals,29,37,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Verse,Plucked strings,Harmony / texture,5,37,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Refrain,Handclaps,Rhythm,13,21,region
+41,"Indian folk, festivals and weddings",Telugu Village Folk Song,Suddha Dhanyasi,Keharwa-inspired,8 matras (4+4),Ananda • rustic joy,108,4/4,Refrain,Handclaps,Rhythm,29,37,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Welcome,Nadaswaram,Melody / fills,1,33,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Welcome,Thavil,Rhythm,1,17,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Celebrate,Thavil,Rhythm,25,33,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Procession,Mridangam,Rhythm,9,25,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Welcome,Tambura,Drone / ambience,1,33,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Ceremony,Veena,Melody / fills,17,25,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Welcome,Temple bells,Accents / FX,1,1.25,accent
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Ceremony,Temple bells,Accents / FX,17,17.25,accent
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Celebrate,Temple bells,Accents / FX,25,25.25,accent
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Procession,Flute replies,Melody / fills,13,17,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Ceremony,Flute replies,Melody / fills,21,25,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Celebrate,Flute replies,Melody / fills,29,33,region
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Procession,Cymbals,Accents / FX,9,9.25,accent
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Celebrate,Cymbals,Accents / FX,25,25.25,accent
+42,"Indian folk, festivals and weddings",South Indian Wedding Procession,Mohanam,Adi,8 counts (4+2+2),Mangalam • celebration,112,4/4,Celebrate,Cymbals,Accents / FX,31,31.25,accent
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Call,Dappu,Rhythm,1,41,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Procession,Dhol,Rhythm,9,37,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Call,Folk flute,Melody / fills,1,13,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Group chant,Folk flute,Melody / fills,21,25,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Close,Folk flute,Melody / fills,37,41,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Procession,Lead vocal,Vocals,9,37,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Group chant,Group response,Vocals,17,37,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Call,Drone,Drone / ambience,1,41,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Group chant,Handclaps,Rhythm,17,37,region
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Procession,Cymbals,Accents / FX,9,9.25,accent
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Climax,Cymbals,Accents / FX,25,25.25,accent
+43,"Indian folk, festivals and weddings",Bonalu Festival Groove,Bilahari,Keharwa-inspired,8 matras (4+4),Veera • festivity,124,4/4,Close,Cymbals,Accents / FX,39,39.25,accent
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Intro,Dhol,Rhythm,1,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Verse,Dholak,Rhythm,9,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Verse,Handclaps,Rhythm,9,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Intro,Harmonium,Harmony / texture,1,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Verse,Lead vocal,Vocals,9,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Refrain,Group vocals,Vocals,17,25,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Dance peak,Group vocals,Vocals,33,41,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Intro,Shehnai,Melody / fills,1,9,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Verse two,Shehnai,Melody / fills,25,33,region
+44,"Indian folk, festivals and weddings",Gujarati Garba Inspired,Khamaj,Keharwa-inspired,8 matras (4+4),Ananda • community,124,4/4,Refrain,Bass,Bass,17,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Intro,Dhol,Rhythm,1,25,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Final hook,Dhol,Rhythm,33,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Intro,Tumbi,Melody / fills,1,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Verse,Chimta,Rhythm,9,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Verse,Bass guitar,Bass,9,25,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Final hook,Bass guitar,Bass,33,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Verse,Lead vocal,Vocals,9,25,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Final hook,Lead vocal,Vocals,33,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Hook,Group shouts,Vocals,17,25,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Final hook,Group shouts,Vocals,33,41,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Intro,Algoza,Melody / fills,1,9,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Break,Algoza,Melody / fills,25,33,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Hook,Synth chords,Harmony / texture,17,25,region
+45,"Indian folk, festivals and weddings",Punjabi Bhangra Inspired,Desh,Keharwa-inspired,8 matras (4+4),Veera • celebration,132,4/4,Final hook,Synth chords,Harmony / texture,33,41,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Invocation,Tambura,Drone / ambience,1,33,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Invocation,Veena,Melody / fills,1,13,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Resolve,Veena,Melody / fills,25,33,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Invocation,Bansuri,Melody / fills,5,9,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Theme,Bansuri,Melody / fills,13,17,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Theme,Mridangam,Rhythm,9,29,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Theme,Strings,Harmony / texture,9,29,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Orchestral rise,Choir,Vocals,17,25,region
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Theme,Timpani,Accents / FX,9,9.25,accent
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Orchestral rise,Timpani,Accents / FX,17,17.25,accent
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Resolve,Timpani,Accents / FX,25,25.25,accent
+46,Indo-Western cinematic fusion,Indian Orchestral Devotional Fusion,Hindolam,Adi,8 counts (4+2+2),Bhakti • awe,82,4/4,Orchestral rise,Cello bass,Bass,17,29,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Texture,Tanpura,Drone / ambience,1,33,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Texture,Veena,Melody / fills,1,9,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Veena,Melody / fills,13,17,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Fade,Veena,Melody / fills,25,33,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Bansuri,Melody / fills,9,13,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Variation,Bansuri,Melody / fills,17,25,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Dholak,Rhythm,9,29,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Lo-fi kick and rim,Rhythm,9,29,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Rhodes,Harmony / texture,9,29,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Groove,Sub bass,Bass,13,29,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Texture,Vinyl texture,Drone / ambience,1,9,region
+47,Indo-Western cinematic fusion,Indian Lo-fi Beat Fusion,Kapi,Keharwa-inspired,8 matras (4+4),Shanta • nostalgia,82,4/4,Fade,Vinyl texture,Drone / ambience,25,33,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Theme,Tanpura,Drone / ambience,1,33,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Theme,Sitar,Melody / fills,1,9,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Dialogue,Sitar,Melody / fills,17,25,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Return,Sitar,Melody / fills,29,33,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Theme,Tabla,Rhythm,5,33,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Groove,Upright bass,Bass,9,33,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Groove,Brush drums,Rhythm,9,25,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Groove,Jazz piano,Harmony / texture,9,29,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Groove,Bansuri,Melody / fills,9,17,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Return,Bansuri,Melody / fills,25,29,region
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Groove,Cymbal accents,Accents / FX,9,9.25,accent
+48,Indo-Western cinematic fusion,Tabla and Jazz Fusion,Yaman,Teentaal,16 matras (4+4+4+4),Adbhuta • curiosity,108,4/4,Return,Cymbal accents,Accents / FX,25,25.25,accent
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Build,Tanpura,Drone / ambience,1,41,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Build,Veena hook,Melody / fills,1,17,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Drop,Veena hook,Melody / fills,25,41,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Build,Four-on-floor kick,Rhythm,5,17,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Drop,Four-on-floor kick,Rhythm,25,37,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Hook,Dhol,Rhythm,9,17,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Drop,Dhol,Rhythm,25,37,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Hook,Synth bass,Bass,9,17,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Drop,Synth bass,Bass,25,37,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Build,Pad,Harmony / texture,1,9,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Break,Pad,Harmony / texture,17,25,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Close,Pad,Harmony / texture,37,41,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Break,Bansuri,Melody / fills,17,25,region
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Build,Riser,Accents / FX,8,8.25,accent
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Break,Riser,Accents / FX,24,24.25,accent
+49,Indo-Western cinematic fusion,Indian Electronic Dance Fusion,Natabhairavi,Keharwa-inspired,8 matras (4+4),Ananda • kinetic energy,126,4/4,Close,Riser,Accents / FX,36,36.25,accent
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Drone,Tanpura,Drone / ambience,1,33,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Flute,Bansuri,Melody / fills,9,17,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Rest,Bansuri,Melody / fills,25,29,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Flute,Veena fragments,Melody / fills,13,17,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Expansion,Veena fragments,Melody / fills,21,25,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Drone,Air pad,Harmony / texture,5,29,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Expansion,Bowed texture,Harmony / texture,17,25,region
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Drone,Soft chimes,Accents / FX,1,1.25,accent
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Flute,Soft chimes,Accents / FX,9,9.25,accent
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Rest,Soft chimes,Accents / FX,25,25.25,accent
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Rest,Soft chimes,Accents / FX,31,31.25,accent
+50,Indo-Western cinematic fusion,Indian Ambient Meditation Fusion,Revati,Free rhythm,No fixed tala,Shanta • inward focus,60,4/4,Expansion,Low atmosphere,Drone / ambience,17,33,region

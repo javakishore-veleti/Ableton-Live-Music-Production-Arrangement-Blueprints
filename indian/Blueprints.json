@@ -1,0 +1,7997 @@
+[
+  {
+    "number": 1,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Cinematic Rama Devotional",
+    "raga": "Mohanam",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 72,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 24,
+    "seconds": 80.0,
+    "emotion": "Bhakti • reverence",
+    "sections": [
+      [
+        "Invocation",
+        8
+      ],
+      [
+        "Shloka",
+        8
+      ],
+      [
+        "Elevation",
+        4
+      ],
+      [
+        "Resolve",
+        4
+      ]
+    ],
+    "intent": "A sacred invocation rises into a vocal-led Rama shloka.",
+    "reason": "Mohanam is a creative bright melodic choice; let veena replies frame the long chant. Bells and timpani mark transitions, not every beat.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "3-8,16!,24!",
+        "spans": [
+          {
+            "start": 3,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 16,
+            "end": 16.25,
+            "kind": "accent"
+          },
+          {
+            "start": 24,
+            "end": 24.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Temple bells",
+        "role": "X",
+        "regions": "1!,9!,23!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 23,
+            "end": 23.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Ambient pad",
+        "role": "H",
+        "regions": "2-8,17-24",
+        "spans": [
+          {
+            "start": 2,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead chant",
+        "role": "V",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena replies",
+        "role": "M",
+        "regions": "12,16,20,24",
+        "spans": [
+          {
+            "start": 12,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 16,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 20,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Orchestral strings",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cello bass",
+        "role": "B",
+        "regions": "13-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-23",
+        "spans": [
+          {
+            "start": 9,
+            "end": 24,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Timpani",
+        "role": "X",
+        "regions": "9!,17!,19!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 19,
+            "end": 19.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "01-cinematic-rama-devotional/arrangement.png",
+    "readme": "01-cinematic-rama-devotional/README.md"
+  },
+  {
+    "number": 2,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Shiva Morning Devotion",
+    "raga": "Revati",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 100,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 76.8,
+    "emotion": "Bhakti • energy • peace",
+    "sections": [
+      [
+        "Sacred Morning Invocation",
+        8
+      ],
+      [
+        "Rhythmic Shiva Chant",
+        8
+      ],
+      [
+        "Devotional Climax",
+        8
+      ],
+      [
+        "Meditative Resolution",
+        8
+      ]
+    ],
+    "intent": "Sacred dawn flute leads into Om Namah Shivaya chanting and a peaceful close.",
+    "reason": "Revati is a suggested contemplative palette. Keep the opening spacious, then use mridangam subdivisions, damaru accents and choir to lift energy without speeding up.",
+    "tracks": [
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,15-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bells",
+        "role": "X",
+        "regions": "1!,9!,17!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,12-16,21-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 12,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft synth pad",
+        "role": "H",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead chant",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Damaru accents",
+        "role": "P",
+        "regions": "17-18,21-22",
+        "spans": [
+          {
+            "start": 17,
+            "end": 19,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 23,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Choir",
+        "role": "V",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "02-shiva-morning-devotion/arrangement.png",
+    "readme": "02-shiva-morning-devotion/README.md"
+  },
+  {
+    "number": 3,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Venkateswara Morning Prayer",
+    "raga": "Bowli",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 68,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 112.941,
+    "emotion": "Shanta • devotion",
+    "sections": [
+      [
+        "Dawn",
+        8
+      ],
+      [
+        "Prayer",
+        8
+      ],
+      [
+        "Blessing",
+        8
+      ],
+      [
+        "Close",
+        8
+      ]
+    ],
+    "intent": "A gentle temple morning opens into a prayer and settles.",
+    "reason": "Use Bowli as a morning-inspired choice. Let a restrained flute and veena exchange leave space for clear prayer diction.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bells",
+        "role": "X",
+        "regions": "1!,9!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,21-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,15-16,23-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin harmony",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft choir",
+        "role": "V",
+        "regions": "21-24",
+        "spans": [
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "03-venkateswara-morning-prayer/arrangement.png",
+    "readme": "03-venkateswara-morning-prayer/README.md"
+  },
+  {
+    "number": 4,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Ganesha Auspicious Invocation",
+    "raga": "Hamsadhwani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 104,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 73.846,
+    "emotion": "Bhakti • mangalam",
+    "sections": [
+      [
+        "Invocation",
+        4
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Response",
+        8
+      ],
+      [
+        "Peak",
+        8
+      ],
+      [
+        "Close",
+        4
+      ]
+    ],
+    "intent": "A brisk auspicious theme invites group chanting.",
+    "reason": "Choose Hamsadhwani for a buoyant original motif; group voices answer rather than double every phrase.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-4,11-12,19-20,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 11,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 19,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Flute",
+        "role": "M",
+        "regions": "3-4,13-20",
+        "spans": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead chant",
+        "role": "V",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group response",
+        "role": "V",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-30",
+        "spans": [
+          {
+            "start": 5,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bells",
+        "role": "X",
+        "regions": "1!,5!,21!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 5,
+            "end": 5.25,
+            "kind": "accent"
+          },
+          {
+            "start": 21,
+            "end": 21.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "04-ganesha-auspicious-invocation/arrangement.png",
+    "readme": "04-ganesha-auspicious-invocation/README.md"
+  },
+  {
+    "number": 5,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Durga Shakti Devotional",
+    "raga": "Simhendramadhyamam",
+    "tala": "Misra Chapu",
+    "tala_cycle": "7 units (3+4)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 7/8 bar per cycle and eighth notes for the units. Accent the 3+4 grouping; the quarter-note BPM is the DAW tempo.",
+    "bpm": 100,
+    "meter": "7/8",
+    "quarter_notes_per_bar": 3.5,
+    "total": 32,
+    "seconds": 67.2,
+    "emotion": "Veera • bhakti",
+    "sections": [
+      [
+        "Invocation",
+        8
+      ],
+      [
+        "Chant",
+        8
+      ],
+      [
+        "Shakti rise",
+        8
+      ],
+      [
+        "Victory",
+        8
+      ]
+    ],
+    "intent": "A commanding chant builds toward a radiant climax.",
+    "reason": "Use the raga-inspired contour to create intensity; keep the seven-unit percussion cycle audible under the chant.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,15-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead chant",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-30",
+        "spans": [
+          {
+            "start": 9,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Choir",
+        "role": "V",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bell",
+        "role": "X",
+        "regions": "1!,17!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.1428571428571428,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.142857142857142,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.142857142857142,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "05-durga-shakti-devotional/arrangement.png",
+    "readme": "05-durga-shakti-devotional/README.md"
+  },
+  {
+    "number": 6,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Krishna Flute Devotion",
+    "raga": "Brindavana Saranga",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 84,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 91.429,
+    "emotion": "Madhurya • devotion",
+    "sections": [
+      [
+        "Flute call",
+        8
+      ],
+      [
+        "Bhajan",
+        8
+      ],
+      [
+        "Response",
+        8
+      ],
+      [
+        "Peace",
+        8
+      ]
+    ],
+    "intent": "The flute invites an intimate Krishna bhajan with communal responses.",
+    "reason": "Treat the raga as a melodic framework, not a scale run. Bansuri phrases and vocal responses should breathe.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,15-16,23-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-26",
+        "spans": [
+          {
+            "start": 9,
+            "end": 27,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group response",
+        "role": "V",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-26",
+        "spans": [
+          {
+            "start": 9,
+            "end": 27,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Manjira",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bell",
+        "role": "X",
+        "regions": "1!,9!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "06-krishna-flute-devotion/arrangement.png",
+    "readme": "06-krishna-flute-devotion/README.md"
+  },
+  {
+    "number": 7,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Hanuman Courage Chant",
+    "raga": "Arabhi",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 112,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 68.571,
+    "emotion": "Veera • devotion",
+    "sections": [
+      [
+        "Call",
+        4
+      ],
+      [
+        "Chant",
+        8
+      ],
+      [
+        "March",
+        8
+      ],
+      [
+        "Peak",
+        8
+      ],
+      [
+        "Close",
+        4
+      ]
+    ],
+    "intent": "An assertive devotional call becomes an energetic group chant.",
+    "reason": "Keep short original vocal phrases over a steady cycle; add large drums at the peak without masking the mridangam.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Nadaswaram",
+        "role": "M",
+        "regions": "1-4,13-16,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead chant",
+        "role": "V",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group chant",
+        "role": "V",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-30",
+        "spans": [
+          {
+            "start": 5,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbals",
+        "role": "X",
+        "regions": "5!,21!,29!",
+        "spans": [
+          {
+            "start": 5,
+            "end": 5.25,
+            "kind": "accent"
+          },
+          {
+            "start": 21,
+            "end": 21.25,
+            "kind": "accent"
+          },
+          {
+            "start": 29,
+            "end": 29.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "07-hanuman-courage-chant/arrangement.png",
+    "readme": "07-hanuman-courage-chant/README.md"
+  },
+  {
+    "number": 8,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Lakshmi Evening Prayer",
+    "raga": "Kalyani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 76,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 101.053,
+    "emotion": "Bhakti • gratitude",
+    "sections": [
+      [
+        "Lamp",
+        8
+      ],
+      [
+        "Prayer",
+        8
+      ],
+      [
+        "Elevation",
+        8
+      ],
+      [
+        "Benediction",
+        8
+      ]
+    ],
+    "intent": "A glowing veena opening develops into a calm prayer.",
+    "reason": "Kalyani is a suggested expansive palette; favour sustained phrases and light accompaniment over dense chord changes.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,15-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Flute",
+        "role": "M",
+        "regions": "5-8,17-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "13-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft choir",
+        "role": "V",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bells",
+        "role": "X",
+        "regions": "1!,9!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "08-lakshmi-evening-prayer/arrangement.png",
+    "readme": "08-lakshmi-evening-prayer/README.md"
+  },
+  {
+    "number": 9,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Bhajan Call and Response",
+    "raga": "Yaman",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 88,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 87.273,
+    "emotion": "Bhakti • community",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Lead call",
+        8
+      ],
+      [
+        "Group reply",
+        8
+      ],
+      [
+        "Full refrain",
+        8
+      ],
+      [
+        "Close",
+        4
+      ]
+    ],
+    "intent": "An intimate prayer becomes a participatory refrain.",
+    "reason": "Yaman is a suggested Hindustani melodic palette; let call and response govern the density rather than constant singing.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "1-28",
+        "spans": [
+          {
+            "start": 1,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group response",
+        "role": "V",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "5-30",
+        "spans": [
+          {
+            "start": 5,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Manjira",
+        "role": "P",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-4,11-12,19-20,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 11,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 19,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bell",
+        "role": "X",
+        "regions": "1!,21!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 21,
+            "end": 21.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "09-bhajan-call-and-response/arrangement.png",
+    "readme": "09-bhajan-call-and-response/README.md"
+  },
+  {
+    "number": 10,
+    "category": "Indian devotional music",
+    "category_index": 0,
+    "title": "Sufi Qawwali Inspired Build",
+    "raga": "Kafi",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 102,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 94.118,
+    "emotion": "Spiritual yearning • ecstasy",
+    "sections": [
+      [
+        "Prelude",
+        8
+      ],
+      [
+        "Lead",
+        8
+      ],
+      [
+        "Answers",
+        8
+      ],
+      [
+        "Climax",
+        8
+      ],
+      [
+        "Release",
+        8
+      ]
+    ],
+    "intent": "Gradual repetition and alternating singers build communal spiritual energy.",
+    "reason": "Use Kafi as a creative framework; keep the harmonium and dholak cycle stable and build vocal density gradually.",
+    "tracks": [
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Response singers",
+        "role": "V",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "9-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Plucked drone",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Accent cymbal",
+        "role": "X",
+        "regions": "9!,25!,37!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 37,
+            "end": 37.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "10-sufi-qawwali-inspired-build/arrangement.png",
+    "readme": "10-sufi-qawwali-inspired-build/README.md"
+  },
+  {
+    "number": 11,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Temple Sunrise Background Score",
+    "raga": "Malahari",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 66,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 116.364,
+    "emotion": "Shanta • wonder",
+    "sections": [
+      [
+        "First light",
+        8
+      ],
+      [
+        "Reveal",
+        8
+      ],
+      [
+        "Elevation",
+        8
+      ],
+      [
+        "Rest",
+        8
+      ]
+    ],
+    "intent": "An instrumental temple vista opens slowly as light spreads.",
+    "reason": "A Malahari-inspired melodic sketch can stay spare; use the drone and tanpura as continuity and introduce strings only at the reveal.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-12,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "High strings",
+        "role": "H",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft mridangam",
+        "role": "P",
+        "regions": "13-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bell",
+        "role": "X",
+        "regions": "1!,9!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Ambient pad",
+        "role": "H",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "11-temple-sunrise-background-score/arrangement.png",
+    "readme": "11-temple-sunrise-background-score/README.md"
+  },
+  {
+    "number": 12,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Mother and Child Bond",
+    "raga": "Neelambari",
+    "tala": "Dadra-inspired",
+    "tala_cycle": "6 matras (3+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Map one matra to each quarter note; two 3/4 bars make one six-matra cycle. Preserve the 3+3 grouping.",
+    "bpm": 66,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 87.273,
+    "emotion": "Vatsalya • tenderness",
+    "sections": [
+      [
+        "Lullaby",
+        8
+      ],
+      [
+        "Connection",
+        8
+      ],
+      [
+        "Warm lift",
+        8
+      ],
+      [
+        "Rest",
+        8
+      ]
+    ],
+    "intent": "A rocking gentle motif supports a family scene.",
+    "reason": "Choose Neelambari as a lullaby-inspired palette; the six-count sway and soft plucks preserve intimacy.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "5-8,17-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Felt piano",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Solo violin",
+        "role": "M",
+        "regions": "9-16,21-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft kanjira",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Warm strings",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Chimes",
+        "role": "X",
+        "regions": "1!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.3333333333333333,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.333333333333332,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "12-mother-and-child-bond/arrangement.png",
+    "readme": "12-mother-and-child-bond/README.md"
+  },
+  {
+    "number": 13,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Village Morning Life",
+    "raga": "Suddha Saveri",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 102,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 75.294,
+    "emotion": "Haasya • simplicity",
+    "sections": [
+      [
+        "Dawn",
+        8
+      ],
+      [
+        "Activity",
+        8
+      ],
+      [
+        "Play",
+        8
+      ],
+      [
+        "Home",
+        8
+      ]
+    ],
+    "intent": "A rustic flute theme becomes lively as the village wakes.",
+    "reason": "Use short Suddha Saveri-inspired calls and a repeating folk pulse; dappu enters only once the activity begins.",
+    "tracks": [
+      {
+        "name": "Folk flute",
+        "role": "M",
+        "regions": "1-12,17-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,25-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dappu",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Acoustic guitar",
+        "role": "H",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bell",
+        "role": "X",
+        "regions": "1!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "13-village-morning-life/arrangement.png",
+    "readme": "13-village-morning-life/README.md"
+  },
+  {
+    "number": 14,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Family Reunion Score",
+    "raga": "Kalyani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 90,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 85.333,
+    "emotion": "Ananda • affection",
+    "sections": [
+      [
+        "Waiting",
+        8
+      ],
+      [
+        "Meeting",
+        8
+      ],
+      [
+        "Embrace",
+        8
+      ],
+      [
+        "Resolve",
+        8
+      ]
+    ],
+    "intent": "A restrained motif opens into warmth as family members reunite.",
+    "reason": "Choose Kalyani for a broad melodic idea; use violin doubling only at the embrace, leaving the veena clear.",
+    "tracks": [
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Solo violin",
+        "role": "M",
+        "regions": "9-16,25-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "5-8,17-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Piano",
+        "role": "H",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft choir",
+        "role": "V",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "14-family-reunion-score/arrangement.png",
+    "readme": "14-family-reunion-score/README.md"
+  },
+  {
+    "number": 15,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Separation and Longing",
+    "raga": "Subhapantuvarali",
+    "tala": "Misra Chapu",
+    "tala_cycle": "7 units (3+4)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 7/8 bar per cycle and eighth notes for the units. Accent the 3+4 grouping; the quarter-note BPM is the DAW tempo.",
+    "bpm": 64,
+    "meter": "7/8",
+    "quarter_notes_per_bar": 3.5,
+    "total": 32,
+    "seconds": 105.0,
+    "emotion": "Karuna • longing",
+    "sections": [
+      [
+        "Solitude",
+        8
+      ],
+      [
+        "Memory",
+        8
+      ],
+      [
+        "Lament",
+        8
+      ],
+      [
+        "Silence",
+        8
+      ]
+    ],
+    "intent": "A lone motif grows into a controlled lament then retreats.",
+    "reason": "Use expressive phrase shapes and pauses; do not equate the raga with one fixed emotion. Sparse percussion should not crowd the lament.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Solo violin",
+        "role": "M",
+        "regions": "1-12,17-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,25-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cello",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft strings",
+        "role": "H",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "25-30",
+        "spans": [
+          {
+            "start": 25,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "13-20",
+        "spans": [
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low bell",
+        "role": "X",
+        "regions": "1!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.1428571428571428,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.142857142857142,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "15-separation-and-longing/arrangement.png",
+    "readme": "15-separation-and-longing/README.md"
+  },
+  {
+    "number": 16,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Hero Introduction Score",
+    "raga": "Shanmukhapriya",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 116,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 82.759,
+    "emotion": "Veera • confidence",
+    "sections": [
+      [
+        "Shadow",
+        8
+      ],
+      [
+        "Reveal",
+        8
+      ],
+      [
+        "Stride",
+        8
+      ],
+      [
+        "Hero peak",
+        8
+      ],
+      [
+        "Tag",
+        8
+      ]
+    ],
+    "intent": "A bold original motif emerges from low rhythm to a heroic statement.",
+    "reason": "Use Shanmukhapriya as a dramatic palette; a stable tala-inspired pulse grounds the orchestral accents.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena motif",
+        "role": "M",
+        "regions": "5-16,25-40",
+        "spans": [
+          {
+            "start": 5,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Nadaswaram",
+        "role": "M",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Brass",
+        "role": "H",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Choir",
+        "role": "V",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Impact",
+        "role": "X",
+        "regions": "9!,25!,39!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 39,
+            "end": 39.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "16-hero-introduction-score/arrangement.png",
+    "readme": "16-hero-introduction-score/README.md"
+  },
+  {
+    "number": 17,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Suspense in a Temple Corridor",
+    "raga": "Pantuvarali",
+    "tala": "Khanda Chapu",
+    "tala_cycle": "5 units (2+3)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 5/8 bar per cycle, with eighth-note units and 2+3 grouping. The quarter-note BPM is the DAW tempo.",
+    "bpm": 84,
+    "meter": "5/8",
+    "quarter_notes_per_bar": 2.5,
+    "total": 32,
+    "seconds": 57.143,
+    "emotion": "Bhayanaka • uncertainty",
+    "sections": [
+      [
+        "Stillness",
+        8
+      ],
+      [
+        "Clues",
+        8
+      ],
+      [
+        "Tension",
+        8
+      ],
+      [
+        "Release",
+        8
+      ]
+    ],
+    "intent": "Unsettling sparse phrases and a five-unit pulse suggest mystery.",
+    "reason": "Use Pantuvarali-inspired fragments rather than constant dissonance; add short kanjira strokes and silence between clues.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena fragments",
+        "role": "M",
+        "regions": "1-6,11-16,25-28",
+        "spans": [
+          {
+            "start": 1,
+            "end": 7,
+            "kind": "region"
+          },
+          {
+            "start": 11,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "5-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Breathy flute",
+        "role": "M",
+        "regions": "9-16,29-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Metallic accent",
+        "role": "X",
+        "regions": "8!,17!,24!",
+        "spans": [
+          {
+            "start": 8,
+            "end": 8.2,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.2,
+            "kind": "accent"
+          },
+          {
+            "start": 24,
+            "end": 24.2,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Dark pad",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "17-suspense-in-a-temple-corridor/arrangement.png",
+    "readme": "17-suspense-in-a-temple-corridor/README.md"
+  },
+  {
+    "number": 18,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Mythological Battle Underscore",
+    "raga": "Kiravani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 126,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 76.19,
+    "emotion": "Veera • urgency",
+    "sections": [
+      [
+        "Prepare",
+        8
+      ],
+      [
+        "Advance",
+        8
+      ],
+      [
+        "Clash",
+        8
+      ],
+      [
+        "Victory",
+        8
+      ],
+      [
+        "Resolve",
+        8
+      ]
+    ],
+    "intent": "A recurring motif drives a dramatic confrontation and release.",
+    "reason": "Use a Kiravani-inspired motif with stable Sa support; distinguish traditional percussion from cinematic hybrid drums.",
+    "tracks": [
+      {
+        "name": "Low tanpura",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena motif",
+        "role": "M",
+        "regions": "1-8,17-24,33-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Damaru",
+        "role": "P",
+        "regions": "9-16,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Hybrid drums",
+        "role": "P",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Low strings",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Brass",
+        "role": "H",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Choir",
+        "role": "V",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Impact",
+        "role": "X",
+        "regions": "9!,17!,25!,33!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 33,
+            "end": 33.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "18-mythological-battle-underscore/arrangement.png",
+    "readme": "18-mythological-battle-underscore/README.md"
+  },
+  {
+    "number": 19,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Rain and River Landscape",
+    "raga": "Amritavarshini",
+    "tala": "Rupaka-inspired",
+    "tala_cycle": "3-count practice model",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 3/4 bar as a simplified three-count practice cycle. Rupaka tala has multiple counting conventions; this is a DAW sketch, not a full classical tala lesson.",
+    "bpm": 90,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 64.0,
+    "emotion": "Adbhuta • freshness",
+    "sections": [
+      [
+        "Mist",
+        8
+      ],
+      [
+        "Raindrops",
+        8
+      ],
+      [
+        "Flow",
+        8
+      ],
+      [
+        "Horizon",
+        8
+      ]
+    ],
+    "intent": "Cascading veena and flute gestures suggest water and renewal.",
+    "reason": "Use Amritavarshini as a creative rain-scene association; the three-count DAW sketch leaves room for free melodic ornament.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-12,17-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "5-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft mridangam",
+        "role": "P",
+        "regions": "13-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Granular water texture",
+        "role": "D",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Chimes",
+        "role": "X",
+        "regions": "1!,17!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.3333333333333333,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.333333333333332,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.333333333333332,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "19-rain-and-river-landscape/arrangement.png",
+    "readme": "19-rain-and-river-landscape/README.md"
+  },
+  {
+    "number": 20,
+    "category": "Indian cinematic background scoring",
+    "category_index": 1,
+    "title": "Triumphant Homecoming",
+    "raga": "Bilahari",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 110,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 69.818,
+    "emotion": "Ananda • victory",
+    "sections": [
+      [
+        "Anticipation",
+        8
+      ],
+      [
+        "Arrival",
+        8
+      ],
+      [
+        "Celebration",
+        8
+      ],
+      [
+        "Finale",
+        8
+      ]
+    ],
+    "intent": "A lively melody and ceremonial percussion welcome a return.",
+    "reason": "Bilahari is a suggested buoyant melodic choice; stage nadaswaram at the arrival and give the ending a concise tag.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,21-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Nadaswaram",
+        "role": "M",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Thavil",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,15-16,29-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbals",
+        "role": "X",
+        "regions": "9!,17!,29!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 29,
+            "end": 29.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "20-triumphant-homecoming/arrangement.png",
+    "readme": "20-triumphant-homecoming/README.md"
+  },
+  {
+    "number": 21,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Early Morning Cute Romance",
+    "raga": "Hamsadhwani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 100,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 76.8,
+    "emotion": "Shringara • playfulness",
+    "sections": [
+      [
+        "Morning",
+        8
+      ],
+      [
+        "Meet",
+        8
+      ],
+      [
+        "Play",
+        8
+      ],
+      [
+        "Smile",
+        8
+      ]
+    ],
+    "intent": "A flute and veena sketch suggests newlywed tenderness and gentle rhythm.",
+    "reason": "Choose a bright original motif; use long notes initially, then add light mridangam and flowing replies without increasing BPM.",
+    "tracks": [
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft drone",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena replies",
+        "role": "M",
+        "regions": "5-8,13-20,25-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Piano",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Warm strings",
+        "role": "H",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Light mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Shaker",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harp accents",
+        "role": "X",
+        "regions": "9!,17!,31!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "21-early-morning-cute-romance/arrangement.png",
+    "readme": "21-early-morning-cute-romance/README.md"
+  },
+  {
+    "number": 22,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Telugu Romantic Duet",
+    "raga": "Kapi",
+    "tala": "Dadra-inspired",
+    "tala_cycle": "6 matras (3+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Map one matra to each quarter note; two 3/4 bars make one six-matra cycle. Preserve the 3+3 grouping.",
+    "bpm": 84,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 68.571,
+    "emotion": "Shringara • intimacy",
+    "sections": [
+      [
+        "Prelude",
+        8
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Charanam",
+        8
+      ],
+      [
+        "Duet return",
+        8
+      ]
+    ],
+    "intent": "Two singers exchange affectionate phrases before joining.",
+    "reason": "Use a Kapi-inspired melodic framework; keep expressive slides and singer phrasing distinct from a fixed scale.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,15-16,25-28",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Male vocal",
+        "role": "V",
+        "regions": "9-16,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Female vocal",
+        "role": "V",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-30",
+        "spans": [
+          {
+            "start": 9,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft keys",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "22-telugu-romantic-duet/arrangement.png",
+    "readme": "22-telugu-romantic-duet/README.md"
+  },
+  {
+    "number": 23,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "First Love Film Song",
+    "raga": "Mohanam",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 106,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 72.453,
+    "emotion": "Shringara • innocence",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Interlude",
+        4
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Refrain",
+        8
+      ]
+    ],
+    "intent": "A playful hook grows into a vocal refrain.",
+    "reason": "Mohanam is a suggested simple motif palette; keep the lead clear and use flute as a short answer only.",
+    "tracks": [
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-4,13-16,25-26",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 27,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-12,17-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-4,13-16,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Guitar",
+        "role": "H",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "5-30",
+        "spans": [
+          {
+            "start": 5,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Shaker",
+        "role": "P",
+        "regions": "9-12,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass",
+        "role": "B",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Backing vocals",
+        "role": "V",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "23-first-love-film-song/arrangement.png",
+    "readme": "23-first-love-film-song/README.md"
+  },
+  {
+    "number": 24,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Rainy-Day Love Song",
+    "raga": "Kedaragowla",
+    "tala": "Dadra-inspired",
+    "tala_cycle": "6 matras (3+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Map one matra to each quarter note; two 3/4 bars make one six-matra cycle. Preserve the 3+3 grouping.",
+    "bpm": 78,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 73.846,
+    "emotion": "Shringara • longing",
+    "sections": [
+      [
+        "Rain",
+        8
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Refrain",
+        8
+      ]
+    ],
+    "intent": "A soft swinging love song carries a gentle rain-scene pulse.",
+    "reason": "Use the raga as phrase inspiration, not a claim of traditional rendition; keep dholak and shaker gentle under the voice.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,15-16,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Acoustic guitar",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Rain ambience",
+        "role": "D",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "24-rainy-day-love-song/arrangement.png",
+    "readme": "24-rainy-day-love-song/README.md"
+  },
+  {
+    "number": 25,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Playful Telugu Couple Montage",
+    "raga": "Kadanakuthuhalam",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 118,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 65.085,
+    "emotion": "Haasya • affection",
+    "sections": [
+      [
+        "Tease",
+        8
+      ],
+      [
+        "Question",
+        8
+      ],
+      [
+        "Answer",
+        8
+      ],
+      [
+        "Playful end",
+        8
+      ]
+    ],
+    "intent": "A lively instrumental conversation follows a playful couple.",
+    "reason": "Use the suggested raga for an agile motif; short veena and flute replies should alternate rather than run together.",
+    "tracks": [
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,17-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,9-16,25-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Plucked strings",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass",
+        "role": "B",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bell",
+        "role": "X",
+        "regions": "1!,17!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "25-playful-telugu-couple-montage/arrangement.png",
+    "readme": "25-playful-telugu-couple-montage/README.md"
+  },
+  {
+    "number": 26,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Heartbreak Telugu Ballad",
+    "raga": "Charukesi",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 70,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 109.714,
+    "emotion": "Karuna • grief",
+    "sections": [
+      [
+        "Solitude",
+        8
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Memory",
+        8
+      ],
+      [
+        "Quiet close",
+        8
+      ]
+    ],
+    "intent": "A fragile vocal carries separation and unresolved emotion.",
+    "reason": "Use Charukesi-inspired phrasing with held notes; withhold large strings until the emotional peak.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Felt piano",
+        "role": "H",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Solo violin",
+        "role": "M",
+        "regions": "5-8,17-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "13-16,25-30",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cello",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft mridangam",
+        "role": "P",
+        "regions": "13-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "29-32",
+        "spans": [
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "26-heartbreak-telugu-ballad/arrangement.png",
+    "readme": "26-heartbreak-telugu-ballad/README.md"
+  },
+  {
+    "number": 27,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Telugu Wedding Love Duet",
+    "raga": "Kalyani",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 96,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 80.0,
+    "emotion": "Shringara • auspicious joy",
+    "sections": [
+      [
+        "Welcome",
+        8
+      ],
+      [
+        "Male",
+        8
+      ],
+      [
+        "Female",
+        8
+      ],
+      [
+        "Duet",
+        8
+      ]
+    ],
+    "intent": "Two vocal phrases meet over a celebratory wedding arrangement.",
+    "reason": "Kalyani is a suggested expansive palette; nadaswaram announces the occasion and veena answers the voices.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Nadaswaram",
+        "role": "M",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Male vocal",
+        "role": "V",
+        "regions": "9-16,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Female vocal",
+        "role": "V",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Thavil",
+        "role": "P",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "27-telugu-wedding-love-duet/arrangement.png",
+    "readme": "27-telugu-wedding-love-duet/README.md"
+  },
+  {
+    "number": 28,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Friendship and Campus Song",
+    "raga": "Harikambhoji",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 116,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 66.207,
+    "emotion": "Ananda • camaraderie",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Interlude",
+        4
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Group hook",
+        8
+      ]
+    ],
+    "intent": "An upbeat hook supports a friendship montage.",
+    "reason": "Use an accessible Harikambhoji-inspired melody; group voices and handclaps provide energy while guitars stay supportive.",
+    "tracks": [
+      {
+        "name": "Veena hook",
+        "role": "M",
+        "regions": "1-4,13-16,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-12,17-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group vocal",
+        "role": "V",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "5-30",
+        "spans": [
+          {
+            "start": 5,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "9-12,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Acoustic guitar",
+        "role": "H",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass",
+        "role": "B",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "13-16,25-26",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 27,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "28-friendship-and-campus-song/arrangement.png",
+    "readme": "28-friendship-and-campus-song/README.md"
+  },
+  {
+    "number": 29,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Romantic Instrumental Interlude",
+    "raga": "Behag",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 88,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 87.273,
+    "emotion": "Shringara • elegance",
+    "sections": [
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Answer",
+        8
+      ],
+      [
+        "Expansion",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A graceful flute and violin exchange fills a film-song interlude.",
+    "reason": "Behag-inspired phrasing can create contrast; keep melodic replies distinct and use the pad sparingly.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,17-24",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Solo violin",
+        "role": "M",
+        "regions": "9-16,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Guitar",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Chimes",
+        "role": "X",
+        "regions": "1!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "29-romantic-instrumental-interlude/arrangement.png",
+    "readme": "29-romantic-instrumental-interlude/README.md"
+  },
+  {
+    "number": 30,
+    "category": "Telugu film songs and romance",
+    "category_index": 2,
+    "title": "Reunion Telugu Film Song",
+    "raga": "Abheri",
+    "tala": "Dadra-inspired",
+    "tala_cycle": "6 matras (3+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Map one matra to each quarter note; two 3/4 bars make one six-matra cycle. Preserve the 3+3 grouping.",
+    "bpm": 86,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 66.977,
+    "emotion": "Karuna into ananda",
+    "sections": [
+      [
+        "Memory",
+        8
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Reunion",
+        8
+      ],
+      [
+        "Full refrain",
+        8
+      ]
+    ],
+    "intent": "A reflective hook opens into a warm reunited chorus.",
+    "reason": "Use Abheri as a suggested melodic choice; let the same original motif shift through orchestration, not an unrelated melody.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-8,15-16,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "5-8,13-16,21-24",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-30",
+        "spans": [
+          {
+            "start": 9,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft strings",
+        "role": "H",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass",
+        "role": "B",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group vocals",
+        "role": "V",
+        "regions": "25-32",
+        "spans": [
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "30-reunion-telugu-film-song/arrangement.png",
+    "readme": "30-reunion-telugu-film-song/README.md"
+  },
+  {
+    "number": 31,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Carnatic Kriti Inspired",
+    "raga": "Kharaharapriya",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 96,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 80.0,
+    "emotion": "Bhakti • introspection",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Anupallavi",
+        8
+      ],
+      [
+        "Charanam",
+        8
+      ],
+      [
+        "Return",
+        4
+      ]
+    ],
+    "intent": "A measured kriti-inspired structure uses recurring original vocal phrases.",
+    "reason": "Follow the chosen raga grammar when composing; the accompaniment should answer the voice. The chart is not a fixed kriti or notation.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-4,12!,20!,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 12,
+            "end": 12.25,
+            "kind": "accent"
+          },
+          {
+            "start": 20,
+            "end": 20.25,
+            "kind": "accent"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin",
+        "role": "H",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "21-28",
+        "spans": [
+          {
+            "start": 21,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Flute fills",
+        "role": "M",
+        "regions": "4!,12!,20!,28!",
+        "spans": [
+          {
+            "start": 4,
+            "end": 4.25,
+            "kind": "accent"
+          },
+          {
+            "start": 12,
+            "end": 12.25,
+            "kind": "accent"
+          },
+          {
+            "start": 20,
+            "end": 20.25,
+            "kind": "accent"
+          },
+          {
+            "start": 28,
+            "end": 28.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "31-carnatic-kriti-inspired/arrangement.png",
+    "readme": "31-carnatic-kriti-inspired/README.md"
+  },
+  {
+    "number": 32,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Hindustani Alap to Gat Inspired",
+    "raga": "Yaman",
+    "tala": "Teentaal",
+    "tala_cycle": "16 matras (4+4+4+4)",
+    "bars_per_cycle": 4,
+    "tala_grid_notes": "Four 4/4 bars per cycle, one quarter per matra. Learn tali, khali and theka before programming.",
+    "bpm": 84,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 91.429,
+    "emotion": "Shanta • contemplation",
+    "sections": [
+      [
+        "Alap sketch",
+        8
+      ],
+      [
+        "Gat",
+        8
+      ],
+      [
+        "Vistaar",
+        8
+      ],
+      [
+        "Finale",
+        8
+      ]
+    ],
+    "intent": "A melodic exposition opens into a measured sitar conversation.",
+    "reason": "The initial bars are an editing scaffold for an alap-like phrase; actual alap is unmetered. Introduce teentaal with the gat.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sitar lead",
+        "role": "M",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sarangi",
+        "role": "H",
+        "regions": "1-8,17-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Santoor answers",
+        "role": "M",
+        "regions": "15-16,23-24",
+        "spans": [
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Manjira",
+        "role": "X",
+        "regions": "9!,25!,32!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 32,
+            "end": 32.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "32-hindustani-alap-to-gat-inspired/arrangement.png",
+    "readme": "32-hindustani-alap-to-gat-inspired/README.md"
+  },
+  {
+    "number": 33,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Carnatic Veena Solo",
+    "raga": "Shankarabharanam",
+    "tala": "Rupaka-inspired",
+    "tala_cycle": "3-count practice model",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 3/4 bar as a simplified three-count practice cycle. Rupaka tala has multiple counting conventions; this is a DAW sketch, not a full classical tala lesson.",
+    "bpm": 90,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 64.0,
+    "emotion": "Shanta • melody",
+    "sections": [
+      [
+        "Prelude",
+        8
+      ],
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Variation",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A veena-centric study develops a short theme through ornamentation.",
+    "reason": "Use a three-count Rupaka-inspired DAW model; melody and rhythmic phrasing should be studied within the selected raga tradition.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena lead",
+        "role": "M",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin reply",
+        "role": "M",
+        "regions": "9-16,25-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Flute answer",
+        "role": "M",
+        "regions": "15-16,23-24",
+        "spans": [
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "33-carnatic-veena-solo/arrangement.png",
+    "readme": "33-carnatic-veena-solo/README.md"
+  },
+  {
+    "number": 34,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Carnatic Vocal Varnam Study",
+    "raga": "Begada",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 108,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 71.111,
+    "emotion": "Veera • discipline",
+    "sections": [
+      [
+        "Warmup",
+        8
+      ],
+      [
+        "Pallavi",
+        8
+      ],
+      [
+        "Anupallavi",
+        8
+      ],
+      [
+        "Practice return",
+        8
+      ]
+    ],
+    "intent": "A practice arrangement foregrounds rhythmic vocal articulation.",
+    "reason": "Begada is an advanced melodic suggestion; learn the phrase grammar with a teacher. This is a varnam-inspired study, not a varnam score.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin reply",
+        "role": "M",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena fills",
+        "role": "M",
+        "regions": "7-8,15-16,23-24,31-32",
+        "spans": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 31,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "34-carnatic-vocal-varnam-study/arrangement.png",
+    "readme": "34-carnatic-vocal-varnam-study/README.md"
+  },
+  {
+    "number": 35,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Mishra Chapu Classical Sketch",
+    "raga": "Anandabhairavi",
+    "tala": "Misra Chapu",
+    "tala_cycle": "7 units (3+4)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 7/8 bar per cycle and eighth notes for the units. Accent the 3+4 grouping; the quarter-note BPM is the DAW tempo.",
+    "bpm": 92,
+    "meter": "7/8",
+    "quarter_notes_per_bar": 3.5,
+    "total": 32,
+    "seconds": 73.043,
+    "emotion": "Shringara • grace",
+    "sections": [
+      [
+        "Intro",
+        8
+      ],
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Develop",
+        8
+      ],
+      [
+        "Close",
+        8
+      ]
+    ],
+    "intent": "A graceful melodic motif crosses a seven-unit cycle with delicate accompaniment.",
+    "reason": "Use Anandabhairavi-inspired phrase shapes, and rehearse the 3+4 pulse cycle before layering accompaniments.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-12,17-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin reply",
+        "role": "M",
+        "regions": "13-20,25-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-30",
+        "spans": [
+          {
+            "start": 9,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "21-24",
+        "spans": [
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "35-mishra-chapu-classical-sketch/arrangement.png",
+    "readme": "35-mishra-chapu-classical-sketch/README.md"
+  },
+  {
+    "number": 36,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Khanḍa Chapu Rhythm Dialogue",
+    "raga": "Abhogi",
+    "tala": "Khanda Chapu",
+    "tala_cycle": "5 units (2+3)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "Use one 5/8 bar per cycle, with eighth-note units and 2+3 grouping. The quarter-note BPM is the DAW tempo.",
+    "bpm": 108,
+    "meter": "5/8",
+    "quarter_notes_per_bar": 2.5,
+    "total": 32,
+    "seconds": 44.444,
+    "emotion": "Adbhuta • rhythmic curiosity",
+    "sections": [
+      [
+        "Motif",
+        8
+      ],
+      [
+        "Exchange",
+        8
+      ],
+      [
+        "Variation",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A compact melodic idea converses with a five-unit percussion cycle.",
+    "reason": "Choose Abhogi as a suggested melodic framework; practice the 2+3 grouping and keep the percussion responses clear.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "9-12,17-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin",
+        "role": "H",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "36-khanda-chapu-rhythm-dialogue/arrangement.png",
+    "readme": "36-khanda-chapu-rhythm-dialogue/README.md"
+  },
+  {
+    "number": 37,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Hindustani Thumri Inspired",
+    "raga": "Desh",
+    "tala": "Dadra-inspired",
+    "tala_cycle": "6 matras (3+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Map one matra to each quarter note; two 3/4 bars make one six-matra cycle. Preserve the 3+3 grouping.",
+    "bpm": 76,
+    "meter": "3/4",
+    "quarter_notes_per_bar": 3.0,
+    "total": 32,
+    "seconds": 75.789,
+    "emotion": "Shringara • longing",
+    "sections": [
+      [
+        "Prelude",
+        8
+      ],
+      [
+        "Vocal",
+        8
+      ],
+      [
+        "Variation",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "An expressive vocal and sarangi exchange evokes semi-classical intimacy.",
+    "reason": "Desh is a suggested palette; let vocal ornament and elastic phrasing lead while the six-count cycle stays gentle.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sarangi",
+        "role": "M",
+        "regions": "1-8,13-16,21-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "9-30",
+        "spans": [
+          {
+            "start": 9,
+            "end": 31,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "5-8,25-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft manjira",
+        "role": "X",
+        "regions": "9!,25!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.333333333333334,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.333333333333332,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "37-hindustani-thumri-inspired/arrangement.png",
+    "readme": "37-hindustani-thumri-inspired/README.md"
+  },
+  {
+    "number": 38,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Hindustani Jhaptaal Sitar Study",
+    "raga": "Bageshri",
+    "tala": "Jhaptal",
+    "tala_cycle": "10 matras (2+3+2+3)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Two 5/4 bars per cycle, each broken into 2+3 quarter-note matras. Mark the vibhags, not only the Ableton bar lines.",
+    "bpm": 82,
+    "meter": "5/4",
+    "quarter_notes_per_bar": 5.0,
+    "total": 32,
+    "seconds": 117.073,
+    "emotion": "Karuna • introspection",
+    "sections": [
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Gat",
+        8
+      ],
+      [
+        "Variation",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A sitar motif develops through a ten-matra cycle.",
+    "reason": "Bageshri is a suggested melodic palette; learn the 2+3+2+3 vibhag grouping before programming tabla strokes.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sitar lead",
+        "role": "M",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sarangi",
+        "role": "H",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Santoor reply",
+        "role": "M",
+        "regions": "13-16,21-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft harmonium",
+        "role": "H",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "38-hindustani-jhaptaal-sitar-study/arrangement.png",
+    "readme": "38-hindustani-jhaptaal-sitar-study/README.md"
+  },
+  {
+    "number": 39,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Hindustani Rupak Bansuri Study",
+    "raga": "Bhimpalasi",
+    "tala": "Rupak",
+    "tala_cycle": "7 matras (3+2+2)",
+    "bars_per_cycle": 1,
+    "tala_grid_notes": "One 7/4 bar per cycle, quarter-note matras grouped 3+2+2. In Rupak the opening is khali; avoid a heavy automatic downbeat.",
+    "bpm": 72,
+    "meter": "7/4",
+    "quarter_notes_per_bar": 7.0,
+    "total": 32,
+    "seconds": 186.667,
+    "emotion": "Karuna • reflection",
+    "sections": [
+      [
+        "Opening",
+        8
+      ],
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Answer",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A reflective bansuri study uses a seven-matra cycle.",
+    "reason": "Use Bhimpalasi-inspired phrase grammar and mark the 3+2+2 cycle; Rupak begins with khali, so do not assume its opening is a heavy drum accent.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sarangi answer",
+        "role": "M",
+        "regions": "13-16,21-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Santoor",
+        "role": "M",
+        "regions": "25-28",
+        "spans": [
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "39-hindustani-rupak-bansuri-study/arrangement.png",
+    "readme": "39-hindustani-rupak-bansuri-study/README.md"
+  },
+  {
+    "number": 40,
+    "category": "Indian classical and semi-classical",
+    "category_index": 3,
+    "title": "Carnatic Tillana Inspired",
+    "raga": "Dhanashri",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 116,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 66.207,
+    "emotion": "Ananda • rhythmic joy",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Refrain",
+        8
+      ],
+      [
+        "Rhythm",
+        8
+      ],
+      [
+        "Melodic lift",
+        8
+      ],
+      [
+        "Finish",
+        4
+      ]
+    ],
+    "intent": "A concise dance-like structure emphasizes vocal rhythmic syllables.",
+    "reason": "Use original syllables and melody, not a known tillana; let mridangam and ghatam interact while respecting the chosen raga.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-4,13-20,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Violin",
+        "role": "M",
+        "regions": "9-12,21-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Ghatam",
+        "role": "P",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Kanjira",
+        "role": "P",
+        "regions": "13-20",
+        "spans": [
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbals",
+        "role": "X",
+        "regions": "5!,21!,31!",
+        "spans": [
+          {
+            "start": 5,
+            "end": 5.25,
+            "kind": "accent"
+          },
+          {
+            "start": 21,
+            "end": 21.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "40-carnatic-tillana-inspired/arrangement.png",
+    "readme": "40-carnatic-tillana-inspired/README.md"
+  },
+  {
+    "number": 41,
+    "category": "Indian folk, festivals and weddings",
+    "category_index": 4,
+    "title": "Telugu Village Folk Song",
+    "raga": "Suddha Dhanyasi",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 108,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 88.889,
+    "emotion": "Ananda • rustic joy",
+    "sections": [
+      [
+        "Intro",
+        4
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Refrain",
+        8
+      ],
+      [
+        "Verse two",
+        8
+      ],
+      [
+        "Refrain",
+        8
+      ],
+      [
+        "Outro",
+        4
+      ]
+    ],
+    "intent": "A village dance-song builds through hand percussion and call and response.",
+    "reason": "Use the raga as a creative pitch reference rather than imposing classical grammar on folk traditions.",
+    "tracks": [
+      {
+        "name": "Folk flute",
+        "role": "M",
+        "regions": "1-4,13-20,37-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 37,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dappu",
+        "role": "P",
+        "regions": "5-36",
+        "spans": [
+          {
+            "start": 5,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "5-36",
+        "spans": [
+          {
+            "start": 5,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Drone strings",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "5-36",
+        "spans": [
+          {
+            "start": 5,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group refrain",
+        "role": "V",
+        "regions": "13-20,29-36",
+        "spans": [
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Plucked strings",
+        "role": "H",
+        "regions": "5-36",
+        "spans": [
+          {
+            "start": 5,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "13-20,29-36",
+        "spans": [
+          {
+            "start": 13,
+            "end": 21,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "41-telugu-village-folk-song/arrangement.png",
+    "readme": "41-telugu-village-folk-song/README.md"
+  },
+  {
+    "number": 42,
+    "category": "Indian folk, festivals and weddings",
+    "category_index": 4,
+    "title": "South Indian Wedding Procession",
+    "raga": "Mohanam",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 112,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 68.571,
+    "emotion": "Mangalam • celebration",
+    "sections": [
+      [
+        "Welcome",
+        8
+      ],
+      [
+        "Procession",
+        8
+      ],
+      [
+        "Ceremony",
+        8
+      ],
+      [
+        "Celebrate",
+        8
+      ]
+    ],
+    "intent": "Auspicious nadaswaram and thavil lead a wedding entrance.",
+    "reason": "Use Mohanam as an original celebratory melodic framework; allow ceremony space rather than maintaining maximum intensity.",
+    "tracks": [
+      {
+        "name": "Nadaswaram",
+        "role": "M",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Thavil",
+        "role": "P",
+        "regions": "1-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Temple bells",
+        "role": "X",
+        "regions": "1!,17!,25!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Flute replies",
+        "role": "M",
+        "regions": "13-16,21-24,29-32",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbals",
+        "role": "X",
+        "regions": "9!,25!,31!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "42-south-indian-wedding-procession/arrangement.png",
+    "readme": "42-south-indian-wedding-procession/README.md"
+  },
+  {
+    "number": 43,
+    "category": "Indian folk, festivals and weddings",
+    "category_index": 4,
+    "title": "Bonalu Festival Groove",
+    "raga": "Bilahari",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 124,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 77.419,
+    "emotion": "Veera • festivity",
+    "sections": [
+      [
+        "Call",
+        8
+      ],
+      [
+        "Procession",
+        8
+      ],
+      [
+        "Group chant",
+        8
+      ],
+      [
+        "Climax",
+        8
+      ],
+      [
+        "Close",
+        8
+      ]
+    ],
+    "intent": "A festival-inspired percussion-led procession grows with community voices.",
+    "reason": "Treat Bilahari as a melodic inspiration, not a claim that a specific festival tradition uses this raga or tala.",
+    "tracks": [
+      {
+        "name": "Dappu",
+        "role": "P",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "9-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Folk flute",
+        "role": "M",
+        "regions": "1-12,21-24,37-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 37,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group response",
+        "role": "V",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Drone",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "17-36",
+        "spans": [
+          {
+            "start": 17,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbals",
+        "role": "X",
+        "regions": "9!,25!,39!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 39,
+            "end": 39.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "43-bonalu-festival-groove/arrangement.png",
+    "readme": "43-bonalu-festival-groove/README.md"
+  },
+  {
+    "number": 44,
+    "category": "Indian folk, festivals and weddings",
+    "category_index": 4,
+    "title": "Gujarati Garba Inspired",
+    "raga": "Khamaj",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 124,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 77.419,
+    "emotion": "Ananda • community",
+    "sections": [
+      [
+        "Intro",
+        8
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Refrain",
+        8
+      ],
+      [
+        "Verse two",
+        8
+      ],
+      [
+        "Dance peak",
+        8
+      ]
+    ],
+    "intent": "A festive group dance alternates singing with a rhythmic refrain.",
+    "reason": "Use a Khamaj-inspired motif and a DAW-friendly cycle; adapt to actual regional garba practice when performing.",
+    "tracks": [
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Handclaps",
+        "role": "P",
+        "regions": "9-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Harmonium",
+        "role": "H",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group vocals",
+        "role": "V",
+        "regions": "17-24,33-40",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Shehnai",
+        "role": "M",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass",
+        "role": "B",
+        "regions": "17-40",
+        "spans": [
+          {
+            "start": 17,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "44-gujarati-garba-inspired/arrangement.png",
+    "readme": "44-gujarati-garba-inspired/README.md"
+  },
+  {
+    "number": 45,
+    "category": "Indian folk, festivals and weddings",
+    "category_index": 4,
+    "title": "Punjabi Bhangra Inspired",
+    "raga": "Desh",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 132,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 72.727,
+    "emotion": "Veera • celebration",
+    "sections": [
+      [
+        "Intro",
+        8
+      ],
+      [
+        "Verse",
+        8
+      ],
+      [
+        "Hook",
+        8
+      ],
+      [
+        "Break",
+        8
+      ],
+      [
+        "Final hook",
+        8
+      ]
+    ],
+    "intent": "A dhol-led celebration with tumbi hooks and ensemble responses.",
+    "reason": "Use Desh-inspired melodic ideas as a choice, not a strict bhangra raga; keep contrasting dhol-led spaces for dancers.",
+    "tracks": [
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "1-24,33-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tumbi",
+        "role": "M",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Chimta",
+        "role": "P",
+        "regions": "9-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bass guitar",
+        "role": "B",
+        "regions": "9-24,33-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lead vocal",
+        "role": "V",
+        "regions": "9-24,33-40",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Group shouts",
+        "role": "V",
+        "regions": "17-24,33-40",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Algoza",
+        "role": "M",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Synth chords",
+        "role": "H",
+        "regions": "17-24,33-40",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 33,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "45-punjabi-bhangra-inspired/arrangement.png",
+    "readme": "45-punjabi-bhangra-inspired/README.md"
+  },
+  {
+    "number": 46,
+    "category": "Indo-Western cinematic fusion",
+    "category_index": 5,
+    "title": "Indian Orchestral Devotional Fusion",
+    "raga": "Hindolam",
+    "tala": "Adi",
+    "tala_cycle": "8 counts (4+2+2)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.",
+    "bpm": 82,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 93.659,
+    "emotion": "Bhakti • awe",
+    "sections": [
+      [
+        "Invocation",
+        8
+      ],
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Orchestral rise",
+        8
+      ],
+      [
+        "Resolve",
+        8
+      ]
+    ],
+    "intent": "A Hindolam-inspired original motif moves from veena and tanpura to a widescreen orchestral arc.",
+    "reason": "Use a drone-compatible harmony palette and avoid chord changes that contradict the raga-inspired phrases; retain mridangam at the centre.",
+    "tracks": [
+      {
+        "name": "Tambura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-12,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "5-8,13-16",
+        "spans": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Mridangam",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Choir",
+        "role": "V",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Timpani",
+        "role": "X",
+        "regions": "9!,17!,25!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 17,
+            "end": 17.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Cello bass",
+        "role": "B",
+        "regions": "17-28",
+        "spans": [
+          {
+            "start": 17,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "46-indian-orchestral-devotional-fusion/arrangement.png",
+    "readme": "46-indian-orchestral-devotional-fusion/README.md"
+  },
+  {
+    "number": 47,
+    "category": "Indo-Western cinematic fusion",
+    "category_index": 5,
+    "title": "Indian Lo-fi Beat Fusion",
+    "raga": "Kapi",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 82,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 93.659,
+    "emotion": "Shanta • nostalgia",
+    "sections": [
+      [
+        "Texture",
+        8
+      ],
+      [
+        "Groove",
+        8
+      ],
+      [
+        "Variation",
+        8
+      ],
+      [
+        "Fade",
+        8
+      ]
+    ],
+    "intent": "A veena motif floats above a laid-back original beat.",
+    "reason": "Use Kapi-inspired melodic turns over a stable drone; keep the dholak and lo-fi drums in complementary rhythmic spaces.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena",
+        "role": "M",
+        "regions": "1-8,13-16,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "9-12,17-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dholak",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Lo-fi kick and rim",
+        "role": "P",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Rhodes",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sub bass",
+        "role": "B",
+        "regions": "13-28",
+        "spans": [
+          {
+            "start": 13,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Vinyl texture",
+        "role": "D",
+        "regions": "1-8,25-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "47-indian-lo-fi-beat-fusion/arrangement.png",
+    "readme": "47-indian-lo-fi-beat-fusion/README.md"
+  },
+  {
+    "number": 48,
+    "category": "Indo-Western cinematic fusion",
+    "category_index": 5,
+    "title": "Tabla and Jazz Fusion",
+    "raga": "Yaman",
+    "tala": "Teentaal",
+    "tala_cycle": "16 matras (4+4+4+4)",
+    "bars_per_cycle": 4,
+    "tala_grid_notes": "Four 4/4 bars per cycle, one quarter per matra. Learn tali, khali and theka before programming.",
+    "bpm": 108,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 71.111,
+    "emotion": "Adbhuta • curiosity",
+    "sections": [
+      [
+        "Theme",
+        8
+      ],
+      [
+        "Groove",
+        8
+      ],
+      [
+        "Dialogue",
+        8
+      ],
+      [
+        "Return",
+        8
+      ]
+    ],
+    "intent": "A raga-inspired sitar motif interacts with a jazz rhythm section.",
+    "reason": "Use sparse drone-compatible voicings and a steady teentaal reference; treat jazz harmony and tabla as dialogue rather than claiming strict classical form.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Sitar",
+        "role": "M",
+        "regions": "1-8,17-24,29-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 29,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Tabla",
+        "role": "P",
+        "regions": "5-32",
+        "spans": [
+          {
+            "start": 5,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Upright bass",
+        "role": "B",
+        "regions": "9-32",
+        "spans": [
+          {
+            "start": 9,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Brush drums",
+        "role": "P",
+        "regions": "9-24",
+        "spans": [
+          {
+            "start": 9,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Jazz piano",
+        "role": "H",
+        "regions": "9-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "9-16,25-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Cymbal accents",
+        "role": "X",
+        "regions": "9!,25!",
+        "spans": [
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "48-tabla-and-jazz-fusion/arrangement.png",
+    "readme": "48-tabla-and-jazz-fusion/README.md"
+  },
+  {
+    "number": 49,
+    "category": "Indo-Western cinematic fusion",
+    "category_index": 5,
+    "title": "Indian Electronic Dance Fusion",
+    "raga": "Natabhairavi",
+    "tala": "Keharwa-inspired",
+    "tala_cycle": "8 matras (4+4)",
+    "bars_per_cycle": 2,
+    "tala_grid_notes": "Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.",
+    "bpm": 126,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 40,
+    "seconds": 76.19,
+    "emotion": "Ananda • kinetic energy",
+    "sections": [
+      [
+        "Build",
+        8
+      ],
+      [
+        "Hook",
+        8
+      ],
+      [
+        "Break",
+        8
+      ],
+      [
+        "Drop",
+        8
+      ],
+      [
+        "Close",
+        8
+      ]
+    ],
+    "intent": "A tumbi or veena-inspired hook enters a modern dance groove with dhol layers.",
+    "reason": "Choose Natabhairavi as a pitch-inspired framework; keep kick and dhol from competing for low frequencies and keep harmony compatible with the melodic line.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena hook",
+        "role": "M",
+        "regions": "1-16,25-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Four-on-floor kick",
+        "role": "P",
+        "regions": "5-16,25-36",
+        "spans": [
+          {
+            "start": 5,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Dhol",
+        "role": "P",
+        "regions": "9-16,25-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Synth bass",
+        "role": "B",
+        "regions": "9-16,25-36",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 37,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Pad",
+        "role": "H",
+        "regions": "1-8,17-24,37-40",
+        "spans": [
+          {
+            "start": 1,
+            "end": 9,
+            "kind": "region"
+          },
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          },
+          {
+            "start": 37,
+            "end": 41,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Riser",
+        "role": "X",
+        "regions": "8!,24!,36!",
+        "spans": [
+          {
+            "start": 8,
+            "end": 8.25,
+            "kind": "accent"
+          },
+          {
+            "start": 24,
+            "end": 24.25,
+            "kind": "accent"
+          },
+          {
+            "start": 36,
+            "end": 36.25,
+            "kind": "accent"
+          }
+        ]
+      }
+    ],
+    "filename": "49-indian-electronic-dance-fusion/arrangement.png",
+    "readme": "49-indian-electronic-dance-fusion/README.md"
+  },
+  {
+    "number": 50,
+    "category": "Indo-Western cinematic fusion",
+    "category_index": 5,
+    "title": "Indian Ambient Meditation Fusion",
+    "raga": "Revati",
+    "tala": "Free rhythm",
+    "tala_cycle": "No fixed tala",
+    "bars_per_cycle": null,
+    "tala_grid_notes": "The quarter-note tempo and 4/4 grid only provide editing markers. Let melodic gestures evolve freely without a prescribed tala.",
+    "bpm": 60,
+    "meter": "4/4",
+    "quarter_notes_per_bar": 4.0,
+    "total": 32,
+    "seconds": 128.0,
+    "emotion": "Shanta • inward focus",
+    "sections": [
+      [
+        "Drone",
+        8
+      ],
+      [
+        "Flute",
+        8
+      ],
+      [
+        "Expansion",
+        8
+      ],
+      [
+        "Rest",
+        8
+      ]
+    ],
+    "intent": "A drone-led soundscape invites slow contemplative listening without a drum cycle.",
+    "reason": "Use Revati-inspired phrases freely; the DAW grid is an editing aid, not a tala. Let reverb tails and silence carry the pacing.",
+    "tracks": [
+      {
+        "name": "Tanpura",
+        "role": "D",
+        "regions": "1-32",
+        "spans": [
+          {
+            "start": 1,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bansuri",
+        "role": "M",
+        "regions": "9-16,25-28",
+        "spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Veena fragments",
+        "role": "M",
+        "regions": "13-16,21-24",
+        "spans": [
+          {
+            "start": 13,
+            "end": 17,
+            "kind": "region"
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Air pad",
+        "role": "H",
+        "regions": "5-28",
+        "spans": [
+          {
+            "start": 5,
+            "end": 29,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Bowed texture",
+        "role": "H",
+        "regions": "17-24",
+        "spans": [
+          {
+            "start": 17,
+            "end": 25,
+            "kind": "region"
+          }
+        ]
+      },
+      {
+        "name": "Soft chimes",
+        "role": "X",
+        "regions": "1!,9!,25!,31!",
+        "spans": [
+          {
+            "start": 1,
+            "end": 1.25,
+            "kind": "accent"
+          },
+          {
+            "start": 9,
+            "end": 9.25,
+            "kind": "accent"
+          },
+          {
+            "start": 25,
+            "end": 25.25,
+            "kind": "accent"
+          },
+          {
+            "start": 31,
+            "end": 31.25,
+            "kind": "accent"
+          }
+        ]
+      },
+      {
+        "name": "Low atmosphere",
+        "role": "D",
+        "regions": "17-32",
+        "spans": [
+          {
+            "start": 17,
+            "end": 33,
+            "kind": "region"
+          }
+        ]
+      }
+    ],
+    "filename": "50-indian-ambient-meditation-fusion/arrangement.png",
+    "readme": "50-indian-ambient-meditation-fusion/README.md"
+  }
+]

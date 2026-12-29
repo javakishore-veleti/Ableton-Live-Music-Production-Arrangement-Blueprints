@@ -1,0 +1,73 @@
+# 19 — Rain and River Landscape
+
+[Indian collection index](../../README.md) • [International supplemental collection](../../international/README.md)
+
+## Musical intent
+
+Cascading veena and flute gestures suggest water and renewal.
+
+## Musical design
+
+| Parameter | Choice |
+|---|---|
+| Category | Indian cinematic background scoring |
+| Intended emotion / rasa | Adbhuta • freshness |
+| Suggested raga | Amritavarshini |
+| Tala / rhythmic framework | Rupaka-inspired — 3-count practice model |
+| Ableton tempo | 90 quarter-note BPM |
+| Ableton meter | 3/4 |
+| Length | 32 bars |
+| Approximate duration | 1:04.0, excluding effect tails |
+| Track count | 8 |
+
+**Tala to Ableton:** Use one 3/4 bar as a simplified three-count practice cycle. Rupaka tala has multiple counting conventions; this is a DAW sketch, not a full classical tala lesson.
+
+**Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
+
+## Arrangement blueprint
+
+![Rain and River Landscape track-by-track arrangement](arrangement.png)
+
+## Section sequence
+
+| Section | Inclusive bars | Locator |
+|---|---|---|
+| Mist | 1–8 | 1.1.1 |
+| Raindrops | 9–16 | 9.1.1 |
+| Flow | 17–24 | 17.1.1 |
+| Horizon | 25–32 | 25.1.1 |
+
+End boundary: **33.1.1**.
+
+## Instruments and entrances
+
+| Instrument / track | Role | Active ranges |
+|---|---|---|
+| Tanpura | Drone / ambience | bars 1–32 |
+| Veena | Melody / fills | bars 1–12, bars 17–24 |
+| Bansuri | Melody / fills | bars 5–8, bars 13–16, bars 25–32 |
+| Ghatam | Rhythm | bars 9–24 |
+| Soft mridangam | Rhythm | bars 13–24 |
+| Strings | Harmony / texture | bars 17–28 |
+| Granular water texture | Drone / ambience | bars 1–8, bars 25–32 |
+| Chimes | Accents / FX | bar 1 (accent), bar 17 (accent), bar 31 (accent) |
+
+A block is an active region, not continuous notes. An accent is a brief hit or gesture; allow natural tails.
+
+## Why these musical choices work
+
+Use Amritavarshini as a creative rain-scene association; the three-count DAW sketch leaves room for free melodic ornament.
+
+## Practice in Ableton Live
+
+1. Set 90 BPM and 3/4, create tracks, and add the locators above.
+2. Set a tonic (Sa) suitable for your melody or singer and tune the drone. Sketch an original two- or four-phrase motif using the selected raga.
+3. Rehearse the suggested tala/framework separately. In formal classical practice, study the traditional counting, theka or percussion syllables with a teacher.
+4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
+5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
+
+## Mentor exercise
+
+Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
+
+[← Previous: Mythological Battle Underscore](../18-mythological-battle-underscore/README.md) • [Next: Triumphant Homecoming →](../20-triumphant-homecoming/README.md)

@@ -1,0 +1,74 @@
+# 31 — Carnatic Kriti Inspired
+
+[Indian collection index](../../README.md) • [International supplemental collection](../../international/README.md)
+
+## Musical intent
+
+A measured kriti-inspired structure uses recurring original vocal phrases.
+
+## Musical design
+
+| Parameter | Choice |
+|---|---|
+| Category | Indian classical and semi-classical |
+| Intended emotion / rasa | Bhakti • introspection |
+| Suggested raga | Kharaharapriya |
+| Tala / rhythmic framework | Adi — 8 counts (4+2+2) |
+| Ableton tempo | 96 quarter-note BPM |
+| Ableton meter | 4/4 |
+| Length | 32 bars |
+| Approximate duration | 1:20.0, excluding effect tails |
+| Track count | 8 |
+
+**Tala to Ableton:** Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.
+
+**Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
+
+## Arrangement blueprint
+
+![Carnatic Kriti Inspired track-by-track arrangement](arrangement.png)
+
+## Section sequence
+
+| Section | Inclusive bars | Locator |
+|---|---|---|
+| Intro | 1–4 | 1.1.1 |
+| Pallavi | 5–12 | 5.1.1 |
+| Anupallavi | 13–20 | 13.1.1 |
+| Charanam | 21–28 | 21.1.1 |
+| Return | 29–32 | 29.1.1 |
+
+End boundary: **33.1.1**.
+
+## Instruments and entrances
+
+| Instrument / track | Role | Active ranges |
+|---|---|---|
+| Tambura | Drone / ambience | bars 1–32 |
+| Veena | Melody / fills | bars 1–4, bar 12 (accent), bar 20 (accent), bars 29–32 |
+| Lead vocal | Vocals | bars 5–32 |
+| Violin | Harmony / texture | bars 5–32 |
+| Mridangam | Rhythm | bars 5–32 |
+| Ghatam | Rhythm | bars 13–28 |
+| Kanjira | Rhythm | bars 21–28 |
+| Flute fills | Melody / fills | bar 4 (accent), bar 12 (accent), bar 20 (accent), bar 28 (accent) |
+
+A block is an active region, not continuous notes. An accent is a brief hit or gesture; allow natural tails.
+
+## Why these musical choices work
+
+Follow the chosen raga grammar when composing; the accompaniment should answer the voice. The chart is not a fixed kriti or notation.
+
+## Practice in Ableton Live
+
+1. Set 96 BPM and 4/4, create tracks, and add the locators above.
+2. Set a tonic (Sa) suitable for your melody or singer and tune the drone. Sketch an original two- or four-phrase motif using the selected raga.
+3. Rehearse the suggested tala/framework separately. In formal classical practice, study the traditional counting, theka or percussion syllables with a teacher.
+4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
+5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
+
+## Mentor exercise
+
+Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
+
+[← Previous: Reunion Telugu Film Song](../30-reunion-telugu-film-song/README.md) • [Next: Hindustani Alap to Gat Inspired →](../32-hindustani-alap-to-gat-inspired/README.md)

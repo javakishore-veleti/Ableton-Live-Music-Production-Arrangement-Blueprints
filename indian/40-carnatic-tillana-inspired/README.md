@@ -1,0 +1,74 @@
+# 40 — Carnatic Tillana Inspired
+
+[Indian collection index](../../README.md) • [International supplemental collection](../../international/README.md)
+
+## Musical intent
+
+A concise dance-like structure emphasizes vocal rhythmic syllables.
+
+## Musical design
+
+| Parameter | Choice |
+|---|---|
+| Category | Indian classical and semi-classical |
+| Intended emotion / rasa | Ananda • rhythmic joy |
+| Suggested raga | Dhanashri |
+| Tala / rhythmic framework | Adi — 8 counts (4+2+2) |
+| Ableton tempo | 116 quarter-note BPM |
+| Ableton meter | 4/4 |
+| Length | 32 bars |
+| Approximate duration | 1:06.2, excluding effect tails |
+| Track count | 8 |
+
+**Tala to Ableton:** Use two 4/4 bars per cycle, one quarter-note beat per count. Mark the first beat of the cycle; practice the traditional hand pattern separately.
+
+**Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
+
+## Arrangement blueprint
+
+![Carnatic Tillana Inspired track-by-track arrangement](arrangement.png)
+
+## Section sequence
+
+| Section | Inclusive bars | Locator |
+|---|---|---|
+| Intro | 1–4 | 1.1.1 |
+| Refrain | 5–12 | 5.1.1 |
+| Rhythm | 13–20 | 13.1.1 |
+| Melodic lift | 21–28 | 21.1.1 |
+| Finish | 29–32 | 29.1.1 |
+
+End boundary: **33.1.1**.
+
+## Instruments and entrances
+
+| Instrument / track | Role | Active ranges |
+|---|---|---|
+| Tambura | Drone / ambience | bars 1–32 |
+| Lead vocal | Vocals | bars 5–28 |
+| Veena | Melody / fills | bars 1–4, bars 13–20, bars 29–32 |
+| Violin | Melody / fills | bars 9–12, bars 21–28 |
+| Mridangam | Rhythm | bars 5–32 |
+| Ghatam | Rhythm | bars 13–28 |
+| Kanjira | Rhythm | bars 13–20 |
+| Cymbals | Accents / FX | bar 5 (accent), bar 21 (accent), bar 31 (accent) |
+
+A block is an active region, not continuous notes. An accent is a brief hit or gesture; allow natural tails.
+
+## Why these musical choices work
+
+Use original syllables and melody, not a known tillana; let mridangam and ghatam interact while respecting the chosen raga.
+
+## Practice in Ableton Live
+
+1. Set 116 BPM and 4/4, create tracks, and add the locators above.
+2. Set a tonic (Sa) suitable for your melody or singer and tune the drone. Sketch an original two- or four-phrase motif using the selected raga.
+3. Rehearse the suggested tala/framework separately. In formal classical practice, study the traditional counting, theka or percussion syllables with a teacher.
+4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
+5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
+
+## Mentor exercise
+
+Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
+
+[← Previous: Hindustani Rupak Bansuri Study](../39-hindustani-rupak-bansuri-study/README.md) • [Next: Telugu Village Folk Song →](../41-telugu-village-folk-song/README.md)
