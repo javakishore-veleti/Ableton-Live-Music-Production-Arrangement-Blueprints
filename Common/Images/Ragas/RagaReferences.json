@@ -1,0 +1,1285 @@
+[
+  {
+    "name": "Mohanam",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "P",
+      "D2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "D2",
+      "P",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Mohanam",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--mohanam.html"
+      }
+    ],
+    "caution": "Five-note pitch outline; Ma and Ni are absent in both directions. This does not show characteristic gamakas."
+  },
+  {
+    "name": "Revati",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R1",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "P",
+      "M1",
+      "R1",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Revati",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--revati.html"
+      }
+    ],
+    "caution": "Five-note outline with R1 and N2; Ga and Dha are absent. Ornamentation and phrase shapes are not shown."
+  },
+  {
+    "name": "Bowli",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R1",
+      "G3",
+      "P",
+      "D1",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D1",
+      "P",
+      "G3",
+      "R1",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Bowli",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--bowli.html"
+      }
+    ],
+    "caution": "Ni is omitted in ascent and present as N3 in descent; Ma is absent. This is only a basic reference."
+  },
+  {
+    "name": "Hamsadhwani",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "P",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Hamsadhwani",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--hamsadwani.html"
+      }
+    ],
+    "caution": "Ma and Dha are absent; the source spells this raga Hamsadwani. Characteristic phrases are not encoded."
+  },
+  {
+    "name": "Simhendramadhyamam",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M2",
+      "P",
+      "D1",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D1",
+      "P",
+      "M2",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Simhendramadhyamam",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--simhendramadhyamam.html"
+      }
+    ],
+    "caution": "The M2 and D1 are important to the pitch reference; the swara list alone does not establish the raga's melodic identity."
+  },
+  {
+    "name": "Brindavana Saranga",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "P",
+      "M1",
+      "R2",
+      "G2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Brindavana Saranga",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--brindavana-saranga.html"
+      },
+      {
+        "title": "GuruShishyas — Brindavana Saranga",
+        "url": "https://gurushishyas.com/ragas/brindavana-saranga"
+      },
+      {
+        "title": "Rasika — Brindaavana Saaranga",
+        "url": "https://rasika.life/carnatic/ragas/brindaavana-saaranga-38avRf9GU5ejX1Ty2RAnb0R2uG7"
+      }
+    ],
+    "caution": "Selected Carnatic outline uses N3 ascending, N2 descending and the curved R2–G2–S ending; a shorter published descent omits G2. Do not treat the displayed phrase as complete grammar or as the Hindustani raga."
+  },
+  {
+    "name": "Arabhi",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "D2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Arabhi",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--arabhi.html"
+      }
+    ],
+    "caution": "Ga and Ni are absent in ascent and present in descent. The display does not represent the characteristic treatment or duration of individual notes."
+  },
+  {
+    "name": "Kalyani",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "M2",
+      "P",
+      "D2",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M2",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Kalyani",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--kalyani.html"
+      }
+    ],
+    "caution": "M2 is present; the full ascending and descending outlines differ from the selected Yaman phrase outline. Gamakas and melodic grammar are not shown."
+  },
+  {
+    "name": "Yaman",
+    "tradition": "Hindustani",
+    "arohana": [
+      "N3.",
+      "R2",
+      "G3",
+      "M2",
+      "D2",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M2",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "SwarGanga — Yaman",
+        "url": "https://www.swarganga.org/raags/184/yaman"
+      },
+      {
+        "title": "IGNOU — Applied Theory, Unit 1",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/47383/1/Unit-1.pdf#page=2"
+      }
+    ],
+    "caution": "Selected Hindustani phrase outline begins on lower Ni and skips Sa and Pa on ascent; other descriptions give a full seven-note ascending outline. M2 represents tivra Ma; these numbered tokens are pitch equivalents for the common staff diagram, not Hindustani swara terminology."
+  },
+  {
+    "name": "Kafi",
+    "tradition": "Hindustani",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M1",
+      "P",
+      "D2",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "SwarGanga — Kafi",
+        "url": "https://www.swarganga.org/raags/86/kafi"
+      }
+    ],
+    "caution": "Basic Hindustani outline uses komal Ga and Ni; these numbered tokens are pitch equivalents, not Hindustani swara terminology. This is not the separate Carnatic raga Kapi."
+  },
+  {
+    "name": "Malahari",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R1",
+      "M1",
+      "P",
+      "D1",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "D1",
+      "P",
+      "M1",
+      "G3",
+      "R1",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Malahari",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--malahari.html"
+      }
+    ],
+    "caution": "Ga is absent in ascent and appears in descent; Ni is absent in both. This is a pitch outline, not a complete raga lesson."
+  },
+  {
+    "name": "Neelambari",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "M1",
+      "P",
+      "D2",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "G3",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Atlas — Neelambari",
+        "url": "https://www.ragaatlas.com/raga/neelambari"
+      },
+      {
+        "title": "Raga Surabhi — Neelambari",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--neelambari.html"
+      }
+    ],
+    "caution": "Selected Raga Atlas phrase outline includes a D2–P turn in ascent and R2–G3 turn in descent. Raga Surabhi publishes a different ascent and descent including N2; N2 may be an anya swara rather than a mandatory note in this reference. The diagram cannot encode the complete raga grammar."
+  },
+  {
+    "name": "Suddha Saveri",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "D2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "D2",
+      "P",
+      "M1",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Suddha Saveri",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--suddha-saveri.html"
+      }
+    ],
+    "caution": "Ga and Ni are absent in both directions; gamakas and melodic grammar are not shown."
+  },
+  {
+    "name": "Subhapantuvarali",
+    "tradition": "Carnatic · melakarta 45",
+    "arohana": [
+      "S",
+      "R1",
+      "G2",
+      "M2",
+      "P",
+      "D1",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D1",
+      "P",
+      "M2",
+      "G2",
+      "R1",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Subha Pantuvarali",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--subha-pantuvarali.html"
+      },
+      {
+        "title": "IIT Madras – A Karnatic Music Primer",
+        "url": "https://ae.iitm.ac.in/~sriram/karpri.html"
+      }
+    ],
+    "caution": "Melakarta pitch outline only; characteristic ornamentation and intonation must be learned separately. Do not conflate with Pantuvarali."
+  },
+  {
+    "name": "Shanmukhapriya",
+    "tradition": "Carnatic · melakarta 56",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M2",
+      "P",
+      "D1",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D1",
+      "P",
+      "M2",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Shanmukhapriya",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--shanmukhapriya.html"
+      },
+      {
+        "title": "Raga Atlas – Shanmukhapriya",
+        "url": "https://www.ragaatlas.com/raga/shanmukhapriya"
+      }
+    ],
+    "caution": "Melakarta pitch outline, not a complete account of the raga's characteristic phrases or gamaka."
+  },
+  {
+    "name": "Pantuvarali",
+    "tradition": "Carnatic · melakarta 51 (Kamavardhani)",
+    "arohana": [
+      "S",
+      "R1",
+      "G3",
+      "M2",
+      "P",
+      "D1",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D1",
+      "P",
+      "M2",
+      "G3",
+      "R1",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "RāgaSetu – Kamavardhani (Pantuvarali)",
+        "url": "https://ragasetu.kalaradhana.org/raagams/kamavardhani"
+      },
+      {
+        "title": "GuruShishya – Panthuvarali",
+        "url": "https://gurushishyas.com/ragas/panthuvarali"
+      }
+    ],
+    "caution": "Selected current Carnatic Pantuvarali/Kamavardhani teaching outline; the G3 differentiates this outline from Subhapantuvarali. Ornamentation is not shown."
+  },
+  {
+    "name": "Kiravani",
+    "tradition": "Carnatic · melakarta 21",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M1",
+      "P",
+      "D1",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D1",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Keeravani",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--keeravani.html"
+      },
+      {
+        "title": "IIT Madras – A Karnatic Music Primer",
+        "url": "https://ae.iitm.ac.in/~sriram/karpri.html"
+      }
+    ],
+    "caution": "Melakarta pitch outline only. Coinciding piano pitch sets do not imply identical raga grammar or equal-tempered performance."
+  },
+  {
+    "name": "Amritavarshini",
+    "tradition": "Carnatic · janya",
+    "arohana": [
+      "S",
+      "G3",
+      "M2",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "P",
+      "M2",
+      "G3",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Amrithavarshini",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--amrithavarshini.html"
+      },
+      {
+        "title": "Raga Atlas – Amritavarshini",
+        "url": "https://www.ragaatlas.com/raga/amritavarshini"
+      }
+    ],
+    "caution": "Pentatonic teaching outline; R and D are omitted in this outline. Learn actual phrasing and gamaka separately."
+  },
+  {
+    "name": "Bilahari",
+    "tradition": "Carnatic · janya",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "P",
+      "D2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Darbar – Bilahari",
+        "url": "https://darbar.org/raga/bilahari/"
+      },
+      {
+        "title": "IIT Madras – A Karnatic Music Primer",
+        "url": "https://ae.iitm.ac.in/~sriram/karpri.html"
+      }
+    ],
+    "caution": "N3 is shown in the standard descent; occasional anya N2 in specific phrases is not included in this teaching outline. M1 and N3 are absent in the ascending outline."
+  },
+  {
+    "name": "Kapi",
+    "tradition": "Carnatic · bhashanga janya",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "N2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Kapi",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--kapi.html"
+      },
+      {
+        "title": "Darbar – Kapi",
+        "url": "https://darbar.org/raga/kapi/"
+      }
+    ],
+    "caution": "Selected modern Carnatic Kapi teaching outline; vakra descent deliberately repeats N2 after D2. N3 in ascent and N2 in descent are intentional. Other phrase-dependent notes (e.g. G3 and D1) occur in some renderings; this chart is not complete raga grammar. Do not equate Carnatic Kapi with Hindustani Kafi."
+  },
+  {
+    "name": "Kedaragowla",
+    "tradition": "Carnatic · janya",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Kedara Gowlai",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--kedara-gowlai.html"
+      },
+      {
+        "title": "Raga Atlas – Kedaragowla",
+        "url": "https://www.ragaatlas.com/raga/kedaragowla"
+      }
+    ],
+    "caution": "Asymmetric outline; G3 and D2 appear in this descent but not ascent. Distinct melodic phrases and intonation must be learned from the tradition."
+  },
+  {
+    "name": "Kadanakuthuhalam",
+    "tradition": "Carnatic · vakra janya",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "D2",
+      "N3",
+      "G3",
+      "P",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Kadanakuthoohalam",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--kadanakuthoohalam.html"
+      },
+      {
+        "title": "Insieme Arti – Apoorva Ragas of Patnam (raga-lakshana article)",
+        "url": "https://insiemearti.com/published_docs/DOCU0031-101-0352.pdf"
+      }
+    ],
+    "caution": "Selected Sankarabharanam-parent teaching outline with vakra movement: N3 to G3 is a turn downward within the register before moving through P to upper S, not a missing-note error. Historical references differ; preserve this documented order rather than sorting it by pitch."
+  },
+  {
+    "name": "Charukesi",
+    "tradition": "Carnatic · melakarta 26",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "M1",
+      "P",
+      "D1",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D1",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Charukesi",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--charukesi.html"
+      },
+      {
+        "title": "RāgaSetu – Charukesi",
+        "url": "https://ragasetu.kalaradhana.org/raagams/charukesi"
+      }
+    ],
+    "caution": "Melakarta pitch outline, not a complete account of the raga's characteristic phrases or gamaka."
+  },
+  {
+    "name": "Harikambhoji",
+    "tradition": "Carnatic · melakarta 28",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "M1",
+      "P",
+      "D2",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "RāgaSetu – Harikambhoji",
+        "url": "https://ragasetu.kalaradhana.org/raagams/harikambhoji"
+      },
+      {
+        "title": "IIT Madras – A Karnatic Music Primer",
+        "url": "https://ae.iitm.ac.in/~sriram/karpri.html"
+      }
+    ],
+    "caution": "Melakarta pitch outline, not a substitute for characteristic raga movement, ornamentation or listening."
+  },
+  {
+    "name": "Behag",
+    "tradition": "Carnatic · Hindustani-derived janya",
+    "arohana": [
+      "S",
+      "G3",
+      "M1",
+      "P",
+      "N3",
+      "D2",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M2",
+      "G3",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi – Behag",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--behag.html"
+      },
+      {
+        "title": "Raga Atlas – Behag",
+        "url": "https://www.ragaatlas.com/raga/behag"
+      }
+    ],
+    "caution": "Selected Carnatic teaching version with both M1 and M2 and vakra turns; another common reference gives a simpler M1 descent. M2 is phrase-dependent, not a replacement for all M1. Some traditions use additional shades. Do not flatten the order into a Western scale."
+  },
+  {
+    "name": "Abheri",
+    "tradition": "Carnatic · janya (modern D2 teaching version)",
+    "arohana": [
+      "S",
+      "G2",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Darbar – Abhēri",
+        "url": "https://darbar.org/raga/raga-name-7/"
+      },
+      {
+        "title": "Raga Surabhi – Abheri",
+        "url": "https://ragasurabhi.com/carnatic-music/raga/raga--abheri.html"
+      },
+      {
+        "title": "Central University of Tamil Nadu – Proceedings of the National Seminar on Contribution of Trinity (2018), Abheri discussion",
+        "url": "https://cutn.ac.in/wp-content/uploads/2020/07/Contribution_of_Trinity-E-Book_29072020.pdf"
+      }
+    ],
+    "caution": "Selected modern Kharaharapriya-based teaching outline uses D2 in descent. Older versions document D1; traditions differ and may use D1 as an additional shade. Do not assume the chart identifies all historical forms."
+  },
+  {
+    "name": "Kharaharapriya",
+    "tradition": "Carnatic (melakarta 22)",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M1",
+      "P",
+      "D2",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Karaharapriya",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--karaharapriya.html"
+      },
+      {
+        "title": "Carnatic.app — Kharaharapriya",
+        "url": "https://www.carnatic.app/knowledge/ragams/kharaharapriya"
+      }
+    ],
+    "caution": "This symmetrical pitch skeleton is not the raga’s melodic grammar. Characteristic phrases and gamaka give the raga its identity."
+  },
+  {
+    "name": "Shankarabharanam",
+    "tradition": "Carnatic (melakarta 29)",
+    "arohana": [
+      "S",
+      "R2",
+      "G3",
+      "M1",
+      "P",
+      "D2",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Shankarabharanam",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--shankarabaranam.html"
+      }
+    ],
+    "caution": "The outline shares pitch classes with the Western major scale when Sa is C, but that does not make Western major melodies equivalent to this raga."
+  },
+  {
+    "name": "Begada",
+    "tradition": "Carnatic (vakra raga)",
+    "arohana": [
+      "S",
+      "G3",
+      "R2",
+      "G3",
+      "M1",
+      "P",
+      "D2",
+      "P",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N3",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Begada",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--begada.html"
+      },
+      {
+        "title": "Music Academy Madras — 1938 music festival programme",
+        "url": "https://musicacademymadras.in/catalogue/files/souv/1938_Programme%20of%20the%20Music%20festival.pdf#page=17"
+      },
+      {
+        "title": "Music Academy Madras — Journal 2025",
+        "url": "https://musicacademymadras.in/wp-content/uploads/2026/03/journal-2025.pdf#page=154"
+      }
+    ],
+    "caution": "Keep the crooked ascent. N3 is a representative descent here, but Begada uses nuanced oscillations and N2 in certain phrases. A staff approximation does not capture its specialised intonation."
+  },
+  {
+    "name": "Anandabhairavi",
+    "tradition": "Carnatic (vakra raga)",
+    "arohana": [
+      "S",
+      "G2",
+      "R2",
+      "G2",
+      "M1",
+      "P",
+      "D2",
+      "P",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Music Academy Madras — Journal, volume 81 (2010), pp. 73–78",
+        "url": "https://musicacademymadras.in/catalogue/files/jindex/Vol%2081_2010-73-78.pdf#page=1"
+      },
+      {
+        "title": "Raga Surabhi — Ananda Bhairavi",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--ananda-bhairavi.html"
+      }
+    ],
+    "caution": "Retain the vakra ascent. Certain traditional phrases employ additional pitch inflections or foreign swaras, including D1 and G3; these are not interchangeable additions to the beginner outline."
+  },
+  {
+    "name": "Abhogi",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M1",
+      "D2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "D2",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Abhogi",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--abhogi.html"
+      }
+    ],
+    "caution": "No Pa or Ni in the basic outline. Use characteristic bends and resting phrases rather than treating the pitch set as a generic pentatonic scale."
+  },
+  {
+    "name": "Desh",
+    "tradition": "Hindustani (Desh; basic teaching skeleton)",
+    "arohana": [
+      "S",
+      "R2",
+      "M1",
+      "P",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Darbar — Raag Desh",
+        "url": "https://darbar.org/raga/desh/"
+      },
+      {
+        "title": "The Music Stem — What is Desh?",
+        "url": "https://themusicstem.com/what-is-desh/"
+      }
+    ],
+    "caution": "Shuddha Ni (N3) is used rising; komal Ni (N2) is typical descending. Darbar also documents characteristic curved descents and lower shuddha Ni approaches to Sa. This simplified line is a teaching outline, not a prescription for every phrase."
+  },
+  {
+    "name": "Bageshri",
+    "tradition": "Hindustani (Bageshree; representative vakra outline)",
+    "arohana": [
+      "N2.",
+      "S",
+      "G2",
+      "M1",
+      "D2",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "M1",
+      "P",
+      "D2",
+      "G2",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Darbar — Raag Bageshree",
+        "url": "https://darbar.org/raga/bageshree/"
+      },
+      {
+        "title": "Raga Junglism — Bageshri",
+        "url": "https://ragajunglism.org/ragas/bageshri/"
+      },
+      {
+        "title": "Santur & Sangita — Bagesri",
+        "url": "https://en.santurasangita.com/raga-bagesri"
+      }
+    ],
+    "caution": "Komal Ga and Ni (G2 and N2) are used. Pa is weak or omitted in some approaches; the displayed descent is one curved teaching version. Do not assume a straight scale or a separate Carnatic teaching variant is identical."
+  },
+  {
+    "name": "Bhimpalasi",
+    "tradition": "Hindustani",
+    "arohana": [
+      "N2.",
+      "S",
+      "G2",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Cambridge University repository — Music theory and raga reference",
+        "url": "https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/89fb90b8-f0f3-446a-ae21-1a1bf99bd2d6/content#page=91"
+      },
+      {
+        "title": "Raga Junglism — Bhimpalasi",
+        "url": "https://ragajunglism.org/ragas/bhimpalasi/"
+      },
+      {
+        "title": "Santur & Sangita — Bhimpalasi",
+        "url": "https://en.santurasangita.com/bhimpalasi"
+      }
+    ],
+    "caution": "Re and Dha are present in the basic descent, not ascent. The lower komal Ni pickup and treatment of Ma are important; a staff cannot express their subtle ornamentation."
+  },
+  {
+    "name": "Dhanashri",
+    "tradition": "Hindustani-influenced Carnatic tillana study (Kafi/Bhimpalasi-ang teaching variant)",
+    "arohana": [
+      "N2.",
+      "S",
+      "G2",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "P",
+      "G2",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "RagaSetu — Dhanasri",
+        "url": "https://ragasetu.kalaradhana.org/raagams/dhanasri"
+      },
+      {
+        "title": "Darbar — Thillana in Dhanashri, Carnatic tradition",
+        "url": "https://player.darbar.org/carnatic-tradition/videos/jyotsna-srikanth-thillana-dhanashri"
+      },
+      {
+        "title": "Rasika — Dhanashree, alternate Carnatic listing",
+        "url": "https://rasika.life/carnatic/ragas/dhanashree-38awZUEleWtVKMNvUT7SUXEq0KC"
+      }
+    ],
+    "caution": "Dhanashri names more than one pitch tradition. This study deliberately uses a documented Kafi/Bhimpalasi-ang variant, including D2 and R2; other Carnatic references give a Natabhairavi-derived variant with D1 and R1. Do not combine the variants. This is the raga outline only, not the melody of any existing tillana."
+  },
+  {
+    "name": "Suddha Dhanyasi",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "G2",
+      "M1",
+      "P",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "P",
+      "M1",
+      "G2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Suddha Dhanyasi",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--suddha-dhanyasi.html"
+      }
+    ],
+    "caution": "No Ri or Dha in the basic outline. Suddha Dhanyasi and Dhanyasi are distinct ragas."
+  },
+  {
+    "name": "Khamaj",
+    "tradition": "Hindustani",
+    "arohana": [
+      "S",
+      "G3",
+      "M1",
+      "P",
+      "D2",
+      "N3",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D2",
+      "P",
+      "M1",
+      "G3",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "SwarGanga — Raag Khamaj",
+        "url": "https://www.swarganga.org/raags/116/khamaj"
+      },
+      {
+        "title": "Divya Music — Music and dance knowledge",
+        "url": "https://divyamusic.com/Music-Dance-Knowledge-information-online.html"
+      }
+    ],
+    "caution": "Ri is omitted in this basic ascent. Shuddha Ni (N3) rises and komal Ni (N2) falls in the characteristic framework; lighter styles may use additional melodic variation. Do not substitute Harikambhoji for this outline."
+  },
+  {
+    "name": "Hindolam",
+    "tradition": "Carnatic",
+    "arohana": [
+      "S",
+      "G2",
+      "M1",
+      "D1",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D1",
+      "M1",
+      "G2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Hindolam",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--hindolam.html"
+      }
+    ],
+    "caution": "Neither Ri nor Pa is in this basic outline. D1 is intentional; Hindolam is distinct from Suddha Hindolam."
+  },
+  {
+    "name": "Natabhairavi",
+    "tradition": "Carnatic (melakarta 20)",
+    "arohana": [
+      "S",
+      "R2",
+      "G2",
+      "M1",
+      "P",
+      "D1",
+      "N2",
+      "S'"
+    ],
+    "avarohana": [
+      "S'",
+      "N2",
+      "D1",
+      "P",
+      "M1",
+      "G2",
+      "R2",
+      "S"
+    ],
+    "sources": [
+      {
+        "title": "Raga Surabhi — Natabhairavi",
+        "url": "https://www.ragasurabhi.com/carnatic-music/raga/raga--natabhairavi.html"
+      }
+    ],
+    "caution": "This shares pitch classes with the Western natural minor scale if Sa is C. Nevertheless, scale membership is only the first step toward raga-specific melody."
+  }
+]

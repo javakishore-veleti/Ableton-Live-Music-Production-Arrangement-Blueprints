@@ -8,6 +8,7 @@ A practical handbook for composing original Indian devotional music, film songs,
 
 - [Using the blueprints](#using-the-blueprints)
 - [Raga, tala and the Ableton grid](#raga-tala-and-the-ableton-grid)
+- [Shared raga notation and tala diagrams](Common/README.md)
 - [Indian devotional music — 10 arrangements](#indian-devotional-music)
 - [Indian cinematic background scoring — 10 arrangements](#indian-cinematic-background-scoring)
 - [Indian Film Songs and Romance — 10 arrangements](#indian-film-songs-and-romance)
@@ -133,6 +134,8 @@ These are learning grids, not replacements for traditional hand-counting, theka,
 [Browse the 39 international and general production studies](international/README.md). This includes original general cinematic scores, popular/acoustic styles, electronic styles, and jazz/world music. Use them when studying fusion techniques, rather than as the primary Indian-learning sequence. Original archive numbers are retained.
 
 ## Structured reference data
+
+- [Common musical reference images](Common/README.md) — raga staff notation and tala cycle diagrams, reusable across all arrangements.
 
 - [Indian arrangement data (JSON)](indian/Blueprints.json) — includes raga suggestion, tala, emotion, instruments, section lengths and bar spans.
 - [Indian arrangement regions (CSV)](indian/Arrangement_Regions.csv) — track-level regions; start bars inclusive, end boundaries exclusive.
