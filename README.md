@@ -29,7 +29,7 @@
 | # | Arrangement | BPM | Meter | Bars | Duration | Musical intent |
 |---:|---|---:|:---:|---:|---:|---|
 | 01 | [Cinematic Rama Devotional](01-cinematic-rama-devotional/README.md) | 72 | 4/4 | 24 | 1:20.0 | A sacred opening blooms into a vocal-led orchestral climax. |
-| 02 | [Shiva Morning Devotion](02-shiva-morning-devotion/README.md) | 100 | 4/4 | 32 | 1:16.8 | Tender flute sets a newlywed morning scene before joyful Shiva devotion. |
+| 02 | [Shiva Morning Devotion](02-shiva-morning-devotion/README.md) | 100 | 4/4 | 32 | 1:16.8 | Sacred morning flute and tanpura lead into rhythmic Om Namah Shivaya chanting, a powerful devotional climax, and a meditative resolution. |
 | 03 | [Carnatic Kriti Inspired](03-carnatic-kriti-inspired/README.md) | 96 | 4/4 | 32 | 1:20.0 | A measured raga-inspired song with a recurring refrain and contrasting sections. |
 | 04 | [Hindustani Alap to Gat Inspired](04-hindustani-alap-to-gat-inspired/README.md) | 84 | 4/4 | 32 | 1:31.4 | Free-feeling melodic exposition gives way to a measured instrumental conversation. |
 | 05 | [Telugu Village Folk Song](05-telugu-village-folk-song/README.md) | 108 | 4/4 | 40 | 1:28.9 | A village dance-song builds a catchy refrain through hand percussion and call-and-response. |

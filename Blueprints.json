@@ -209,26 +209,26 @@
     "pulses": 4,
     "sections": [
       [
-        "Romance",
+        "Sacred Morning Invocation",
         8
       ],
       [
-        "Chant",
+        "Rhythmic Shiva Chant",
         8
       ],
       [
-        "Climax",
+        "Devotional Climax",
         8
       ],
       [
-        "Peace",
+        "Meditative Resolution",
         8
       ]
     ],
     "total": 32,
     "seconds": 76.8,
-    "intent": "Tender flute sets a newlywed morning scene before joyful Shiva devotion.",
-    "tip": "At a steady BPM use long notes first, then eighth-note percussion for energy.",
+    "intent": "Sacred morning flute and tanpura lead into rhythmic Om Namah Shivaya chanting, a powerful devotional climax, and a meditative resolution.",
+    "tip": "Keep the invocation spacious at 100 BPM; build energy with mridangam subdivisions, damaru accents and choir while keeping the Shiva chant clear.",
     "tracks": [
       {
         "name": "Bansuri flute",

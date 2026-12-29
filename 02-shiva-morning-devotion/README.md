@@ -4,7 +4,7 @@
 
 ## Musical intent
 
-Tender flute sets a newlywed morning scene before joyful Shiva devotion.
+Sacred morning flute and tanpura lead into rhythmic Om Namah Shivaya chanting, a powerful devotional climax, and a meditative resolution.
 
 ## Project setup
 
@@ -25,10 +25,10 @@ Tender flute sets a newlywed morning scene before joyful Shiva devotion.
 
 | Section | Bars (inclusive) | Length | Locator |
 |---|---|---:|---|
-| Romance | 1–8 | 8 bars | 1.1.1 |
-| Chant | 9–16 | 8 bars | 9.1.1 |
-| Climax | 17–24 | 8 bars | 17.1.1 |
-| Peace | 25–32 | 8 bars | 25.1.1 |
+| Sacred Morning Invocation | 1–8 | 8 bars | 1.1.1 |
+| Rhythmic Shiva Chant | 9–16 | 8 bars | 9.1.1 |
+| Devotional Climax | 17–24 | 8 bars | 17.1.1 |
+| Meditative Resolution | 25–32 | 8 bars | 25.1.1 |
 
 End boundary: **33.1.1**.
 
@@ -50,7 +50,12 @@ A one-bar region may contain a fill or sparse notes; an accent is a short hit or
 
 ## Production reasoning
 
-At a steady BPM use long notes first, then eighth-note percussion for energy.
+Keep the invocation spacious at 100 BPM; build energy with mridangam subdivisions, damaru accents and choir while keeping the Shiva chant clear.
+
+- **Bars 1–8:** Bansuri, tanpura and temple bells evoke a sacred dawn; veena and pad gently thicken the texture.
+- **Bars 9–16:** The mantra leads while mridangam establishes a steady devotional pulse. Flute and veena fill the gaps between phrases.
+- **Bars 17–24:** Choir and damaru accents raise the energy in support of the mantra, rather than competing with it.
+- **Bars 25–32:** Let the choir and damaru withdraw, then the lead chant and rhythm conclude at bar 28. Flute, tanpura and soft pad provide a peaceful resolution.
 
 ## Practice in Ableton Live
 
