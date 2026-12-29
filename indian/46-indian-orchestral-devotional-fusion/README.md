@@ -66,6 +66,19 @@ Use a drone-compatible harmony palette and avoid chord changes that contradict t
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Temple to the Open Sky — ఆకాశమే ఆలయమై](README_Song_01.md) | Original Telugu orchestral devotional poem |
+| 02 | [The River Carries the Prayer — ప్రార్థనను మోసే నది](README_Song_02.md) | Original Telugu orchestral devotional verse |
+| 03 | [The Bell Across the Valley — లోయ దాటిన గుడిగంట](README_Song_03.md) | Original Telugu orchestral scene poem |
+| 04 | [An Offering From Working Hands — శ్రమించే చేతుల కానుక](README_Song_04.md) | Original Telugu cinematic devotional poem |
+| 05 | [Silent Stars Above the Shrine — గుడిపై మౌన నక్షత్రాలు](README_Song_05.md) | Original Telugu devotional nightscape poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
