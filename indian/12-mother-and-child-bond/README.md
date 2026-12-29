@@ -66,6 +66,19 @@ Choose Neelambari as a lullaby-inspired palette; the six-count sway and soft plu
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Moonlight in Mother's Palm — అమ్మ అరచేతిలో వెన్నెల](README_Song_01.md) | Original Telugu lullaby poem |
+| 02 | [A Mother's Patient Hands — అమ్మ ఓర్పైన చేతులు](README_Song_02.md) | Original Telugu family scene poem |
+| 03 | [Rain Behind the Window — కిటికీ వెనుక చినుకులు](README_Song_03.md) | Original Telugu lullaby scene poem |
+| 04 | [The First Footstep — బిడ్డ తొలి అడుగు](README_Song_04.md) | Original Telugu cinematic family poem |
+| 05 | [A School Bag at the Door — గడప వద్ద పుస్తకాల సంచి](README_Song_05.md) | Original Telugu cinematic tenderness poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

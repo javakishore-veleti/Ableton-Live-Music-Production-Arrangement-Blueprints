@@ -66,6 +66,19 @@ A Malahari-inspired melodic sketch can stay spare; use the drone and tanpura as 
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Light on the Temple Steps — గుడి మెట్లపై తొలి వెలుగు](README_Song_01.md) | Original Telugu cinematic scene poem |
+| 02 | [The Courtyard's First Shadow — ప్రాంగణపు తొలి నీడ](README_Song_02.md) | Original Telugu cinematic instrumental poem |
+| 03 | [The Lamp Meets the Sun — సూర్యుని కలిసిన దీపం](README_Song_03.md) | Original Telugu film scene poem |
+| 04 | [A Garland of Dawn — ఉదయపు పూలమాల](README_Song_04.md) | Original Telugu cinematic scene poem |
+| 05 | [Birds Above the Gopuram — గోపురం పై పక్షుల రెక్కలు](README_Song_05.md) | Original Telugu sunrise poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
