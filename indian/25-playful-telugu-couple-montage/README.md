@@ -66,6 +66,19 @@ Use the suggested raga for an agile motif; short veena and flute replies should 
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Who Took the Last Sweet? — చివరి మిఠాయి ఎవరిది](README_Song_01.md) | original Telugu playful dialogue poem |
+| 02 | [The Missing Slipper — దాగిన చెప్పు](README_Song_02.md) | original Telugu playful montage verse |
+| 03 | [The Crooked Photograph — వంకర ఫోటో](README_Song_03.md) | original Telugu comic romance poem |
+| 04 | [A Spoonful of Salt — ఉప్పు గింజల ఆట](README_Song_04.md) | original Telugu humorous couple poem |
+| 05 | [A Contest of Smiles — నవ్వుల పోటీ](README_Song_05.md) | original eight-line Telugu playful scene poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

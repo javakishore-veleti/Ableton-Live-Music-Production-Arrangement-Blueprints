@@ -66,6 +66,19 @@ Use Charukesi-inspired phrasing with held notes; withhold large strings until th
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Key Without a Door — తలుపులేని తాళంచెవి](README_Song_01.md) | original Telugu heartbreak ballad |
+| 02 | [The Unanswered Message — జవాబు లేని సందేశం](README_Song_02.md) | original Telugu heartbreak lyric |
+| 03 | [A Page Left Blank — ఖాళీగా మిగిలిన పేజీ](README_Song_03.md) | original Telugu heartbreak poem |
+| 04 | [The Evening Bench — సాయంత్రపు ఖాళీ బెంచి](README_Song_04.md) | original Telugu longing ballad |
+| 05 | [Learning to Let the Day Begin — మళ్ళీ మొదలైన ఉదయం](README_Song_05.md) | original eight-line Telugu healing ballad |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
