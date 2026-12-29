@@ -10,7 +10,7 @@ A lively instrumental conversation follows a playful couple.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Haasya • affection |
 | Suggested raga | Kadanakuthuhalam |
 | Tala / rhythmic framework | Adi — 8 counts (4+2+2) |

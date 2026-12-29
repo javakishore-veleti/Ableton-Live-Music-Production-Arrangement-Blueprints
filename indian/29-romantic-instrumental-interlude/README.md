@@ -10,7 +10,7 @@ A graceful flute and violin exchange fills a film-song interlude.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Shringara • elegance |
 | Suggested raga | Behag |
 | Tala / rhythmic framework | Adi — 8 counts (4+2+2) |

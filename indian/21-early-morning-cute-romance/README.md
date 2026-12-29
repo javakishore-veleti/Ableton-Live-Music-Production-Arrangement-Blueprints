@@ -10,7 +10,7 @@ A flute and veena sketch suggests newlywed tenderness and gentle rhythm.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Shringara • playfulness |
 | Suggested raga | Hamsadhwani |
 | Tala / rhythmic framework | Adi — 8 counts (4+2+2) |

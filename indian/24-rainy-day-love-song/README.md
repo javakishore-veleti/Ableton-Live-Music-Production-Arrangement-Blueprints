@@ -10,7 +10,7 @@ A soft swinging love song carries a gentle rain-scene pulse.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Shringara • longing |
 | Suggested raga | Kedaragowla |
 | Tala / rhythmic framework | Dadra-inspired — 6 matras (3+3) |

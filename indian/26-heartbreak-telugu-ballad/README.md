@@ -10,7 +10,7 @@ A fragile vocal carries separation and unresolved emotion.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Karuna • grief |
 | Suggested raga | Charukesi |
 | Tala / rhythmic framework | Adi — 8 counts (4+2+2) |

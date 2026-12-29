@@ -10,7 +10,7 @@ An upbeat hook supports a friendship montage.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Ananda • camaraderie |
 | Suggested raga | Harikambhoji |
 | Tala / rhythmic framework | Keharwa-inspired — 8 matras (4+4) |

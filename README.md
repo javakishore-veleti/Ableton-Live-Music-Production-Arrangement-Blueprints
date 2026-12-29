@@ -1,6 +1,6 @@
 # Indian Music Production Arrangement Blueprints — Ableton Live
 
-A practical, Indian-first handbook for composing original devotional music, Telugu film songs, Indian cinematic background scores, classical-inspired arrangements, folk music and Indo-Western fusion. It contains **50 primary Indian arrangement studies**, plus a preserved [supplemental international collection of 39 studies](international/README.md).
+A practical handbook for composing original Indian devotional music, film songs, cinematic background scores, classical and semi-classical music, folk music, and Indo-Western fusion using Ableton Live. It features **50 Indian music arrangement blueprints** and [**39 international music arrangement blueprints**](international/README.md), providing a structured approach to musical composition, orchestration, rhythm, emotion, and arrangement.
 
 ## Table of contents
 
@@ -8,7 +8,7 @@ A practical, Indian-first handbook for composing original devotional music, Telu
 - [Raga, tala and the Ableton grid](#raga-tala-and-the-ableton-grid)
 - [Indian devotional music — 10 arrangements](#indian-devotional-music)
 - [Indian cinematic background scoring — 10 arrangements](#indian-cinematic-background-scoring)
-- [Telugu film songs and romance — 10 arrangements](#telugu-film-songs-and-romance)
+- [Indian Film Songs and Romance — 10 arrangements](#indian-film-songs-and-romance)
 - [Indian classical and semi-classical — 10 arrangements](#indian-classical-and-semi-classical)
 - [Indian folk, festivals and weddings — 5 arrangements](#indian-folk-festivals-and-weddings)
 - [Indo-Western cinematic fusion — 5 arrangements](#indo-western-cinematic-fusion)
@@ -78,7 +78,7 @@ Rhythm references: [Kerala Higher Secondary Music textbook, Tala chapter](https:
 | 19 | [Rain and River Landscape](indian/19-rain-and-river-landscape/README.md) | Adbhuta • freshness | Amritavarshini | Rupaka-inspired | 90 / 3/4 | Veena, Bansuri | Ghatam, Soft mridangam | Tanpura, Strings, Granular water texture, Chimes | 32 |
 | 20 | [Triumphant Homecoming](indian/20-triumphant-homecoming/README.md) | Ananda • victory | Bilahari | Adi | 110 / 4/4 | Bansuri, Nadaswaram, Veena | Thavil, Mridangam | Tambura, Strings, Cymbals | 32 |
 
-### Telugu film songs and romance
+### Indian Film Songs and Romance
 
 | # | Arrangement | Emotion / rasa | Suggested raga | Tala / framework | BPM / meter | Melody / voices | Percussion | Supporting tracks / accents | Bars |
 |---:|---|---|---|---|---|---|---|---|---:|
@@ -130,7 +130,7 @@ Rhythm references: [Kerala Higher Secondary Music textbook, Tala chapter](https:
 
 ## International supplemental collection
 
-[Browse the 39 preserved international/general studies](international/README.md). This includes original general cinematic scores, popular/acoustic styles, electronic styles, and jazz/world music. Use them when studying fusion techniques, rather than as the primary Indian-learning sequence. Original archive numbers are retained.
+[Browse the 39 international and general production studies](international/README.md). This includes original general cinematic scores, popular/acoustic styles, electronic styles, and jazz/world music. Use them when studying fusion techniques, rather than as the primary Indian-learning sequence. Original archive numbers are retained.
 
 ## Structured reference data
 
@@ -140,6 +140,6 @@ Rhythm references: [Kerala Higher Secondary Music textbook, Tala chapter](https:
 
 Each Indian arrangement includes a 2560 × 1440 PNG, an instrument-by-instrument timeline, project setup and a practical exercise. These are original arrangement plans, not exact scores, MIDI files or audio recordings.
 
-## Preserved repository content
+## Repository scope
 
 The original license and ignore configuration are retained. Earlier Indian concepts (including Rama, Shiva, Telugu romance, folk, wedding, bhajan, qawwali, Carnatic and Hindustani studies) are represented in the new Indian collection. The original repository versions remain accessible in Git history.

@@ -10,7 +10,7 @@ A reflective hook opens into a warm reunited chorus.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Karuna into ananda |
 | Suggested raga | Abheri |
 | Tala / rhythmic framework | Dadra-inspired — 6 matras (3+3) |

@@ -10,7 +10,7 @@ Two singers exchange affectionate phrases before joining.
 
 | Parameter | Choice |
 |---|---|
-| Category | Telugu film songs and romance |
+| Category | Indian Film Songs and Romance |
 | Intended emotion / rasa | Shringara • intimacy |
 | Suggested raga | Kapi |
 | Tala / rhythmic framework | Dadra-inspired — 6 matras (3+3) |
