@@ -44,8 +44,6 @@ Tala is a recurring rhythmic framework, not synonymous with BPM or Western meter
 
 These are learning grids, not replacements for traditional hand-counting, theka, nadai, eduppu or performance conventions. For the alap-like section and free meditation, the grid is for editing, not prescribed meter. For folk/fusion, respect local rhythmic and musical traditions rather than assuming a fixed classical tala.
 
-Rhythm references: [Kerala Higher Secondary Music textbook, Tala chapter](https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class_XI/Music/Music.pdf) and [IGNOU eGyanKosh, Unit 3 — Tala](https://egyankosh.ac.in/bitstream/123456789/47384/1/OMU-001-Block-3.pdf).
-
 ## Primary Indian arrangements
 
 ### Indian devotional music
