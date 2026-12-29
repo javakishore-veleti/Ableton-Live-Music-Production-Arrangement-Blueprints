@@ -67,6 +67,19 @@ Follow the chosen raga grammar when composing; the accompaniment should answer t
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Lamp on the path — బాటలో దీపం](README_Song_01.md) | original Telugu devotional, kriti-inspired verse |
+| 02 | [The hand that helps — ఆదుకునే చేయి](README_Song_02.md) | original Telugu devotional, kriti-inspired verse |
+| 03 | [The morning breath — ప్రభాత శ్వాస](README_Song_03.md) | original Telugu devotional, kriti-inspired verse |
+| 04 | [A grain of honesty — నిజాయితీ గింజ](README_Song_04.md) | original Telugu devotional, kriti-inspired verse |
+| 05 | [Quiet gratitude — మౌన కృతజ్ఞత](README_Song_05.md) | original Telugu extended devotional, kriti-inspired verse |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

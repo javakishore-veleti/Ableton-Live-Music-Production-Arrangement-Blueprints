@@ -67,6 +67,19 @@ Use an accessible Harikambhoji-inspired melody; group voices and handclaps provi
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The borrowed pen — అరువు కలం](README_Song_01.md) | original Telugu friendship lyric |
+| 02 | [The empty lunchbox — ఖాళీ డబ్బా](README_Song_02.md) | original Telugu friendship lyric |
+| 03 | [The rain at the bus stop — బస్సు నీడలో వాన](README_Song_03.md) | original Telugu friendship lyric |
+| 04 | [Library whisper — గ్రంథాలయ గుసగుస](README_Song_04.md) | original playful Telugu campus lyric |
+| 05 | [The last college gate — చివరి కళాశాల గేటు](README_Song_05.md) | original Telugu farewell lyric |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

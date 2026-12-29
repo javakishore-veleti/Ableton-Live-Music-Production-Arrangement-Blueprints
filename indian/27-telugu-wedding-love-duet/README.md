@@ -66,6 +66,19 @@ Kalyani is a suggested expansive palette; nadaswaram announces the occasion and 
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Two homes, one lamp — ఒక దీపం రెండు గుమ్మాలు](README_Song_01.md) | original Telugu wedding duet |
+| 02 | [The rice grains dance — అక్షింతల ఆట](README_Song_02.md) | original Telugu celebratory duet |
+| 03 | [A promise in a small room — చిన్ని గదిలో మాట](README_Song_03.md) | original Telugu wedding duet |
+| 04 | [The crooked garland — వంగిన పూలదండ](README_Song_04.md) | original playful Telugu wedding duet |
+| 05 | [At the new threshold — కొత్త గడప](README_Song_05.md) | original Telugu wedding duet |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

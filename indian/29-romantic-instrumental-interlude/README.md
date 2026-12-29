@@ -66,6 +66,19 @@ Behag-inspired phrasing can create contrast; keep melodic replies distinct and u
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The space between two steps — రెండు అడుగుల మధ్య](README_Song_01.md) | original Telugu instrumental narrative poem |
+| 02 | [A ribbon in the wind — గాలిలో రిబ్బను](README_Song_02.md) | original Telugu instrumental narrative poem |
+| 03 | [The unposted letter — పంపని ఉత్తరం](README_Song_03.md) | original Telugu instrumental narrative poem |
+| 04 | [A star on the window — కిటికీ అంచున తార](README_Song_04.md) | original Telugu instrumental narrative poem |
+| 05 | [The walkway of jasmine — మల్లెల దారి](README_Song_05.md) | original Telugu instrumental narrative poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
