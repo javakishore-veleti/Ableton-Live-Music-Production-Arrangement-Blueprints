@@ -67,6 +67,19 @@ Treat Bilahari as a melodic inspiration, not a claim that a specific festival tr
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Street of Lamps — దీపాల వీధి](README_Song_01.md) | original Telugu festival devotional lyric |
+| 02 | [Flowers of Gratitude — కృతజ్ఞత పూలు](README_Song_02.md) | original Telugu Bonalu-inspired devotional verse |
+| 03 | [Rhythm at the Doorway — గుమ్మం ముందు దప్పు](README_Song_03.md) | original Telugu festival song |
+| 04 | [The Mother's Street Blessing — అమ్మ దారికి దీవెన](README_Song_04.md) | original Telugu devotional refrain |
+| 05 | [An Offering Carried Together — కలిసిన అడుగుల మొక్కు](README_Song_05.md) | original eight-line Telugu Bonalu-inspired festive devotional lyric |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

@@ -67,6 +67,19 @@ Use Desh-inspired melodic ideas as a choice, not a strict bhangra raga; keep con
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Celebration Flag — సందడి జెండా](README_Song_01.md) | original Telugu fusion dance hook (Bhangra-inspired) |
+| 02 | [The Harvest Dance — పంటల నాట్యం](README_Song_02.md) | original Telugu fusion celebratory lyric (Bhangra-inspired) |
+| 03 | [A Friend Wins the Race — పరుగుల గెలుపు](README_Song_03.md) | original Telugu energetic dance lyric (Bhangra-inspired) |
+| 04 | [The Doorway Drum — గుమ్మపు డోలు](README_Song_04.md) | original Telugu fusion celebration refrain (Bhangra-inspired) |
+| 05 | [Dance of the Whole Street — వీధంతా నాట్యం](README_Song_05.md) | original eight-line Telugu fusion dance lyric (Bhangra-inspired) |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
