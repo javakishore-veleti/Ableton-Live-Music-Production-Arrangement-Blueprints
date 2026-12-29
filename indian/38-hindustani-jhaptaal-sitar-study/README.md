@@ -20,6 +20,20 @@ A sitar motif develops through a ten-matra cycle.
 | Approximate duration | 1:57.1, excluding effect tails |
 | Track count | 6 |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Bageshri**
+
+![Bageshri ascending and descending pitch reference](../../Common/Images/Ragas/bageshri.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Jhaptal**
+
+![Jhaptal rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/jhaptal.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 **Tala to Ableton:** Two 5/4 bars per cycle, each broken into 2+3 quarter-note matras. Mark the vibhags, not only the Ableton bar lines.
 
 **Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.

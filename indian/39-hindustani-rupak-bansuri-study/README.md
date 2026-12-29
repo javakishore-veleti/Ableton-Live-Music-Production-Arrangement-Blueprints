@@ -20,6 +20,20 @@ A reflective bansuri study uses a seven-matra cycle.
 | Approximate duration | 3:06.7, excluding effect tails |
 | Track count | 6 |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Bhimpalasi**
+
+![Bhimpalasi ascending and descending pitch reference](../../Common/Images/Ragas/bhimpalasi.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Rupak**
+
+![Rupak rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/rupak.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 **Tala to Ableton:** One 7/4 bar per cycle, quarter-note matras grouped 3+2+2. In Rupak the opening is khali; avoid a heavy automatic downbeat.
 
 **Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.

@@ -28,6 +28,20 @@ The words are newly written for this practice exercise; they are not quoted from
 | Length | 32 bars (3:06.7 before effect tails) |
 | Voice or phrasing | No words sung; translate the falling-leaf image into a downward flute contour with an unforced breath. Play one cycle slowly before producing. |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Bhimpalasi**
+
+![Bhimpalasi ascending and descending pitch reference](../../Common/Images/Ragas/bhimpalasi.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Rupak**
+
+![Rupak rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/rupak.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 - Open a new Live Set and save it with this song title; press Tab if you need to switch to Arrangement View. Set tempo and meter in the top control bar.
 - Create MIDI tracks for software instruments, and audio tracks for recorded instruments or voices. Rename them to match the blueprint. Use available sounds that approximate the listed instruments; a specific third-party plugin is not required.
 - Choose Sa in a comfortable register for the singer or lead instrument; tune the tanpura/drone and any tuned instruments to it. Do not assume Sa must be C.
@@ -36,6 +50,19 @@ The words are newly written for this practice exercise; they are not quoted from
 **How to count the tala in Live:** One 7/4 bar per cycle, quarter-note matras grouped 3+2+2. In Rupak the opening is khali; avoid a heavy automatic downbeat.
 
 ## 3. Develop an original melody or a narrated instrumental phrase
+
+<!-- song-melody-reference:start -->
+![Song 04 — original beginner melody notation](melody_song_04.svg)
+
+This is an original draft melody, not a fixed tune, recording or claim of exact classical form. Lyric clusters are approximate: adapt note lengths, syllable stress, breaths and gamakas to suit the text, raga and performer. You may revise or transpose the draft to your chosen Sa; scientific C4 denotes middle C / MIDI note 60. Each staff is a separate phrase exercise; its practice bars are not fixed placement in the parent Arrangement View.
+
+**Note-entry guide:** Each pair below is scientific pitch and length measured in quarter-note beats. For example, `D4(1)` is a quarter note, `D4(0.5)` is an eighth note, and `Rest(1)` is a quarter rest. The slash separates bars. Set a suitable MIDI clip length and recreate one phrase at a time; use the sheet as a creative starting point.
+
+- **Lyric line 01:** `B♭3(1) C4(1) E♭4(1) F4(1) G4(0.5) B♭4(1) A4(0.5) G4(1) / F4(2) E♭4(2) D4(2) Rest(1)`
+- **Lyric line 02:** `D4(1) C4(1) E♭4(1) D4(0.5) D4(1) C4(1) E♭4(0.5) F4(1) / G4(1) G4(1) B♭4(1) A4(1) G4(2) Rest(1)`
+- **Lyric line 03:** `C4(0.5) C4(1) E♭4(1) F4(1) F4(1) G4(0.5) F4(1) G4(0.5) G4(0.5) / F4(1) F4(1) E♭4(1) F4(2) E♭4(1) Rest(1)`
+- **Lyric line 04:** `A4(0.5) G4(1) F4(0.5) G4(1) B♭4(1) C5(0.5) B♭4(1) A4(1) G4(0.5) / F4(1) E♭4(1) D4(2) C4(2) Rest(1)`
+<!-- song-melody-reference:end -->
 
 **Song-specific motif:** Try a soft three-count gesture followed by two compact 2-count answers; use the cycle for phrasing, and keep the first khali group gentle. Return to a documented resting phrase near Sa.
 
