@@ -20,6 +20,20 @@ A festival-inspired percussion-led procession grows with community voices.
 | Approximate duration | 1:17.4, excluding effect tails |
 | Track count | 8 |
 
+<!-- shared-music-references:start -->
+**Raga pitch reference — Bilahari**
+
+![Bilahari ascending and descending pitch reference](../../Common/Images/Ragas/bilahari.svg)
+
+The staff uses scientific C4 (middle C / MIDI note 60) as an illustrative Sa, regardless of a DAW's displayed octave numbering. Transpose to a comfortable Sa and tune the drone accordingly. The chart is a selected teaching pitch outline, not the full grammar, characteristic phrases or gamakas of the raga.
+
+**Tala / rhythmic reference — Keharwa-inspired**
+
+![Keharwa-inspired rhythmic-cycle and DAW-grid reference](../../Common/Images/Talas/keharwa-inspired.svg)
+
+Use this as a guide to the chosen rhythmic framework and its Ableton grid mapping; the visual is not a complete traditional performance, stroke vocabulary or theka.
+<!-- shared-music-references:end -->
+
 **Tala to Ableton:** Use two 4/4 bars per cycle with one quarter note per matra. Keep the cycle clear; for folk or fusion this is an adaptable framework, not a prescribed theka.
 
 **Raga approach:** Use the proposed raga as a starting point for original melodic writing. Choose a comfortable Sa, tune the drone, learn its characteristic phrases and ornamentation, and avoid treating the raga as merely a Western scale. For film/folk/fusion, the raga is an inspiration rather than a claim of strict classical rendering.
