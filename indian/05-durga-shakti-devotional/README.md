@@ -66,6 +66,19 @@ Use the raga-inspired contour to create intensity; keep the seven-unit percussio
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Flame Against Fear — భయాన్ని ఎదిరించే జ్వాల](README_Song_01.md) | Original Telugu shakti devotional verse |
+| 02 | [The Shield of Kindness — జాలితో నిర్మించిన కవచం](README_Song_02.md) | Original Telugu prayer |
+| 03 | [The River Crosses the Stone — రాయిని దాటే ప్రవాహం](README_Song_03.md) | Original Telugu shakti verse |
+| 04 | [Hands That Stand Together — కలిసిన చేతుల శక్తి](README_Song_04.md) | Original Telugu communal devotional verse |
+| 05 | [Victory Over the Inner Storm — అంతరంగ తుఫానుపై విజయం](README_Song_05.md) | Original Telugu devotional reflection |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

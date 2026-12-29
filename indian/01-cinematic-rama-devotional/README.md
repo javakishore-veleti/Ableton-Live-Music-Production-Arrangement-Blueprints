@@ -68,6 +68,19 @@ Mohanam is a creative bright melodic choice; let veena replies frame the long ch
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Lamp for Rama — రామునికి వెలిగించిన దీపం](README_Song_01.md) | Original Telugu devotional verse |
+| 02 | [The Forest Path of Truth — అడవి దారిలో ధర్మం](README_Song_02.md) | Original Telugu devotional narrative |
+| 03 | [The Little Bridge of Service — సేవతో కట్టిన వారధి](README_Song_03.md) | Original Telugu devotional verse |
+| 04 | [A Refuge for the Weary — అలసిన మనసుకు ఆశ్రయం](README_Song_04.md) | Original Telugu devotional prayer |
+| 05 | [The Promise of a Just Heart — న్యాయమనసు ప్రతిజ్ఞ](README_Song_05.md) | Original Telugu devotional verse |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

@@ -66,6 +66,19 @@ Use Bowli as a morning-inspired choice. Let a restrained flute and veena exchang
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Seven Hills at Sunrise — ఏడుకొండల తొలి వెలుగు](README_Song_01.md) | Original Telugu morning prayer |
+| 02 | [A Single Flower at the Door — గడప దగ్గర ఒక్క పువ్వు](README_Song_02.md) | Original Telugu devotional verse |
+| 03 | [Pilgrim Footsteps — యాత్రికుల అడుగులు](README_Song_03.md) | Original Telugu devotional narrative |
+| 04 | [A Seed of Patience — ఓర్పు మొలక](README_Song_04.md) | Original Telugu prayer |
+| 05 | [The Homeward Sacred Thread — ఇంటికి తీసుకొచ్చిన ఆశీర్వాదం](README_Song_05.md) | Original Telugu devotional prayer |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

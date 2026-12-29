@@ -67,6 +67,19 @@ Choose Hamsadhwani for a buoyant original motif; group voices answer rather than
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The First Door Opens — తొలి గడప తెరుచుకుంది](README_Song_01.md) | Original Telugu auspicious invocation |
+| 02 | [The Clay Ganesha — మట్టితో చేసిన వినాయకుడు](README_Song_02.md) | Original Telugu festive devotional verse |
+| 03 | [Wisdom Before Words — మాటకు ముందరి వివేకం](README_Song_03.md) | Original Telugu invocation verse |
+| 04 | [The Little Scholar's Prayer — చదువరి చిన్న ప్రార్థన](README_Song_04.md) | Original Telugu devotional school song |
+| 05 | [A Shared Festival Threshold — కలిసివెలిగే గడప](README_Song_05.md) | Original Telugu festival invocation |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
