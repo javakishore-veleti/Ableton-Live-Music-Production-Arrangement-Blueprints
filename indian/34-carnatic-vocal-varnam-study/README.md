@@ -64,6 +64,19 @@ Begada is an advanced melodic suggestion; learn the phrase grammar with a teache
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Step by patient step — అడుగడుగున ఓర్పు](README_Song_01.md) | original Telugu varnam-inspired vocal exercise |
+| 02 | [Hands learn the beat — చేతులు నేర్చిన తాళం](README_Song_02.md) | original Telugu varnam-inspired vocal exercise |
+| 03 | [A clean page — తెల్లని పుట](README_Song_03.md) | original Telugu varnam-inspired vocal exercise |
+| 04 | [The early hour — తొలి గంట](README_Song_04.md) | original Telugu varnam-inspired vocal exercise |
+| 05 | [Learning in eight thoughts — ఎనిమిది సాధన మాటలు](README_Song_05.md) | original Telugu extended varnam-inspired vocal exercise |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

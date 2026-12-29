@@ -65,6 +65,19 @@ Choose Abhogi as a suggested melodic framework; practice the 2+3 grouping and ke
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The pebble and the stream — గులకరాయి వాగు](README_Song_01.md) | original Telugu instrumental rhythm poem |
+| 02 | [Two birds, one branch — ఒక కొమ్మన రెండు పక్షులు](README_Song_02.md) | original Telugu instrumental rhythm poem |
+| 03 | [A swing of five — ఐదు అడుగుల ఊయల](README_Song_03.md) | original Telugu instrumental rhythm poem |
+| 04 | [The weaver's shuttle — మగ్గంపై దారం](README_Song_04.md) | original Telugu instrumental rhythm poem |
+| 05 | [The shadow plays back — నీడ జవాబు](README_Song_05.md) | original Telugu instrumental rhythm poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
