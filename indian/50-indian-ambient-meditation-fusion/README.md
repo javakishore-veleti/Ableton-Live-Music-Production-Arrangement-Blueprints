@@ -65,6 +65,19 @@ Use Revati-inspired phrases freely; the DAW grid is an editing aid, not a tala. 
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Breath Beneath a Banyan — మర్రిచెట్టు కింద ఓ ఊపిరి](README_Song_01.md) | Original Telugu meditative poem |
+| 02 | [Ripples Become Still — నిశ్చలమైన నీటి అలలు](README_Song_02.md) | Original Telugu ambient meditation poem |
+| 03 | [Moon at the Quiet Window — కిటికీ వద్ద ప్రశాంత చంద్రుడు](README_Song_03.md) | Original Telugu ambient night poem |
+| 04 | [Dawn Without Urgency — తొందరలేని తొలి వెలుగు](README_Song_04.md) | Original Telugu meditative sunrise poem |
+| 05 | [The Empty Shore — నిశ్శబ్ద తీరము](README_Song_05.md) | Original Telugu ambient inward-focus verse |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

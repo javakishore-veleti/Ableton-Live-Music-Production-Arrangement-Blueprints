@@ -67,6 +67,19 @@ Choose Natabhairavi as a pitch-inspired framework; keep kick and dhol from compe
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Festival Returns to the Street — వీధికి తిరిగొచ్చిన పండుగ](README_Song_01.md) | Original Telugu electronic fusion dance poem |
+| 02 | [The Journey of Running Feet — పరుగెత్తే అడుగుల బాట](README_Song_02.md) | Original Telugu dance fusion scene poem |
+| 03 | [Lights Across a Night Market — రాత్రి బజారు వెలుగులు](README_Song_03.md) | Original Telugu cinematic electronic poem |
+| 04 | [Bridges of Celebration — సంబరాల వంతెనలు](README_Song_04.md) | Original Telugu Indo-Western fusion poem |
+| 05 | [Kites Above the Rooftops — మేడలపై గాలిపటాలు](README_Song_05.md) | Original Telugu energetic fusion scene poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
