@@ -106,6 +106,54 @@ Place the final locator at 25.1.1. Keep clips inside their planned active ranges
 | Mridangam | Rhythm | bars 9–23 |
 | Timpani | Accents/FX | bar 9 (short accent), bar 17 (short accent), bar 19 (short accent) |
 
+### Beginner piano-roll walkthrough — exact Bansuri notes for bars 3–8
+
+**Start here if you are new to MIDI.** The earlier **Lyric line 01–04** sheet is a *separate vocal melody exercise*, intended for the later chant beginning in bar 9. It is **not** the Bansuri part for bars 3–8. The following Bansuri phrase is a newly written, optional practice melody that fills that gap. It follows the five-pitch Mohanam palette in this chosen key; it is a DAW note-entry exercise, not a substitute for learning raga gamakas and characteristic phrases.
+
+**Which track?** Use **one MIDI track named `Bansuri`**, loaded with **Simpler (Classic)** and a licensed isolated flute/bansuri sample. This lets you *draw* notes and edit velocities. Use an **Audio track only** if you are recording a real flute or importing a recorded performance. You don't need both for this lesson. The track's device chain and ADSR/EQ/Compressor settings are provided in **§5C → Bansuri** below.
+
+**Pitch naming warning:** In the **scientific pitch** naming used by the raga notation above, middle C is **C4 = MIDI note 60**. In Ableton Live's common default octave display, the *same* MIDI note 60 appears as **C3**. Thus the table below uses **Ableton piano-roll labels** C3, D3, E3, G3, A3, C4; their MIDI note numbers are **60, 62, 64, 67, 69, 72**. These correspond respectively to *scientific* C4, D4, E4, G4, A4, C5. If your Live preference labels note 60 differently, follow the **MIDI note numbers**, not the octave suffix. Do **not** type C2 through B3 indiscriminately: use only the specified pitches for this exercise.
+
+**What to create before entering notes**
+
+1. Set the Set to **72 BPM**, **4/4**. Press **Tab** for Arrangement View.
+2. Add **one MIDI track** and rename it **Bansuri**. Drag **Simpler** from Instruments onto the track and load a clean, authorized single-note flute sample. Choose **Classic**, not One-Shot; first test that holding a MIDI key actually sustains the sample. A short unlooped sample will end early even if a MIDI note is long, so use a suitably long sample or a clean sustain loop. Tune it so MIDI note 60 actually sounds as the chosen Sa = C. You can add the Velocity, EQ Eight and other devices in §5C after the notes work.
+3. In the Bansuri track, select **bar 3.1.1 through the start of bar 9.1.1** (six complete bars), and insert an **empty MIDI clip** with **Ctrl+Shift+M** on Windows or **Cmd+Shift+M** on macOS. Double-click the clip to open its piano roll. Leave bars 1 and 2 empty on this track.
+4. Set the **Fixed Grid to 1/8** (right-click in the MIDI note editor). This provides two slots per beat and supports both quarter and eighth notes; half notes stretch across four eighth-note slots. For accurate placement, the **Start** column means the beat *within the named bar*, not an absolute song beat. A start of **2&** is halfway between beats 2 and 3.
+5. Switch **Draw Mode** on with **B** if helpful. Double-click to add a note and drag its right edge to the indicated length. Select the note and use the velocity lane (bottom of MIDI editor) to set **Velocity 1–127**; for precision, use the note's velocity numeric field if shown by your version. These velocity values control the note-on strength, not decibels. If a MIDI Velocity effect changes the output range, the numbers in this table are *pre-effect entered* note velocities.
+
+**Visual — each horizontal block is a note, aligned with its beat.** The number shown inside each note is its **velocity**.
+
+![Bansuri bars 3–8, pitches, start beats, lengths and velocities](flute_bars_03_to_08.svg)
+
+| Bar | Beat / placement | Pitch as shown in Live (MIDI #) | Duration | Velocity |
+|---|---|---|---|---:|
+| 3 | 1 | D3 (62) | 1/4 = 1 beat | 70 |
+| 3 | 2 | E3 (64) | 1/4 = 1 beat | 74 |
+| 3 | 3 | G3 (67) | 1/2 = 2 beats | 82 |
+| 4 | 1 | A3 (69) | 1/4 = 1 beat | 80 |
+| 4 | 2 | G3 (67) | 1/8 = 0.5 beat | 74 |
+| 4 | 2& | E3 (64) | 1/8 = 0.5 beat | 68 |
+| 4 | 3 | D3 (62) | 1/2 = 2 beats | 65 |
+| 5 | 1 | E3 (64) | 1/2 = 2 beats | 72 |
+| 5 | 3 | G3 (67) | 1/4 = 1 beat | 78 |
+| 5 | 4 | A3 (69) | 1/4 = 1 beat | 81 |
+| 6 | 1 | G3 (67) | 1/2 = 2 beats | 77 |
+| 6 | 3 | E3 (64) | 1/4 = 1 beat | 70 |
+| 6 | 4 | D3 (62) | 1/4 = 1 beat | 64 |
+| 7 | 1 | G3 (67) | 1/4 = 1 beat | 76 |
+| 7 | 2 | A3 (69) | 1/4 = 1 beat | 82 |
+| 7 | 3 | C4 (72) | 1/2 = 2 beats | 85 |
+| 8 | 1 | A3 (69) | 1/4 = 1 beat | 75 |
+| 8 | 2 | G3 (67) | 1/4 = 1 beat | 71 |
+| 8 | 3 | E3 (64) | 1/2 = 2 beats | 63 |
+
+**How to check:** Every bar above totals exactly **four quarter-note beats**, and the six-bar clip ends at **9.1.1**. Play the clip solo at 72 BPM. At first turn the **Velocity MIDI effect's Random to 0** so entered velocities are repeatable, and ensure any Velocity MIDI effect's mapping is not unexpectedly flattening or remapping dynamics. Then compare quieter and stronger notes and re-enable expressive processing if desired. Avoid adding automatic Chord or Arpeggiator effects here.
+
+**What happens in bars 1 and 2?** These are **not flute bars**. The Tanpura holds the drone from bar 1; a single Temple Bell marks the first bar; the Ambient Pad joins from bar 2. These should be **separate MIDI tracks** if driven by Simpler/Drift (as specified in §5C), or **Audio tracks** if you recorded them. Continue this exercise with only the Bansuri track until the pitch and rhythm are working; then layer these introductions.
+
+**Next:** After this six-bar phrase sounds right, follow §5C → Bansuri to set the instrument envelope (Attack **24 ms**, Decay **230 ms**, Sustain **82%**, Release **150 ms**), EQ and compression. Those parameters shape **timbre and dynamics**; they do not replace the note-entry instructions above.
+
 ## 5. Program the accompaniment and perform
 
 1. Start with the drone/atmospheric layer if present. Let it ring quietly under the motif. In the first section, play only the instruments shown as active in the diagram, rather than all tracks.
