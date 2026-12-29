@@ -66,6 +66,19 @@ Bilahari is a suggested buoyant melodic choice; stage nadaswaram at the arrival 
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Threshold Welcomes — స్వాగతపు గుమ్మం](README_Song_01.md) | original Telugu homecoming poem |
+| 02 | [A Welcome for the Farmer — రైతు రాక](README_Song_02.md) | original Telugu village welcome verse |
+| 03 | [The School Prize — విద్యా విజయరాక](README_Song_03.md) | original Telugu celebration poem |
+| 04 | [A Town Greets Its Artist — కళాకారుని స్వాగతం](README_Song_04.md) | original Telugu triumphant scene poem |
+| 05 | [The Hands That Brought Me Home — ఇంటికి తెచ్చిన చేతులు](README_Song_05.md) | original eight-line Telugu welcome poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

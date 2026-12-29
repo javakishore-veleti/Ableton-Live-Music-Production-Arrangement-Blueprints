@@ -66,6 +66,19 @@ Use a Kapi-inspired melodic framework; keep expressive slides and singer phrasin
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Letter of Light — వెలుగు ఉత్తరం](README_Song_01.md) | original Telugu romantic duet |
+| 02 | [The Shared Umbrella — ఒక గొడుగు దారి](README_Song_02.md) | original Telugu love duet |
+| 03 | [A Book Between Us — ఇద్దరి పుస్తకం](README_Song_03.md) | original Telugu romantic duet |
+| 04 | [Two Sides of the Moon — చంద్రుని రెండు చూపులు](README_Song_04.md) | original Telugu duet |
+| 05 | [A Conversation in Spring — వసంతపు సంభాషణ](README_Song_05.md) | original eight-line Telugu duet lyric |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

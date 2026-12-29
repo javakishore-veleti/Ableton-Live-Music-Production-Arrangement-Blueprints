@@ -66,6 +66,19 @@ Choose a bright original motif; use long notes initially, then add light mridang
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Coffee for Two — రెండు కప్పుల ఉదయం](README_Song_01.md) | original Telugu romantic micro-lyric |
+| 02 | [Sunlight at the Kitchen Door — వంటగది తలుపు వెలుగు](README_Song_02.md) | original Telugu romantic scene poem |
+| 03 | [A Hidden Flower — దాచిన పువ్వు](README_Song_03.md) | original Telugu playful lyric |
+| 04 | [The Balcony Breeze — బాల్కనీ గాలి](README_Song_04.md) | original Telugu romantic film poem |
+| 05 | [Small Morning Promises — ఉదయపు చిన్న మాటలు](README_Song_05.md) | original eight-line Telugu romance poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

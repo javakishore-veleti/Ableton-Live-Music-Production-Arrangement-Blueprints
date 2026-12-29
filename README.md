@@ -2,7 +2,7 @@
 
 A practical handbook for composing original Indian devotional music, film songs, cinematic background scores, classical and semi-classical music, folk music, and Indo-Western fusion using Ableton Live. It features **50 Indian music arrangement blueprints** and [**39 international music arrangement blueprints**](international/README.md), providing a structured approach to musical composition, orchestration, rhythm, emotion, and arrangement.
 
-**Song practice library:** 25 original Telugu lyric/poem exercises with English meanings, five per completed arrangement. Each exercise provides beginner-friendly Ableton Live production steps tied to its blueprint. [Browse the Indian arrangement index](indian/README.md).
+**Song practice library:** 45 original Telugu lyric/poem exercises with English meanings, five per completed arrangement. Each exercise provides beginner-friendly Ableton Live production steps tied to its blueprint. [Browse the Indian arrangement index](indian/README.md).
 
 ## Table of contents
 

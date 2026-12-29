@@ -66,6 +66,19 @@ Use Amritavarshini as a creative rain-scene association; the three-count DAW ske
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The River Wakes — మేల్కొన్న నది](README_Song_01.md) | original Telugu nature poem |
+| 02 | [Leaves in the Rain — చినుకు పలికిన ఆకు](README_Song_02.md) | original Telugu landscape poem |
+| 03 | [The Stone and the Ripple — రాయిపై అల](README_Song_03.md) | original Telugu nature lyric |
+| 04 | [Blue Field of Water — నీటిపై నీలిమ](README_Song_04.md) | original Telugu scene poem |
+| 05 | [A Journey to the Sea — సంద్రం వైపు సెలయేరు](README_Song_05.md) | original eight-line Telugu landscape poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
