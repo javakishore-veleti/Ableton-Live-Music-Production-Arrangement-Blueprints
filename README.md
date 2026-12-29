@@ -4,11 +4,14 @@ A practical handbook for composing original Indian devotional music, film songs,
 
 **Song practice library:** 250 original Telugu lyric/poem exercises with English meanings, 250 song-specific arrangement-view diagrams, and 250 original melody notation sheets with note-entry guides. Each exercise includes linked [shared raga and tala diagrams](Common/README.md) and beginner-friendly Ableton Live production steps tied to its blueprint. [Browse the Indian arrangement index](indian/README.md).
 
+**Sound-design and mixing lab:** All 250 song studies include native-device signal chains, per-track MIDI/instrument and audio-effect steps, ADSR and oscillator settings where appropriate, EQ frequencies/Q/gain, compression and sends, section automation and export checks. See the [Ableton device, sound-design and mixing guide](Common/Ableton_Device_Guide.md).
+
 ## Table of contents
 
 - [Using the blueprints](#using-the-blueprints)
 - [Raga, tala and the Ableton grid](#raga-tala-and-the-ableton-grid)
 - [Shared raga notation and tala diagrams](Common/README.md)
+- [Ableton device, sound-design and mixing guide](Common/Ableton_Device_Guide.md)
 - [Indian devotional music — 10 arrangements](#indian-devotional-music)
 - [Indian cinematic background scoring — 10 arrangements](#indian-cinematic-background-scoring)
 - [Indian Film Songs and Romance — 10 arrangements](#indian-film-songs-and-romance)

@@ -2,6 +2,8 @@
 
 **Song practice collection:** 250 original lyric/poem production exercises, 250 song-specific arrangement-view diagrams, and 250 original melody notation sheets across all 50 arrangements. Each arrangement has five exercises. Open its README to find the song links and [shared musical references](../Common/README.md).
 
+Each practice song now includes a detailed native-device and effects lab for the actual tracks in its blueprint. [Learn the device settings and signal flow](../Common/Ableton_Device_Guide.md).
+
 [View the complete 50-arrangement table with raga, tala, emotion and instruments](../README.md#primary-indian-arrangements).
 
 - [Blueprint data](Blueprints.json)
