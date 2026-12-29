@@ -67,6 +67,19 @@ Yaman is a suggested Hindustani melodic palette; let call and response govern th
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Lamp Passed From Hand to Hand — చేతిచేతిలో దీపం](README_Song_01.md) | Original Telugu bhajan call-and-response verse |
+| 02 | [The Door Is Open — అందరికీ తెరిచిన గడప](README_Song_02.md) | Original Telugu bhajan chorus |
+| 03 | [A Cup of Water — చిన్న నీటి కానుక](README_Song_03.md) | Original Telugu congregational devotional verse |
+| 04 | [A Garden of Good Deeds — మేలు మొలిచే తోట](README_Song_04.md) | Original Telugu bhajan refrain |
+| 05 | [We Sing for the Lonely — ఒంటరి కోసం మా పాట](README_Song_05.md) | Original Telugu communal prayer |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

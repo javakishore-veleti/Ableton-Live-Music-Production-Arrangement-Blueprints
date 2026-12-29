@@ -66,6 +66,19 @@ Treat the raga as a melodic framework, not a scale run. Bansuri phrases and voca
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Reed Beside the River — నది గట్టున వేణువు](README_Song_01.md) | Original Telugu Krishna devotional lyric |
+| 02 | [Butter Shared With All — అందరికీ పంచిన వెన్న](README_Song_02.md) | Original Telugu Krishna devotional poem |
+| 03 | [Peacock Feather in the Breeze — గాలిలో నెమలి ఈక](README_Song_03.md) | Original Telugu Krishna devotional verse |
+| 04 | [One Flute, Many Hearts — ఒక్క వేణువు ఎన్నో మనసులు](README_Song_04.md) | Original Telugu Krishna call-and-response verse |
+| 05 | [A Quiet Gokula Evening — గోకులపు ప్రశాంత సాయంత్రం](README_Song_05.md) | Original Telugu devotional poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

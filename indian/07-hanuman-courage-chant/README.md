@@ -67,6 +67,19 @@ Keep short original vocal phrases over a steady cycle; add large drums at the pe
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [Courage to Take the First Step — తొలి అడుగుకు ధైర్యం](README_Song_01.md) | Original Telugu Hanuman devotional chant |
+| 02 | [The Servant's Steady Hands — సేవకుని నిలకడైన చేతులు](README_Song_02.md) | Original Telugu devotional verse |
+| 03 | [The Hill of Determination — పట్టుదల కొండ](README_Song_03.md) | Original Telugu devotional chant |
+| 04 | [A Rope Made of Trust — నమ్మకపు తాడు](README_Song_04.md) | Original Telugu Hanuman invocation |
+| 05 | [A Steady Lamp in the Wind — గాలిలో నిలిచిన దీపం](README_Song_05.md) | Original Telugu devotional poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
