@@ -69,7 +69,7 @@ Choose Kalyani for a broad melodic idea; use violin doubling only at the embrace
 
 ## Original lyric and production exercises
 
-Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+Five newly written Telugu lyric or poem exercises with English meanings, song-specific arrangement-view diagrams and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
 
 | # | Exercise | Form |
 |---:|---|---|

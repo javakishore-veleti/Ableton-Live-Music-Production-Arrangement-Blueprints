@@ -47,6 +47,12 @@ The words are newly written for this practice exercise; they are not quoted from
 4. Double-click a time selection on the lead MIDI track to create a clip. Enter the notes of your own hummed/played melody in the piano roll or record them with a MIDI keyboard. Use a small number of notes at first. Leave gaps for breath or the reply instrument. If the melody is played by an acoustic instrument, record that track instead.
 5. Rehearse each line separately. As a starting exercise, try roughly two bars per line (or a longer phrase if the words need more time), then adjust to whole tala cycles and the active lead sections below. In instrumental cues, use the words as a story/phrase guide — no vocal is required.
 
+## Song-specific arrangement-view diagram
+
+![Song 03 — original Ableton arrangement-view planning diagram](arrangement_song_03.svg)
+
+This is a visual production plan, not an exported screenshot or an Ableton Live Set. It shows the track regions from the parent blueprint and song-specific section cues.
+
 ## 4. Build the actual arrangement, section by section
 
 | Section | Bars | Practical instructions for this song |
