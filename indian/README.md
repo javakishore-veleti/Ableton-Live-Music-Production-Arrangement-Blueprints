@@ -1,5 +1,7 @@
 # Primary Indian collection
 
+**Song practice progress:** 25 original lyric/poem production exercises across 5/50 arrangements. Open an arrangement README to find its song links. Each completed arrangement has five exercises.
+
 [View the complete 50-arrangement table with raga, tala, emotion and instruments](../README.md#primary-indian-arrangements).
 
 - [Blueprint data](Blueprints.json)

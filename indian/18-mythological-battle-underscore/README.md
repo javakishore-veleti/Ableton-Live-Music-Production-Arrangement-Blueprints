@@ -68,6 +68,19 @@ Use a Kiravani-inspired motif with stable Sa support; distinguish traditional pe
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [The Oath Before Dawn — ఉషోదయ ప్రతిజ్ఞ](README_Song_01.md) | original Telugu mythic battle poem |
+| 02 | [The Guardian's Gate — రక్షకుని గుమ్మం](README_Song_02.md) | original Telugu mythological scene poem |
+| 03 | [The Standard in the Wind — గాలిలో పతాకం](README_Song_03.md) | original Telugu victorious poem |
+| 04 | [The Bridge of Courage — ధైర్యపు వంతెన](README_Song_04.md) | original Telugu heroic scene poem |
+| 05 | [After the Storm of Battle — సమరానంతర నిశ్శబ్దం](README_Song_05.md) | original eight-line Telugu reflective poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.

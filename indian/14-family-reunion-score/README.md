@@ -66,6 +66,19 @@ Choose Kalyani for a broad melodic idea; use violin doubling only at the embrace
 4. Build the sections using the visual entrances and exits. Keep the lead melody, vocal or rhythmic dialogue audible.
 5. Listen for the intended emotion, revise dynamics, note density and instrument entrances, and leave enough room for the final natural tail.
 
+
+## Original lyric and production exercises
+
+Five newly written Telugu lyric or poem exercises with English meanings and step-by-step Ableton Live production guidance. Instrumental studies use the verses as narrative/phrase prompts; vocals are optional.
+
+| # | Exercise | Form |
+|---:|---|---|
+| 01 | [A Lamp at the Door — గుమ్మపు దీపం](README_Song_01.md) | original Telugu reunion poem |
+| 02 | [The Empty Chair — ఖాళీ కుర్చీ](README_Song_02.md) | original Telugu scene poem |
+| 03 | [Grandmother's Courtyard — అమ్మమ్మ పెరడు](README_Song_03.md) | original Telugu family lyric |
+| 04 | [Rain Outside, Home Within — తడిసిన దారి](README_Song_04.md) | original Telugu narrative poem |
+| 05 | [One More Story — ఇంకొక కథ](README_Song_05.md) | original eight-line Telugu scene poem |
+
 ## Mentor exercise
 
 Make a second version by delaying one supporting instrument or removing one rhythmic layer. Explain how the change affects the intended emotion and the clarity of the main musical idea.
