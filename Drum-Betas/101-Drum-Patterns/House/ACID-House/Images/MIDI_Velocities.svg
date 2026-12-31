@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#111827"/>
+<text x="22" y="36" font-family="Arial" font-size="22" font-weight="bold" fill="white">MIDI velocities - starting points</text>
+<text x="22" y="81" font-family="Arial" font-size="14" fill="#e2e8f0">Kick</text>
+<rect x="270" y="65" width="350" height="24" rx="5" fill="#263244"/>
+<rect x="270" y="65" width="303" height="24" rx="5" fill="#4d91e8"/>
+<text x="635" y="83" font-family="Arial" font-size="15" fill="white">110</text>
+<text x="22" y="135" font-family="Arial" font-size="14" fill="#e2e8f0">Snare</text>
+<rect x="270" y="119" width="350" height="24" rx="5" fill="#263244"/>
+<rect x="270" y="119" width="276" height="24" rx="5" fill="#f6ad55"/>
+<text x="635" y="137" font-family="Arial" font-size="15" fill="white">100</text>
+<text x="22" y="189" font-family="Arial" font-size="14" fill="#e2e8f0">Closed hi-hat</text>
+<rect x="270" y="173" width="350" height="24" rx="5" fill="#263244"/>
+<rect x="270" y="173" width="207" height="24" rx="5" fill="#20bfa9"/>
+<text x="635" y="191" font-family="Arial" font-size="15" fill="white">75</text>
+<text x="22" y="243" font-family="Arial" font-size="14" fill="#e2e8f0">Turnaround kick 1</text>
+<rect x="270" y="227" width="350" height="24" rx="5" fill="#263244"/>
+<rect x="270" y="227" width="234" height="24" rx="5" fill="#4d91e8"/>
+<text x="635" y="245" font-family="Arial" font-size="15" fill="white">85</text>
+<text x="22" y="297" font-family="Arial" font-size="14" fill="#e2e8f0">Turnaround kick 2</text>
+<rect x="270" y="281" width="350" height="24" rx="5" fill="#263244"/>
+<rect x="270" y="281" width="276" height="24" rx="5" fill="#4d91e8"/>
+<text x="635" y="299" font-family="Arial" font-size="15" fill="white">100</text>
+</svg>
