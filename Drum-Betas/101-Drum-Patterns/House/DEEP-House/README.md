@@ -168,7 +168,7 @@ Practice in layers: kick first, then snare, then hats, then rim. Count the subdi
 
 Rim Simpler settings visible in the project: 1-Shot / Trigger, gain 0 dB, filter and LFO off, fade-in 0.00 ms, fade-out 0.10 ms, transpose 0 st, velocity-to-volume 45%, volume -16.0 dB.
 
-The last screenshot shows a peak reading of approximately -2.03 dB; that is a peak indication, not the track volume fader. Leave sufficient headroom for bass and other instruments. The final mix should be balanced by ear and metering, not by forcing every pattern to the same peak.
+The updated Variation 4 screenshot shows a peak reading of approximately -2.84 dB; that is a peak indication, not the track volume fader. Leave sufficient headroom for bass and other instruments. The final mix should be balanced by ear and metering, not by forcing every pattern to the same peak.
 
 ## 6. Effects
 
